@@ -1,0 +1,27 @@
+services:
+  api:
+    restart: unless-stopped
+    build: .
+    environment:
+      INDEX_PATH: /app/data
+      AUTH_DB_PATH: /app/data/users.db
+      HUMAN_REVIEW_ONLY: ${HUMAN_REVIEW_ONLY:-false}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}
+    volumes:
+      - workspace:/app/data
+    ports:
+      - "127.0.0.1:8000:8000"
+    mem_limit: 1g
+  ui:
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.ui
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  workspace:

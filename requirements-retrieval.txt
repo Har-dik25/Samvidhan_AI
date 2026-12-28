@@ -1,0 +1,7 @@
+-r requirements-api.txt
+numpy==1.26.4
+sentence-transformers==3.4.1
+chromadb==0.6.3
+langchain-chroma==0.2.2
+langchain-core==0.3.36
+langchain-huggingface==0.1.2

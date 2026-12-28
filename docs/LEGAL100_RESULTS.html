@@ -1,0 +1,739 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Samvidhan AI · 100-question evaluation</title>
+<style>
+*{box-sizing:border-box}body{max-width:1240px;margin:auto;padding:3vw;color:#19352f;background:#fafbf9;font:16px/1.55 system-ui}
+h1{font:clamp(32px,4vw,50px) Georgia;margin:14px 0}header,small{color:#526762}p{max-width:95ch}
+section{display:flex;gap:12px;flex-wrap:wrap}section div{background:#e7f3ed;padding:18px;flex:1 1 210px;border-radius:12px}
+b{display:block;font-size:30px}nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:25px 0 12px}
+input,select{font:inherit;padding:9px;border:1px solid #95a7a1;border-radius:7px;max-width:100%}
+table{width:100%;min-width:900px;border-collapse:collapse;font-size:14px;background:white}th,td{padding:13px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #d5dfda}
+th{background:#19352f;color:white}small{display:block;font-size:12px}a{color:#086548}tr[data-missing="1"]{background:#fff4dc}
+summary{cursor:pointer;color:#086548;margin-top:6px;font-size:13px}details p{white-space:pre-line;min-width:18em}td small{margin:4px 0}
+</style>
+<header>SAMVIDHAN AI &nbsp; / &nbsp; LOCAL PILOT &nbsp; / &nbsp; llama3.2:latest</header>
+<h1>100 legal questions</h1>
+<p>Three runs on a Core i5-1235U. The questions include known regression cases and direct lookups. The source matches and text checks are automated. No legal reviewer scored these answers.</p>
+<p>Across all writing and review calls, Ollama spent 774.0 s processing inputs, 230.4 s generating tokens and 68.8 s loading the model.</p>
+<section><div><b>100/100</b>Source selection checks</div><div><b>11.02 s</b>Median response with fallbacks</div>
+<div><b>36/100</b>AI rewrites retained after recheck</div><div><b>99/100</b>Wording checks including source notes</div></section>
+<p><strong>39 of 100 answers were rewritten and passed the original live checks.</strong> The live run returned source notes for 60 questions. The stricter offline checks flag 4 additional rewrites. Direct source lookup passed 100 checks. Median time for changed explanations was 15.38 s. The release target requires 100 checked rewrites.</p>
+<p>The earlier baseline had a median of 8.247 seconds. This run took 11.020 seconds at the median. The sample includes fallbacks and the comparison was not controlled for machine load.</p>
+<p>52 drafts reached model review. 48 stopped at the writing stage. 0 responses skipped rewriting. Expand a question to inspect the delivered wording and all linked pages. Rejected draft text is excluded.</p>
+<p>The selection run used 107 excerpts. The lookup and writing runs used 130. The same citation IDs were returned across the runs. Click any provision to open the physical PDF page. Writing times include fallbacks. Rejected drafts were replaced with source notes.</p>
+<p>Amber rows missed a required phrase. This can reflect different wording or a material omission. The offline recheck applies the installed rules to the saved outputs without a new model call. It would retain 36 rewrites. A remaining unmatched phrase appears under the result. This report cannot establish legal accuracy.</p>
+<nav><input type="search" id="search" aria-label="Search results" placeholder="Search results">
+<select id="view" aria-label="Writing outcome"><option value="">All results</option><option value="generated">Original AI rewrites</option><option value="fallback">Original fallbacks</option><option value="check">Unmatched wording</option><option value="refs">Cross-references</option></select>
+<select id="stage" aria-label="Last processing step"><option value="">All steps</option><option value="lookup">No writer call</option><option value="draft">Stopped at draft</option><option value="review">Reached reviewer</option></select>
+<output id="count" aria-live="polite">100 questions</output></nav>
+<div style="overflow:auto" tabindex="0" role="region" aria-label="Test results"><table><thead><tr><th>#</th><th>Question</th><th>Official source</th><th>Selection</th><th>Writing</th><th>Original wording check</th><th>Offline recheck</th></tr></thead><tbody><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>1</td><td>IT Act 10A<details><summary>Read returned text</summary>
+        <p>An electronic contract cannot be considered unenforceable solely because the offer, acceptance or withdrawal was communicated electronically. Other contract requirements still matter.</p><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=11" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=11" target="_blank" rel="noopener noreferrer">Section 10A</a><small>Information Technology Act, 2000</small><small></small></td>
+        <td>selected<small>9.50 s</small></td>
+        <td>generated<small>26.27 s</small><small>Draft 17.34 s · Audit 8.90 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>2</td><td>Are online contracts valid?<details><summary>Read returned text</summary>
+        <p>An electronic contract cannot be considered unenforceable solely because the offer, acceptance or withdrawal was communicated electronically. Other contract requirements still matter.</p><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=11" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=11" target="_blank" rel="noopener noreferrer">Section 10A</a><small>Information Technology Act, 2000</small><small></small></td>
+        <td>selected<small>3.57 s</small></td>
+        <td>generated<small>18.57 s</small><small>Draft 9.11 s · Audit 9.44 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>3</td><td>Consumer complaint deadline<details><summary>Read returned text</summary>
+        <p>The usual consumer complaint deadline is two years from when the cause of action arose. A commission may admit a late complaint if the complainant shows sufficient cause and the commission records reasons for excusing the delay.</p><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=28" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=28" target="_blank" rel="noopener noreferrer">Section 69</a><small>Consumer Protection Act, 2019</small><small></small></td>
+        <td>selected<small>3.93 s</small></td>
+        <td>legal scope changed<small>8.11 s</small><small>Draft 8.09 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>4</td><td>How many arbitrators are needed?<details><summary>Read returned text</summary>
+        <p>The parties can choose an odd number of arbitrators to be selected. If they do not decide, the default is a sole arbitrator.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=9" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=9" target="_blank" rel="noopener noreferrer">Section 10</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.75 s</small></td>
+        <td>generated<small>12.99 s</small><small>Draft 4.31 s · Audit 8.66 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>5</td><td>What is an arbitration agreement?<details><summary>Read returned text</summary>
+        <p>An arbitration agreement sends some or all of the existing or future disputes from a defined legal relationship to arbitration. It must be in writing and can be a contract clause or a separate agreement. This excerpt omits the detailed writing rules.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=7" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=7" target="_blank" rel="noopener noreferrer">Section 7</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>4.40 s</small></td>
+        <td>generated<small>19.10 s</small><small>Draft 8.79 s · Audit 10.29 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>6</td><td>When does arbitration start?<details><summary>Read returned text</summary>
+        <p>Unless the parties agree otherwise, arbitration starts when the respondent receives the request to refer that dispute to arbitration.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 21</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.41 s</small></td>
+        <td>review rejected<small>19.22 s</small><small>Draft 8.85 s · Audit 10.35 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="1" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>7</td><td>Who qualifies for free legal aid?<details><summary>Read returned text</summary>
+        <p>To seek legal aid, a person must meet at least one Section 12 criterion and the authority must see a prima facie case to bring or defend. An income affidavit may suffice unless the authority has reason to doubt it.</p><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=16" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=16" target="_blank" rel="noopener noreferrer">Section 13</a><small>Legal Services Authorities Act, 1987</small><small>at least one Section 12 criterion</small></td>
+        <td>selected<small>4.14 s</small></td>
+        <td>generated<small>15.64 s</small><small>Draft 3.75 s · Audit 11.87 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>8</td><td>Can I appeal a Lok Adalat award?<details><summary>Read returned text</summary>
+        <p>A Lok Adalat award binds the parties and is treated as a civil court decree or other court order as applicable. This section says no court appeal lies against the award. It also covers court fee refunds for specified settlements.</p><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=21" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=21" target="_blank" rel="noopener noreferrer">Section 21</a><small>Legal Services Authorities Act, 1987</small><small></small></td>
+        <td>selected<small>4.26 s</small></td>
+        <td>legal scope changed<small>8.59 s</small><small>Draft 8.57 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>9</td><td>ACA 7<details><summary>Read returned text</summary>
+        <p>An arbitration agreement sends some or all of the existing or future disputes from a defined legal relationship to arbitration. It must be in writing and can be a contract clause or a separate agreement. This excerpt omits the detailed writing rules.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=7" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=7" target="_blank" rel="noopener noreferrer">Section 7</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>4.30 s</small></td>
+        <td>generated<small>18.79 s</small><small>Draft 8.31 s · Audit 10.46 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="1" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>10</td><td>Legal Services Authorities Act Section 13<details><summary>Read returned text</summary>
+        <p>To seek legal aid, a person must meet at least one Section 12 criterion and the authority must see a prima facie case to bring or defend. An income affidavit may suffice unless the authority has reason to doubt it.</p><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=16" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=16" target="_blank" rel="noopener noreferrer">Section 13</a><small>Legal Services Authorities Act, 1987</small><small>at least one Section 12 criterion</small></td>
+        <td>selected<small>4.21 s</small></td>
+        <td>generated<small>14.67 s</small><small>Draft 3.80 s · Audit 10.86 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>11</td><td>LSA 21<details><summary>Read returned text</summary>
+        <p>A Lok Adalat award binds the parties and is treated as a civil court decree or other court order as applicable. This section says no court appeal lies against the award. It also covers court fee refunds for specified settlements.</p><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=21" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf#page=21" target="_blank" rel="noopener noreferrer">Section 21</a><small>Legal Services Authorities Act, 1987</small><small></small></td>
+        <td>selected<small>4.12 s</small></td>
+        <td>legal scope changed<small>8.54 s</small><small>Draft 8.52 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>12</td><td>ACA 10<details><summary>Read returned text</summary>
+        <p>The parties can choose an odd number of arbitrators to be selected. If they do not decide, the default is a sole arbitrator.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=9" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=9" target="_blank" rel="noopener noreferrer">Section 10</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.56 s</small></td>
+        <td>generated<small>15.42 s</small><small>Draft 6.83 s · Audit 8.58 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>13</td><td>CPA 69<details><summary>Read returned text</summary>
+        <p>The usual consumer complaint deadline is two years from when the cause of action arose. A commission may admit a late complaint if the complainant shows sufficient cause and the commission records reasons for excusing the delay.</p><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=28" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=28" target="_blank" rel="noopener noreferrer">Section 69</a><small>Consumer Protection Act, 2019</small><small></small></td>
+        <td>selected<small>4.03 s</small></td>
+        <td>legal scope changed<small>7.68 s</small><small>Draft 7.66 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>14</td><td>Consumer Protection Act Section 17<details><summary>Read returned text</summary>
+        <p>Complaints about consumer rights violations, unfair trade practices or misleading ads harming consumers as a class may go in writing or electronically to the District Collector, regional Commissioner or Central Authority.</p><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 17</a><small>Consumer Protection Act, 2019</small><small></small></td>
+        <td>selected<small>3.71 s</small></td>
+        <td>unchanged<small>9.17 s</small><small>Draft 9.16 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>15</td><td>What is RTI?<details><summary>Read returned text</summary>
+        <p>Citizens have a right to information, subject to the limits in the RTI Act.</p><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=8" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=8" target="_blank" rel="noopener noreferrer">Section 3</a><small>Right to Information Act, 2005</small><small></small></td>
+        <td>selected<small>3.24 s</small></td>
+        <td>review rejected<small>13.98 s</small><small>Draft 4.95 s · Audit 9.01 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>16</td><td>How do I file an RTI?<details><summary>Read returned text</summary>
+        <p>Send a written or electronic request to the relevant public information officer or assistant. Specify the information and pay any prescribed fee. You need no reason for asking. If you cannot write the request, the officer must help.</p><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=10" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=10" target="_blank" rel="noopener noreferrer">Section 6</a><small>Right to Information Act, 2005</small><small></small></td>
+        <td>selected<small>4.13 s</small></td>
+        <td>unchanged<small>7.27 s</small><small>Draft 7.25 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>17</td><td>Can I file an RTI without giving a reason?<details><summary>Read returned text</summary>
+        <p>Send a written or electronic request to the relevant public information officer or assistant. Specify the information and pay any prescribed fee. You need no reason for asking. If you cannot write the request, the officer must help.</p><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=10" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=10" target="_blank" rel="noopener noreferrer">Section 6</a><small>Right to Information Act, 2005</small><small></small></td>
+        <td>selected<small>4.29 s</small></td>
+        <td>unchanged<small>3.68 s</small><small>Draft 3.66 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>18</td><td>RTI reply time<details><summary>Read returned text</summary>
+        <p>The public information officer normally has 30 days from receipt to provide information or reject the request. Information concerning someone’s life or liberty must be provided within 48 hours. Special timing rules can apply.</p><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=11" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=11" target="_blank" rel="noopener noreferrer">Section 7</a><small>Right to Information Act, 2005</small><small></small></td>
+        <td>selected<small>3.88 s</small></td>
+        <td>generated<small>22.96 s</small><small>Draft 9.14 s · Audit 13.81 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>19</td><td>RTI deadline for life or liberty<details><summary>Read returned text</summary>
+        <p>The public information officer normally has 30 days from receipt to provide information or reject the request. Information concerning someone’s life or liberty must be provided within 48 hours. Special timing rules can apply.</p><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=11" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=11" target="_blank" rel="noopener noreferrer">Section 7</a><small>Right to Information Act, 2005</small><small></small></td>
+        <td>selected<small>3.99 s</small></td>
+        <td>generated<small>21.23 s</small><small>Draft 9.69 s · Audit 11.52 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>20</td><td>Section 9 of the Right to Information Act, 2005<details><summary>Read returned text</summary>
+        <p>An officer can deny entry if disclosure would infringe copyright belonging to someone other than the State.</p><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cic.gov.in/sites/default/files/RTI-Act_English.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 9</a><small>Right to Information Act, 2005</small><small></small></td>
+        <td>selected<small>3.63 s</small></td>
+        <td>generated<small>13.28 s</small><small>Draft 4.71 s · Audit 8.54 s</small></td>
+        <td>Matched<small></small></td>
+        <td>would fall back<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>21</td><td>What makes a contract valid?<details><summary>Read returned text</summary>
+        <p>A valid contract typically requires free consent, legally capable parties, lawful consideration and a lawful purpose. The agreement must not be expressly void.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">Section 10</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.49 s</small></td>
+        <td>generated<small>16.82 s</small><small>Draft 9.15 s · Audit 7.62 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>22</td><td>Who can sign a contract?<details><summary>Read returned text</summary>
+        <p>You must have reached legal adulthood under the applicable law, be of a sound mind and face no legal disqualification to contract.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 11</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.50 s</small></td>
+        <td>generated<small>16.63 s</small><small>Draft 8.75 s · Audit 7.85 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>23</td><td>What is free consent?<details><summary>Read returned text</summary>
+        <p>Consent must be free from coercion, fraud, misrepresentation and undue influence, as well as certain mistakes that caused the person to agree.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 14</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.53 s</small></td>
+        <td>generated<small>19.84 s</small><small>Draft 9.39 s · Audit 10.41 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>24</td><td>Breach of contract<details><summary>Read returned text</summary>
+        <p>Compensation for breach of contract generally covers losses that arise naturally or that both parties knew were likely when contracting. Remote or indirect losses are excluded.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">Section 73</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.44 s</small></td>
+        <td>review rejected<small>18.24 s</small><small>Draft 7.48 s · Audit 10.71 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>25</td><td>I accidentally sent money to the wrong person. What does the law say?<details><summary>Read returned text</summary>
+        <p>Money paid or goods delivered by mistake or under coercion must be returned.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">Section 72</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.42 s</small></td>
+        <td>legal scope changed<small>7.90 s</small><small>Draft 7.87 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>26</td><td>Money sent by mistake<details><summary>Read returned text</summary>
+        <p>Money paid or goods delivered by mistake or under coercion must be returned.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">Section 72</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>2.97 s</small></td>
+        <td>legal scope changed<small>3.69 s</small><small>Draft 3.65 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>27</td><td>What is a contingent contract?<details><summary>Read returned text</summary>
+        <p>A contingent contract depends on whether a separate event happens or fails to happen.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=20" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=20" target="_blank" rel="noopener noreferrer">Section 31</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.15 s</small></td>
+        <td>legal scope changed<small>4.34 s</small><small>Draft 4.28 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>28</td><td>ICA 7<details><summary>Read returned text</summary>
+        <p>Acceptance must be unconditional. Follow the requested method or, if none is specified, use a usual and reasonable method.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">Section 7</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.35 s</small></td>
+        <td>unsafe assertion or reference<small>2.86 s</small><small>Draft 2.82 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>29</td><td>Article 21<details><summary>Read returned text</summary>
+        <p>A person&#x27;s life or personal liberty can be taken away by the State only through a procedure established by law.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">Article 21</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.18 s</small></td>
+        <td>generated<small>15.10 s</small><small>Draft 8.01 s · Audit 7.05 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>30</td><td>Article 21A<details><summary>Read returned text</summary>
+        <p>The State must provide free and compulsory education for children aged 6 to 14, as the law provides.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">Article 21A</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.17 s</small></td>
+        <td>legal scope changed<small>7.67 s</small><small>Draft 7.63 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>31</td><td>Article 14<details><summary>Read returned text</summary>
+        <p>The State must treat everyone equally before the law and give everyone equal legal protection in India, as stated by law.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=37" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=37" target="_blank" rel="noopener noreferrer">Article 14</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.02 s</small></td>
+        <td>generated<small>17.62 s</small><small>Draft 9.78 s · Audit 7.81 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>32</td><td>BNS 303<details><summary>Read returned text</summary>
+        <p>Theft means dishonestly moving someone’s movable property out of their possession without their consent to take it.
+
+Theft generally carries up to three years in prison, a fine, or both. Repeat convictions carry a higher penalty. For a first conviction involving less than ₹5,000, returning the value or restoring the property brings community service under this provision.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=78" target="_blank" rel="noopener noreferrer">PDF 1</a> <a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=79" target="_blank" rel="noopener noreferrer">PDF 2</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=78" target="_blank" rel="noopener noreferrer">Section 303</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>6.00 s</small></td>
+        <td>legal scope changed<small>12.69 s</small><small>Draft 12.66 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>33</td><td>BNS 103<details><summary>Read returned text</summary>
+        <p>The punishment for murder is life imprisonment or death, with possible liability for a fine.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=34" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=34" target="_blank" rel="noopener noreferrer">Section 103</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>3.24 s</small></td>
+        <td>unchanged<small>4.95 s</small><small>Draft 4.92 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>34</td><td>BNSS 173<details><summary>Read returned text</summary>
+        <p>To report a cognizable offence, tell the officer in charge of a police station orally or electronically, regardless of where it happened. Sign an electronic report within three days. The informant or victim can get a free copy.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=52" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=52" target="_blank" rel="noopener noreferrer">Section 173</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.52 s</small></td>
+        <td>legal scope changed<small>7.25 s</small><small>Draft 7.23 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>35</td><td>BSA 63<details><summary>Read returned text</summary>
+        <p>Electronic records can be used as evidence if the legal conditions are met. These include requirements about how the record was produced and a certificate identifying it and explaining the process.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 63</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>4.18 s</small></td>
+        <td>review rejected<small>46.42 s</small><small>Draft 2.92 s · Audit 43.47 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>36</td><td>BSA 57<details><summary>Read returned text</summary>
+        <p>Primary evidence refers to the document itself presented for the court to inspect.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=20" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=20" target="_blank" rel="noopener noreferrer">Section 57</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>3.35 s</small></td>
+        <td>generated<small>12.05 s</small><small>Draft 5.79 s · Audit 6.22 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>37</td><td>BSA 58<details><summary>Read returned text</summary>
+        <p>Secondary evidence can include certified copies, certain other copies, admissions and some accounts of a document’s contents. Separate rules govern when it can be used.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=21" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=21" target="_blank" rel="noopener noreferrer">Section 58</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>3.88 s</small></td>
+        <td>legal scope changed<small>8.89 s</small><small>Draft 8.87 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>38</td><td>What is theft?<details><summary>Read returned text</summary>
+        <p>Theft refers to dishonestly moving someone’s movable property out of their possession without their consent to take it.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=78" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=78" target="_blank" rel="noopener noreferrer">Section 303</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>3.50 s</small></td>
+        <td>generated<small>13.76 s</small><small>Draft 5.41 s · Audit 8.29 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>39</td><td>What is the punishment for theft?<details><summary>Read returned text</summary>
+        <p>Theft generally carries up to three years in prison, a fine, or both. Repeat convictions carry a higher penalty. For a first conviction involving less than ₹5,000, returning the value or restoring the property brings community service under this provision.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=79" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=79" target="_blank" rel="noopener noreferrer">Section 303</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.41 s</small></td>
+        <td>review rejected<small>20.63 s</small><small>Draft 7.58 s · Audit 13.01 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>40</td><td>How do I file an FIR?<details><summary>Read returned text</summary>
+        <p>To report a cognizable offence, tell the officer in charge of a police station orally or electronically, regardless of where it happened. Sign an electronic report within three days. The informant or victim can get a free copy.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=52" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=52" target="_blank" rel="noopener noreferrer">Section 173</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.49 s</small></td>
+        <td>legal scope changed<small>7.02 s</small><small>Draft 7.00 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>41</td><td>Right to education<details><summary>Read returned text</summary>
+        <p>The State must provide free and compulsory education for children aged 6 to 14, as the law provides.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">Article 21A</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.24 s</small></td>
+        <td>legal scope changed<small>4.64 s</small><small>Draft 4.57 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>42</td><td>freedom of speech<details><summary>Read returned text</summary>
+        <p>Citizens enjoy freedom of speech and expression. This excerpt covers only that freedom and omits the restrictions.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=40" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=40" target="_blank" rel="noopener noreferrer">Article 19</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.23 s</small></td>
+        <td>generated<small>14.68 s</small><small>Draft 5.45 s · Audit 9.21 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>43</td><td>What is anticipatory bail?<details><summary>Read returned text</summary>
+        <p>If you reasonably fear arrest over a non-bailable offence, you can apply to the High Court or Court of Session for anticipatory bail. The court decides whether to grant it. Exceptions apply.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=146" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=146" target="_blank" rel="noopener noreferrer">Section 482</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.23 s</small></td>
+        <td>generated<small>16.37 s</small><small>Draft 7.00 s · Audit 9.35 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>44</td><td>What is primary evidence?<details><summary>Read returned text</summary>
+        <p>Primary evidence refers to the document itself presented for the court to inspect.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=20" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=20" target="_blank" rel="noopener noreferrer">Section 57</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>3.29 s</small></td>
+        <td>generated<small>13.19 s</small><small>Draft 5.77 s · Audit 7.39 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>45</td><td>What is electronic evidence?<details><summary>Read returned text</summary>
+        <p>Electronic records can be used as evidence if the legal conditions are met. These include requirements about how the record was produced and a certificate identifying it and explaining the process.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 63</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>3.86 s</small></td>
+        <td>review rejected<small>46.79 s</small><small>Draft 5.21 s · Audit 41.56 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>46</td><td>What is defamation?<details><summary>Read returned text</summary>
+        <p>Defamation can involve making or publishing a claim about someone with intent to harm their reputation or knowledge or reason to believe it will do so. Exceptions apply.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=99" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=99" target="_blank" rel="noopener noreferrer">Section 356</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>3.78 s</small></td>
+        <td>legal scope changed<small>8.04 s</small><small>Draft 7.99 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>47</td><td>What is cheating?<details><summary>Read returned text</summary>
+        <p>Cheating involves deception that leads someone to hand over or allow retention of property, or intentionally induces an act or omission that causes or risks harm.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=86" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=86" target="_blank" rel="noopener noreferrer">Section 318</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>3.59 s</small></td>
+        <td>legal scope changed<small>4.51 s</small><small>Draft 4.48 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>48</td><td>burden of proof<details><summary>Read returned text</summary>
+        <p>If you ask a court to decide a right or liability based on facts you assert, you usually have to prove those facts</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=32" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=32" target="_blank" rel="noopener noreferrer">Section 104</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>3.60 s</small></td>
+        <td>generated<small>14.64 s</small><small>Draft 5.37 s · Audit 9.24 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>49</td><td>right to life<details><summary>Read returned text</summary>
+        <p>A person&#x27;s life or personal liberty can be taken away by the State only through a procedure established by law.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">Article 21</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.15 s</small></td>
+        <td>generated<small>14.51 s</small><small>Draft 7.49 s · Audit 7.01 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>50</td><td>What is the punishment for murder?<details><summary>Read returned text</summary>
+        <p>The punishment for murder is life imprisonment or death, with possible liability for a fine.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=34" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf#page=34" target="_blank" rel="noopener noreferrer">Section 103</a><small>Bharatiya Nyaya Sanhita, 2023</small><small></small></td>
+        <td>selected<small>3.42 s</small></td>
+        <td>unchanged<small>6.42 s</small><small>Draft 6.40 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>51</td><td>Which types of discrimination does Article 15 address?<details><summary>Read returned text</summary>
+        <p>The State cannot discriminate against citizens solely because of religion, race, caste, sex or birthplace.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=37" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=37" target="_blank" rel="noopener noreferrer">Article 15</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.34 s</small></td>
+        <td>legal scope changed<small>4.82 s</small><small>Draft 4.81 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>52</td><td>What does Article 16 say about jobs?<details><summary>Read returned text</summary>
+        <p>Citizens have an equal opportunity to apply for government jobs and appointments.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=39" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=39" target="_blank" rel="noopener noreferrer">Article 16</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.06 s</small></td>
+        <td>unchanged<small>3.44 s</small><small>Draft 3.43 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>53</td><td>Explain Article 17 in plain English.<details><summary>Read returned text</summary>
+        <p>Untouchability has been abolished. Practising it in any form is forbidden.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=40" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=40" target="_blank" rel="noopener noreferrer">Article 17</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.24 s</small></td>
+        <td>generated<small>9.54 s</small><small>Draft 2.29 s · Audit 7.23 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>54</td><td>Does Article 20 deal with later criminal laws?<details><summary>Read returned text</summary>
+        <p>A person cannot be convicted under a later criminal law or face a harsher retrospective penalty. It also protects against being prosecuted and punished twice for the same offence and being forced to testify against oneself as an accused person.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">Article 20</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>4.12 s</small></td>
+        <td>legal scope changed<small>6.61 s</small><small>Draft 6.60 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>55</td><td>What arrest safeguards appear in Article 22?<details><summary>Read returned text</summary>
+        <p>An arrested person generally has the right to know the grounds for arrest promptly and to consult and be defended by a lawyer of their choice. Exceptions apply.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" target="_blank" rel="noopener noreferrer">Article 22</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.67 s</small></td>
+        <td>invalid protected edit<small>6.10 s</small><small>Draft 6.08 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>56</td><td>What does Article 23 prohibit?<details><summary>Read returned text</summary>
+        <p>Human trafficking, forced labour and similar practices are illegal.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" target="_blank" rel="noopener noreferrer">Article 23</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>2.99 s</small></td>
+        <td>generated<small>15.34 s</small><small>Draft 5.89 s · Audit 9.44 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>57</td><td>What does Article 24 say about children in factories?<details><summary>Read returned text</summary>
+        <p>Children under 14 are not allowed to work in factories, mines or other hazardous jobs.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" target="_blank" rel="noopener noreferrer">Article 24</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>2.97 s</small></td>
+        <td>generated<small>14.84 s</small><small>Draft 7.25 s · Audit 7.58 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="1">
+        <td>58</td><td>Explain religious freedom under Article 25.<details><summary>Read returned text</summary>
+        <p>Individuals have the right to practice, observe and disseminate their faith, subject to public order, morality, health and other fundamental rights.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" target="_blank" rel="noopener noreferrer">Article 25</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.55 s</small></td>
+        <td>generated<small>14.78 s</small><small>Draft 6.13 s · Audit 8.64 s</small></td>
+        <td>Check wording<small>religion</small></td>
+        <td>would fall back<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>59</td><td>Which court does Article 32 refer to?<details><summary>Read returned text</summary>
+        <p>You can approach the Supreme Court to enforce the fundamental rights in this part of the Constitution.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=50" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=50" target="_blank" rel="noopener noreferrer">Article 32</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.19 s</small></td>
+        <td>review rejected<small>16.71 s</small><small>Draft 7.13 s · Audit 9.56 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>60</td><td>What is the purpose of Article 39A?<details><summary>Read returned text</summary>
+        <p>The State should provide free legal aid so that the absence of money or other barriers does not prevent access to justice.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=53" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=53" target="_blank" rel="noopener noreferrer">Article 39A</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.58 s</small></td>
+        <td>generated<small>16.70 s</small><small>Draft 7.48 s · Audit 9.21 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>61</td><td>What is the objective of Article 44?<details><summary>Read returned text</summary>
+        <p>The State should work towards implementing a uniform civil code across India. This provision states a goal.</p><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=54" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=54" target="_blank" rel="noopener noreferrer">Article 44</a><small>Constitution of India</small><small></small></td>
+        <td>selected<small>3.08 s</small></td>
+        <td>generated<small>14.53 s</small><small>Draft 6.37 s · Audit 8.13 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>62</td><td>When is withdrawal possible under ICA Section 5?<details><summary>Read returned text</summary>
+        <p>A proposal or acceptance can be withdrawn before its communication becomes complete against the person withdrawing it. The timing differs for each party.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">Section 5</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.91 s</small></td>
+        <td>legal scope changed<small>5.13 s</small><small>Draft 5.12 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>63</td><td>What counts as acceptance under ICA 8?<details><summary>Read returned text</summary>
+        <p>Doing what an offer asks or accepting the consideration offered for a reciprocal promise can count as acceptance.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">Section 8</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.42 s</small></td>
+        <td>legal scope changed<small>6.85 s</small><small>Draft 6.84 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>64</td><td>What is an implied promise under ICA 9?<details><summary>Read returned text</summary>
+        <p>A promise is express when made in words and implied when made through conduct.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=12" target="_blank" rel="noopener noreferrer">Section 9</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.37 s</small></td>
+        <td>invalid protected edit<small>4.62 s</small><small>Draft 4.60 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>65</td><td>Explain contractual capacity under ICA 12.<details><summary>Read returned text</summary>
+        <p>What matters is whether the person understood the contract and could reasonably judge its effect on their interests when they made it.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 12</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.50 s</small></td>
+        <td>unsafe assertion or reference<small>6.09 s</small><small>Draft 6.07 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>66</td><td>How does ICA Section 13 define consent?<details><summary>Read returned text</summary>
+        <p>Consent means agreeing to the same thing in the same sense.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 13</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.24 s</small></td>
+        <td>invalid protected edit<small>4.96 s</small><small>Draft 4.95 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>67</td><td>What if both sides are mistaken under ICA 20?<details><summary>Read returned text</summary>
+        <p>If both parties are mistaken about an essential fact, the agreement is void. A wrong opinion about value alone does not count.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=16" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=16" target="_blank" rel="noopener noreferrer">Section 20</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.63 s</small></td>
+        <td>legal scope changed<small>4.39 s</small><small>Draft 4.37 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>68</td><td>What if only one side makes a mistake under ICA 22?<details><summary>Read returned text</summary>
+        <p>A factual mistake by just one party does not by itself make a contract voidable.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=16" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=16" target="_blank" rel="noopener noreferrer">Section 22</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.46 s</small></td>
+        <td>legal scope changed<small>6.44 s</small><small>Draft 6.41 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>69</td><td>What does ICA 26 say about marriage restraints?<details><summary>Read returned text</summary>
+        <p>An agreement restricting the marriage of someone other than a minor is void.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=18" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=18" target="_blank" rel="noopener noreferrer">Section 26</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.34 s</small></td>
+        <td>quantity changed<small>3.27 s</small><small>Draft 3.25 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>70</td><td>When is a vague agreement void under ICA 29?<details><summary>Read returned text</summary>
+        <p>An agreement is void if its meaning is unclear, and it cannot be made clear.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=19" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=19" target="_blank" rel="noopener noreferrer">Section 29</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.22 s</small></td>
+        <td>generated<small>10.47 s</small><small>Draft 3.53 s · Audit 6.92 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>71</td><td>What is the duty under ICA 37?<details><summary>Read returned text</summary>
+        <p>Parties must perform or offer to perform their promises unless the law excuses them. Representatives generally take over after death unless the contract indicates otherwise.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=21" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=21" target="_blank" rel="noopener noreferrer">Section 37</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.62 s</small></td>
+        <td>unchanged<small>6.49 s</small><small>Draft 6.47 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>72</td><td>Explain third party performance under ICA 41.<details><summary>Read returned text</summary>
+        <p>Once you accept performance from a third person, you cannot also demand it from the original promisor.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 41</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.42 s</small></td>
+        <td>quantity changed<small>3.98 s</small><small>Draft 3.97 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>73</td><td>What happens to impossible agreements under ICA 56?<details><summary>Read returned text</summary>
+        <p>An agreement to do something inherently impossible is null and void. This excerpt only covers impossibility from the start.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=25" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=25" target="_blank" rel="noopener noreferrer">Section 56</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.46 s</small></td>
+        <td>generated<small>10.11 s</small><small>Draft 2.69 s · Audit 7.41 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>74</td><td>Explain replacing a contract under ICA 62.<details><summary>Read returned text</summary>
+        <p>If both parties agree to replace, cancel or change a contract, they need not perform the original contract.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=27" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=27" target="_blank" rel="noopener noreferrer">Section 62</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.51 s</small></td>
+        <td>legal scope changed<small>5.66 s</small><small>Draft 5.64 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>75</td><td>Can performance be waived under ICA 63?<details><summary>Read returned text</summary>
+        <p>The person owed performance can waive all or part of it, allow more time or accept another form of satisfaction.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=27" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=27" target="_blank" rel="noopener noreferrer">Section 63</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.50 s</small></td>
+        <td>legal scope changed<small>4.80 s</small><small>Draft 4.78 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>76</td><td>Who has duties under ICA 71?<details><summary>Read returned text</summary>
+        <p>Someone who takes custody of lost goods has the responsibilities of a person entrusted with another’s goods.</p><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf#page=29" target="_blank" rel="noopener noreferrer">Section 71</a><small>Indian Contract Act, 1872</small><small></small></td>
+        <td>selected<small>3.41 s</small></td>
+        <td>legal scope changed<small>3.91 s</small><small>Draft 3.89 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>77</td><td>Can I meet my lawyer during questioning under BNSS 38?<details><summary>Read returned text</summary>
+        <p>An arrested person may meet a lawyer of their choice during police questioning. This right does not extend to having the lawyer present throughout.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=15" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=15" target="_blank" rel="noopener noreferrer">Section 38</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.02 s</small></td>
+        <td>unchanged<small>4.64 s</small><small>Draft 4.63 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>78</td><td>Explain arrest without warrant under BNSS 47.<details><summary>Read returned text</summary>
+        <p>When arresting someone without a warrant, the person making the arrest must promptly explain the grounds. For bailable offences, police must also explain the right to bail.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=17" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=17" target="_blank" rel="noopener noreferrer">Section 47</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.21 s</small></td>
+        <td>legal scope changed<small>3.79 s</small><small>Draft 3.77 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>79</td><td>Who must be informed under BNSS 48?<details><summary>Read returned text</summary>
+        <p>The person making an arrest must promptly tell a relative, friend or other nominated person where the arrested person is held and inform the designated district police officer.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=17" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=17" target="_blank" rel="noopener noreferrer">Section 48</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.19 s</small></td>
+        <td>invalid protected edit<small>6.74 s</small><small>Draft 6.72 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>80</td><td>How long can police detain someone under BNSS 58?<details><summary>Read returned text</summary>
+        <p>After an arrest without a warrant, police may hold someone only for a reasonable time. Without a magistrate’s special order, the limit is 24 hours, excluding necessary travel to court.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=19" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf#page=19" target="_blank" rel="noopener noreferrer">Section 58</a><small>Bharatiya Nagarik Suraksha Sanhita, 2023</small><small></small></td>
+        <td>selected<small>4.25 s</small></td>
+        <td>generated<small>16.39 s</small><small>Draft 6.51 s · Audit 9.87 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>81</td><td>What evidence is usually needed under BSA 59?<details><summary>Read returned text</summary>
+        <p>Documents generally need primary evidence unless an exception applies.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=21" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=21" target="_blank" rel="noopener noreferrer">Section 59</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>3.54 s</small></td>
+        <td>legal scope changed<small>5.83 s</small><small>Draft 5.82 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>82</td><td>Explain BSA 60 on secondary evidence.<details><summary>Read returned text</summary>
+        <p>Secondary evidence may be allowed in specific situations, such as loss of the original. The conditions and permitted type of evidence depend on the reason.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 60</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small></small></td>
+        <td>selected<small>4.22 s</small></td>
+        <td>review rejected<small>27.02 s</small><small>Draft 5.36 s · Audit 21.64 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="1" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>83</td><td>Can a digital record be rejected under BSA 61?<details><summary>Read returned text</summary>
+        <p>A record cannot be rejected merely because it is digital. Section 63 still applies.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 61</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small>Section 63 still applies.</small></td>
+        <td>selected<small>3.70 s</small></td>
+        <td>generated<small>12.11 s</small><small>Draft 3.98 s · Audit 8.11 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="1" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>84</td><td>What provision does BSA 62 refer to?<details><summary>Read returned text</summary>
+        <p>Section 63 outlines how the contents of electronic records may be proved.</p><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 62</a><small>Bharatiya Sakshya Adhiniyam, 2023</small><small>Section 63</small></td>
+        <td>selected<small>3.67 s</small></td>
+        <td>generated<small>13.12 s</small><small>Draft 5.25 s · Audit 7.86 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>85</td><td>When is court intervention permitted under ACA 5?<details><summary>Read returned text</summary>
+        <p>In matters governed by this Part, judicial authorities may intervene only where this Part allows it.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=7" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=7" target="_blank" rel="noopener noreferrer">Section 5</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.58 s</small></td>
+        <td>review rejected<small>14.82 s</small><small>Draft 6.78 s · Audit 8.02 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>86</td><td>What does ACA 18 say about fairness?<details><summary>Read returned text</summary>
+        <p>In arbitration, both sides must receive equal treatment and a full opportunity to present their case.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 18</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.45 s</small></td>
+        <td>legal scope changed<small>7.07 s</small><small>Draft 7.05 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>87</td><td>Who sets procedural rules under ACA 19?<details><summary>Read returned text</summary>
+        <p>Subject to this Part, the parties will agree on arbitration procedure. Without agreement the tribunal may choose an appropriate procedure, including how to assess evidence.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 19</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.79 s</small></td>
+        <td>generated<small>18.57 s</small><small>Draft 5.08 s · Audit 13.48 s</small></td>
+        <td>Matched<small></small></td>
+        <td>would fall back<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>88</td><td>Who chooses the place of arbitration under ACA 20?<details><summary>Read returned text</summary>
+        <p>The parties can agree on the place of arbitration. Otherwise the tribunal decides based on the circumstances, including convenience. Unless agreed otherwise, it can meet elsewhere for specified purposes.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 20</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>4.02 s</small></td>
+        <td>review rejected<small>17.75 s</small><small>Draft 5.23 s · Audit 12.51 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>89</td><td>Which language is used under ACA 22?<details><summary>Read returned text</summary>
+        <p>The parties may agree on one or more languages for arbitration. If they cannot agree, the tribunal chooses. This excerpt covers the initial choice only.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=13" target="_blank" rel="noopener noreferrer">Section 22</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.85 s</small></td>
+        <td>quantity changed<small>5.25 s</small><small>Draft 5.23 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>90</td><td>Is the award final under ACA 35?<details><summary>Read returned text</summary>
+        <p>Subject to this Part, an arbitral award is final and binds the parties and those claiming under them.</p><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=21" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf#page=21" target="_blank" rel="noopener noreferrer">Section 35</a><small>Arbitration and Conciliation Act, 1996</small><small></small></td>
+        <td>selected<small>3.42 s</small></td>
+        <td>review rejected<small>13.70 s</small><small>Draft 5.97 s · Audit 7.71 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>91</td><td>How does IT Act Section 4 recognise digital writing?<details><summary>Read returned text</summary>
+        <p>Where the Act applies, electronic records can fulfill a writing or print requirement if made available electronically and accessible for later use.</p><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=9" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=9" target="_blank" rel="noopener noreferrer">Section 4</a><small>Information Technology Act, 2000</small><small></small></td>
+        <td>selected<small>3.51 s</small></td>
+        <td>generated<small>15.74 s</small><small>Draft 5.52 s · Audit 10.20 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>92</td><td>What makes an electronic signature acceptable under IT Act Section 5?<details><summary>Read returned text</summary>
+        <p>Where the Act applies, a digital signature can fulfill a signature requirement if affixed as prescribed by the Central Government.</p><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=9" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=9" target="_blank" rel="noopener noreferrer">Section 5</a><small>Information Technology Act, 2000</small><small></small></td>
+        <td>selected<small>3.68 s</small></td>
+        <td>generated<small>17.05 s</small><small>Draft 5.08 s · Audit 11.96 s</small></td>
+        <td>Matched<small></small></td>
+        <td>would fall back<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>93</td><td>Are electronic records audited under IT Act Section 7A?<details><summary>Read returned text</summary>
+        <p>Existing legal audit requirements also apply to documents, records and information that are processed and kept electronically.</p><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=10" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=10" target="_blank" rel="noopener noreferrer">Section 7A</a><small>Information Technology Act, 2000</small><small></small></td>
+        <td>selected<small>3.46 s</small></td>
+        <td>generated<small>16.20 s</small><small>Draft 7.07 s · Audit 9.12 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>94</td><td>Who sent an electronic record under IT Act Section 11?<details><summary>Read returned text</summary>
+        <p>An electronic record is attributed to the originator if sent by them, by someone authorised for that record, or by an automatic system programmed by or for them.</p><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=11" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://py.gov.in/sites/default/files/information-technology-act-20003.pdf#page=11" target="_blank" rel="noopener noreferrer">Section 11</a><small>Information Technology Act, 2000</small><small></small></td>
+        <td>selected<small>4.00 s</small></td>
+        <td>legal scope changed<small>5.29 s</small><small>Draft 5.27 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="1" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>95</td><td>Where does a CPA 24 appeal go?<details><summary>Read returned text</summary>
+        <p>A person aggrieved by a Central Authority order under Section 20 or 21 may file an appeal to the National Commission within 30 days of receiving the order.</p><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=16" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=16" target="_blank" rel="noopener noreferrer">Section 24</a><small>Consumer Protection Act, 2019</small><small>Central Authority order under Section 20 or 21</small></td>
+        <td>selected<small>3.69 s</small></td>
+        <td>generated<small>11.57 s</small><small>Draft 3.26 s · Audit 8.30 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="rejected" data-missing="0">
+        <td>96</td><td>When may a District Commission review its order under CPA 40?<details><summary>Read returned text</summary>
+        <p>The District Commission may review its own order for an error apparent on the record, on its own initiative or on a party’s application within 30 days of the order.</p><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=22" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf#page=22" target="_blank" rel="noopener noreferrer">Section 40</a><small>Consumer Protection Act, 2019</small><small></small></td>
+        <td>selected<small>3.89 s</small></td>
+        <td>invalid protected edit<small>7.19 s</small><small>Draft 7.17 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="generated" data-missing="0">
+        <td>97</td><td>Explain gender discrimination under Code on Wages Section 3.<details><summary>Read returned text</summary>
+        <p>The same employer cannot discriminate in pay based on gender grounds for the same or similar work at an establishment or its units.</p><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=5" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=5" target="_blank" rel="noopener noreferrer">Section 3</a><small>Code on Wages, 2019</small><small></small></td>
+        <td>selected<small>3.67 s</small></td>
+        <td>generated<small>19.30 s</small><small>Draft 7.25 s · Audit 12.03 s</small></td>
+        <td>Matched<small></small></td>
+        <td>retained<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>98</td><td>What must an employer pay under Code on Wages Section 5?<details><summary>Read returned text</summary>
+        <p>An employer must pay at least the minimum wage notified by the appropriate government. This excerpt does not specify the rate.</p><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=6" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=6" target="_blank" rel="noopener noreferrer">Section 5</a><small>Code on Wages, 2019</small><small></small></td>
+        <td>selected<small>3.69 s</small></td>
+        <td>unchanged<small>6.23 s</small><small>Draft 6.21 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="draft" data-outcome="unchanged" data-missing="0">
+        <td>99</td><td>What is the monthly deadline under Code on Wages Section 17?<details><summary>Read returned text</summary>
+        <p>For monthly pay, the usual deadline is the end of the seventh day of the following month. Other pay cycles and leaving a job have different rules. Government directions or other laws may change the deadline.</p><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=9" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=9" target="_blank" rel="noopener noreferrer">Section 17</a><small>Code on Wages, 2019</small><small></small></td>
+        <td>selected<small>4.25 s</small></td>
+        <td>unchanged<small>3.63 s</small><small>Draft 3.61 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr><tr data-ref="0" data-stage="review" data-outcome="rejected" data-missing="0">
+        <td>100</td><td>Are deductions allowed under Code on Wages Section 18?<details><summary>Read returned text</summary>
+        <p>Only deductions authorised under this Code are allowed from wages. This excerpt does not list all permitted deductions.</p><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=9" target="_blank" rel="noopener noreferrer">PDF 1</a></details></td>
+        <td><a href="https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf#page=9" target="_blank" rel="noopener noreferrer">Section 18</a><small>Code on Wages, 2019</small><small></small></td>
+        <td>selected<small>3.40 s</small></td>
+        <td>review rejected<small>11.81 s</small><small>Draft 2.85 s · Audit 8.94 s</small></td>
+        <td>Matched<small></small></td>
+        <td>original fallback<small></small></td></tr></tbody></table></div>
+<script>
+const stage=document.querySelector('#stage'),search=document.querySelector('#search'),view=document.querySelector('#view');
+function filter(){let n=0;
+for(const row of document.querySelectorAll('tbody tr')){
+const match=!view.value||(view.value==='refs'?row.dataset.ref==='1':view.value==='check'?row.dataset.missing==='1':view.value==='fallback'?row.dataset.outcome!=='generated':row.dataset.outcome===view.value);
+row.hidden=!match||(stage.value&&stage.value!==row.dataset.stage)||!row.textContent.toLowerCase().includes(search.value.toLowerCase());if(!row.hidden)n++;
+}document.querySelector('#count').textContent=n+' questions';}
+search.oninput=filter;view.onchange=filter;stage.onchange=filter;
+</script></html>

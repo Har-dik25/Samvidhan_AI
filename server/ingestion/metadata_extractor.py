@@ -3,7 +3,7 @@ Metadata Extractor — Infer structured metadata from legal documents
 using folder structure, filename patterns, and content analysis.
 """
 import re
-import uuid
+import hashlib
 import logging
 from pathlib import Path
 from datetime import datetime
@@ -146,22 +146,23 @@ def extract_metadata(parsed_doc: dict, dataset_root: Path) -> dict:
     file_path = Path(parsed_doc["file_path"])
     text = parsed_doc.get("raw_text", "")
 
-    # Relative path from dataset root
-    try:
-        rel_path = file_path.relative_to(dataset_root)
-        folder_path = str(rel_path.parent)
-    except ValueError:
-        folder_path = str(file_path.parent)
-
+    # Candidate identity is local to the staging dataset. Approval assigns the official Act ID.
+    rel_path = file_path.resolve().relative_to(dataset_root.resolve())
+    folder_path = str(rel_path.parent)
+    rel_name = rel_path.as_posix()
+    doc_id = hashlib.sha256(rel_name.encode()).hexdigest()
+    version_id = hashlib.sha256((doc_id + ":" + text).encode()).hexdigest()
     metadata = {
-        "doc_id": str(uuid.uuid4()),
+        "doc_id": doc_id,
+        "version_id": version_id,
+        "review_status": "pending",
         "file_name": parsed_doc["file_name"],
         "file_path": str(file_path),
         "title": _extract_title(parsed_doc["file_name"]),
         "doc_type": _infer_doc_type(text, parsed_doc["file_name"], folder_path),
         "year": _extract_year(text, parsed_doc["file_name"]),
         "category": _infer_category(folder_path),
-        "jurisdiction": "India",
+        "jurisdiction": None,
         "num_pages": parsed_doc.get("num_pages", 0),
         "num_characters": len(text),
         "extraction_method": parsed_doc.get("extraction_method", "unknown"),

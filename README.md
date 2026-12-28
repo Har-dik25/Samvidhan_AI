@@ -1,168 +1,62 @@
-# ⚖️ Samvidhan AI — High-Precision Extractive Legal Intelligence Engine
+# Samvidhan AI
 
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)](https://fastapi.tiangolo.com/)
-[![React](https://img.shields.io/badge/React-18-61DAFB.svg)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-5-646CFF.svg)](https://vitejs.dev/)
-[![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Store-FF6F61.svg)](https://www.trychroma.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+Open the [100-question report](docs/LEGAL100_RESULTS.html) locally or download the [CSV](docs/LEGAL100_RESULTS.csv). See the [evaluation notes](docs/OLLAMA.md#local-pilot-results) for timing, coverage and limitations.
 
-**Samvidhan AI** (LegalMind) is a deterministic, enterprise-grade Legal Retrieval-Augmented System engineered specifically for the **Republic of India's Legal Corpus**. 
+For optional key-free local AI matching, follow the [Ollama setup and deployment guide](docs/OLLAMA.md). The base Compose file runs source lookup alone.
 
-Operating in **Zero-LLM Extractive AI Overview Mode**, it eliminates generative hallucination by synthesizing structured, authoritative legal answers directly from verified legislative enactments and landmark Supreme Court jurisprudence in sub-second response times.
+Start at the [local assistant](http://127.0.0.1:5173/app/assistant) after launching Vite and the API. Sign in to open chat directly. New accounts are available only where registration is enabled. Use synthetic or redacted questions for the pilot.
 
----
+The frontend includes chat, chat history, document tools inside chat, citation previews and account settings. Old dashboard and workspace links redirect to the assistant. Existing server records have been preserved. If you need old matter records or memos, retain a backup and the previous client before upgrading.
 
-## 🏛️ Comprehensive Statutory Corpus
+**Research coverage** includes 130 page-linked excerpts from sixteen official publications. Seven local compilations remain quarantined and zero passages have human approval. Try `Article 21`, `BNS 303`, `BNSS 173`, `BSA 63`, `RTI 7` `ICA 73`, `IT Act 10A`, `CPA 69`, `ACA 7`, `LSA 13`, `SGA 15` `SRA 37`, `IPA 9` or `TPA 122`. Publication results are partial and cannot establish applicability on a particular date. Existing Chroma, BM25 and chunk files predate the review process. See the [source review and indexing guide](server/ingestion/REVIEWED_CORPUS.md).
 
-The engine is grounded across **3,840+ granular statutory and precedent chunks**:
+Choose Write and check at the top of the chat for a locally composed explanation or Source notes only for the catalog text. Unverified drafts fall back to the source notes. Click a citation for the original excerpt or ask for a quote. See the [private pilot deployment guide](docs/PILOT_DEPLOYMENT.md).
 
-- **Bharatiya Nyaya Sanhita (BNS), 2023** *(Act No. 45 of 2023 — replacing IPC 1860)*
-- **Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023** *(Act No. 46 of 2023 — replacing CrPC 1973)*
-- **Bharatiya Sakshya Adhiniyam (BSA), 2023** *(Act No. 47 of 2023 — replacing Indian Evidence Act 1872)*
-- **Constitution of India** *(Articles, Fundamental Rights, Directive Principles, Basic Structure)*
-- **Indian Penal Code (IPC), 1860 & Code of Criminal Procedure (CrPC), 1973** *(Full Historical Cross-Mappings)*
-- **Special & Commercial Enactments** *(IT Act 2000, DPDP Act 2023, POCSO, NDPS, RERA, IBC, Arbitration Act)*
-- **Landmark Supreme Court Precedents** *(Sharad Birdhichand Sarda, Anuradha, Arnesh Kumar, Kesavananda Bharati, Maneka Gandhi, Lalita Kumari)*
+For restricted testing, use the [private release instructions](docs/PRIVATE_RELEASE.md).
 
----
+## Run locally with Docker Compose
 
-## 📐 System Architecture
-
-```mermaid
-flowchart TD
-    subgraph Data Layer
-        A1[SamvidhanAI Statutory Corpus] --> A2[Legal-Aware Chunker]
-        A2 --> A3[Sentence-Transformer all-MiniLM-L12-v2]
-        A3 --> A4[(ChromaDB Dense Index)]
-        A2 --> A5[(BM25 Sparse Index)]
-    end
-
-    subgraph Retrieval Pipeline
-        Q[User Query] --> QP[Query Preprocessor & Doctrine Expander]
-        QP --> HR[Ensemble Hybrid Retriever]
-        A4 --> HR
-        A5 --> HR
-        HR --> RRF[Section-Boosted Reciprocal Rank Fusion]
-        RRF --> CE[Cross-Encoder Reranker ms-marco-MiniLM-L-6-v2]
-    end
-
-    subgraph Synthesis Engine
-        CE --> ES[Extractive Legal AI Overview Synthesizer]
-        ES --> OA[⚡ Structured AI Overview]
-        ES --> SB[📖 Statutory Sub-Clause Breakdown]
-        ES --> PP[⚖️ Punishment & Penal Liabilities]
-        ES --> HM[📜 Historical IPC/CrPC Predecessor Mapping]
-        ES --> JP[🏛️ Landmark Supreme Court Precedents]
-    end
-
-    subgraph Client Application
-        OA & SB & PP & HM & JP --> UI[React Obsidian/Brass/Parchment UI]
-        UI --> SSE[Server-Sent Events Streaming]
-    end
+```sh
+docker compose up --build -d
+docker compose ps
 ```
 
----
+Open [the workspace](http://localhost:8080). The UI proxies API requests on the same origin. The API listens on [localhost port 8000](http://localhost:8000/docs). The image runs as a non-root user. A named volume holds the workspace database. Local accounts and logs from the checkout are excluded from the images.
 
-## ✨ Key Capabilities
+`GET /health/live` checks that the process is running. `GET /health/ready` reports publication and human-reviewed counts separately. Set `HUMAN_REVIEW_ONLY=true` to require reviewed sources for readiness. The default image supports exact lookup and sparse retrieval. The optional hybrid index requires its additional local models and Python packages.
 
-1. **0% Hallucination Guarantee (Extractive Synthesis)**:
-   - Eliminates model confabulation by quoting verbatim statutory clauses, subsections, and established judicial ratios.
-2. **Sub-Second Latency (<0.02s Synthesis)**:
-   - Instant response without heavy GPU dependencies or token generation lag.
-3. **Hybrid Ensemble Retrieval with Section Boosting**:
-   - Dense semantic vector search + Sparse BM25 keyword search fused with Reciprocal Rank Fusion (RRF) and re-scored via a Cross-Encoder.
-4. **Historical Cross-Statute Transmutation Mapping**:
-   - Automatically cross-references modern Sanhitas with historical predecessors (e.g. *S. 302 IPC → S. 103 BNS*, *S. 154 CrPC → S. 173 BNSS*, *S. 65B IEA → S. 63 BSA*).
-5. **Interactive Luxury Workspace UI**:
-   - Crafted with an Obsidian Dark / Parchment / Brass aesthetic, featuring interactive IPC↔BNS transmuters, knowledge graphs, citation viewports, and speech-to-text.
+## Run from source
 
----
+Use Python 3.11 or 3.12 and Node 22. From the project root, copy `.env.example` to `.env` for local HTTP, then run the following commands in separate terminals.
 
-## 📁 Repository Structure
-
-```
-├── client/                     # React (Vite) Frontend Workspace
-│   ├── src/
-│   │   ├── components/         # LeftPane, CenterPane, RightPane, Modals
-│   │   ├── context/            # Global App State & Theming
-│   │   ├── assets/             # SVGs and UI Assets
-│   │   └── App.jsx             # Main Application Root
-│   └── package.json
-├── server/                     # FastAPI Backend Engine
-│   ├── api.py                  # FastAPI REST & SSE Streaming Endpoints
-│   ├── config.py               # Central System Configuration
-│   ├── auth_db.py              # SQLite User Auth & Chat History
-│   ├── embeddings/             # Sentence-Transformer Embedder
-│   ├── vectorstore/            # ChromaDB & BM25 Persistence
-│   ├── retrieval/              # Hybrid Retriever & Query Preprocessor
-│   ├── generation/             # High-Precision Extractive Synthesizer
-│   └── scripts/                # Indexing & Verification Test Suite
-├── SamvidhanAI Dataset/        # Verified Indian Statutes & Doctrines
-├── data/                       # Persistent ChromaDB and BM25 indices
-└── requirements.txt            # Python Dependencies
+```sh
+python -m pip install -r requirements-api.txt
+python -m uvicorn api:app --app-dir server --host 127.0.0.1 --port 8000 --no-access-log
 ```
 
----
-
-## 🚀 Quick Start Guide
-
-### 1. Backend Setup
-
-```bash
-# Navigate to repository root
-cd "legal mind"
-
-# Activate Python Virtual Environment
-# Windows:
-.\venv\Scripts\activate
-# Linux/macOS:
-source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Start the FastAPI Server
-cd server
-python -m uvicorn api:app --host 127.0.0.1 --port 8000 --reload
-```
-
-The API will be live at `http://127.0.0.1:8000` with Swagger documentation at `http://127.0.0.1:8000/docs`.
-
-### 2. Frontend Setup
-
-```bash
-# In a new terminal, navigate to client
+```sh
 cd client
-
-# Install dependencies
-npm install
-
-# Start Vite Development Server
+npm ci
 npm run dev
 ```
 
-Open `http://localhost:5173` in your browser.
+Use the Vite URL printed in the second terminal. On deployment, enable HTTPS, set `SESSION_COOKIE_SECURE=true` and configure the explicit allowed origins. A server-side session controls access to each account's workspace.
 
----
+## Verification and operations
 
-## 🧪 Verification & Benchmark Testing
+The [chat guide](docs/OLLAMA.md#working-with-chats) describes available controls, shortcuts and limitations. Test registration, history, answer links and sign-out in an isolated browser with `node tests/e2e/workspace.cjs` after installing the dependencies and configuring Playwright.
 
-Run the automated test suite to verify retrieval accuracy and response structure:
-
-```bash
-cd server
-python -m scripts.test_rag
+```sh
+python -m pip install pytest==8.3.4 httpx==0.28.1
+python -m pytest server/tests
+python server/scripts/ingest_all.py
+python server/scripts/corpus_inventory.py
 ```
 
-**Benchmark Questions Tested:**
-- *Presumption of Civil Death (7-year rule under S. 108 IEA / S. 111 BSA)*
-- *Section 103 BNS 2023 (Punishment for Murder & Mob Lynching)*
-- *Zero FIR registration procedure under Section 173 BNSS 2023*
-- *Admissibility of WhatsApp & Digital Evidence under Section 63 BSA 2023*
+The inventory command reports the DVC tree hash, byte size and file count. It exits with status 1 when the local files differ from the tracked revision. The manifest expects 170 files totaling 7,448,969 bytes. The seven supplied files total 58,001 bytes. Restoring a DVC revision requires authorized access to the configured remote. Verify restored material in a separate checkout before designating any passage as approved.
 
----
+See the [operations runbook](docs/operations.md) for backup and restore, performance checks and held-out evaluation. The [improvement roadmap](Samvidhan_AI_Improvements/00_IMPROVEMENT_ROADMAP.md) lists the broader product plan and its release gates.
 
-## 📜 License
+## Release scope
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+The workspace uses per-account SQLite storage. Existing server-side chat records are preserved during migration. Confidential uploads, organization sharing, precedent graphs, statutory comparison, strategy predictions, billing and assisted drafting are outside the active pilot. A public release still requires qualified legal and privacy review, approved sources, a reviewed held-out benchmark, and staging acceptance.

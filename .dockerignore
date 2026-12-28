@@ -1,0 +1,7 @@
+**
+!server/
+!server/**
+!requirements-api.txt
+**/__pycache__/
+**/*.pyc
+**/.env

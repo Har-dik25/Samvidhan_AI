@@ -1,0 +1,164 @@
+{
+  "constitution": {
+    "14": "The State must treat everyone equally before the law and give everyone equal legal protection in India.",
+    "15": "The State cannot discriminate against citizens solely because of religion, race, caste, sex or birthplace.",
+    "16": "Citizens have an equal opportunity to apply for government jobs and appointments.",
+    "17": "Untouchability is abolished. Practising it in any form is forbidden.",
+    "19": "Citizens have freedom of speech and expression. This excerpt covers only that freedom and omits the restrictions.",
+    "20": "A person cannot be convicted under a later criminal law or face a harsher retrospective penalty. It also protects against being prosecuted and punished twice for the same offence and being forced to testify against oneself as an accused person.",
+    "21": "The State can take away a person’s life or personal liberty only through a procedure established by law.",
+    "22": "An arrested person generally has the right to know the grounds for arrest promptly and to consult and be defended by a lawyer of their choice. Exceptions apply.",
+    "23": "Human trafficking, forced labour and similar practices are prohibited.",
+    "24": "Children under 14 cannot work in factories, mines or other hazardous jobs.",
+    "25": "People are free to follow, practise and share their religion, subject to public order, morality, health and other fundamental rights.",
+    "32": "You can approach the Supreme Court to enforce the fundamental rights in this part of the Constitution.",
+    "44": "The State should work towards a uniform civil code across India. This provision states a goal.",
+    "21A": "The State must provide free and compulsory education for children aged 6 to 14, as the law provides.",
+    "39A": "The State should provide free legal aid so that lack of money or other barriers do not prevent access to justice."
+  },
+  "bns": {
+    "22": "The exception depends on the person’s mental state at the time. They must have been unable to understand the act or know it was wrong or unlawful because of unsoundness of mind.",
+    "69": "This covers sex with a woman through deceit or a promise of marriage made without intending to keep it, where the act does not amount to rape. The penalty can include up to 10 years in prison and a fine.",
+    "80": "Dowry death involves a woman’s abnormal death within seven years of marriage and dowry-related cruelty or harassment by her husband or his relative soon before her death.",
+    "103": "The punishment for murder is life imprisonment or death, with possible liability for a fine.",
+    "115": "Voluntarily causing hurt means actually hurting someone while intending to do so or knowing that hurt was likely.",
+    "303": "Theft means dishonestly moving someone’s movable property out of their possession without their consent to take it.",
+    "304": "Snatching is theft by suddenly, quickly or forcibly taking movable property from someone or their possession. It can carry up to three years in prison and a fine.",
+    "318": "Cheating involves deception that leads someone to hand over or allow retention of property, or intentionally induces an act or omission that causes or risks harm.",
+    "351": "Criminal intimidation involves threats of injury intended to cause alarm or pressure someone to do something they need not do or give up something they may legally do.",
+    "356": "Defamation can involve making or publishing a claim about someone with intent to harm their reputation or knowledge or reason to believe it will do so. Exceptions apply.",
+    "303b": "Theft generally carries up to three years in prison, a fine, or both. Repeat convictions carry a higher penalty. For a first conviction involving less than ₹5,000, returning the value or restoring the property brings community service under this provision."
+  },
+  "bnss": {
+    "38": "An arrested person may meet a lawyer of their choice during police questioning. This right does not extend to having the lawyer present throughout.",
+    "47": "When arresting someone without a warrant, the person making the arrest must promptly explain the grounds. For bailable offences, police must also explain the right to bail.",
+    "48": "The person making an arrest must promptly tell a relative, friend or other nominated person where the arrested person is held and inform the designated district police officer.",
+    "58": "After arrest without a warrant, police may hold someone only for a reasonable time. Without a magistrate’s special order, the limit is 24 hours, excluding necessary travel to court.",
+    "173": "To report a cognizable offence, tell the officer in charge of a police station orally or electronically, regardless of where it happened. Sign an electronic report within three days. The informant or victim can get a free copy.",
+    "482": "If you reasonably fear arrest over a non-bailable offence, you may apply to the High Court or Court of Session for anticipatory bail. The court decides whether to grant it. Exceptions apply."
+  },
+  "bsa": {
+    "57": "Primary evidence means the document itself presented for the court to inspect.",
+    "58": "Secondary evidence can include certified copies, certain other copies, admissions and some accounts of a document’s contents. Separate rules govern when it can be used.",
+    "59": "Documents generally need primary evidence unless an exception applies.",
+    "60": "Secondary evidence may be allowed in specific situations, such as loss of the original. The conditions and permitted type of evidence depend on the reason.",
+    "61": "A record cannot be rejected simply because it is digital. Section 63 still applies.",
+    "62": "Section 63 sets out how the contents of electronic records may be proved.",
+    "63": "Electronic records can be used as evidence if the legal conditions are met. These include requirements about how the record was produced and a certificate identifying it and explaining the process.",
+    "104": "If you ask a court to decide a right or liability based on facts you assert, you generally have to prove those facts."
+  },
+  "rti": {
+    "3": "Citizens have a right to information, subject to the limits in the RTI Act.",
+    "6": "Send a written or electronic request to the relevant public information officer or assistant. Specify the information and pay any prescribed fee. You need no reason for asking. If you cannot write the request, the officer must help.",
+    "7": "The usual RTI deadline is 30 days from receipt to provide information or reject the request. Information concerning someone’s life or liberty must be provided within 48 hours. Special timing rules can apply.",
+    "9": "An officer may refuse access if disclosure would infringe copyright belonging to someone other than the State."
+  },
+  "ica": {
+    "5": "A proposal or acceptance can be withdrawn before its communication becomes complete against the person withdrawing it. The timing differs for each party.",
+    "7": "Acceptance must be unconditional. Follow the requested method or, if none is specified, use a usual and reasonable method.",
+    "8": "Doing what an offer asks or accepting the consideration offered for a reciprocal promise can count as acceptance.",
+    "9": "A promise is express when made in words and implied when made through conduct.",
+    "10": "A valid contract generally needs free consent, legally capable parties, lawful consideration and a lawful purpose. The agreement must not be expressly void.",
+    "11": "You must have reached legal adulthood under the applicable law, be of sound mind and face no legal disqualification to contract.",
+    "12": "What matters is whether the person understood the contract and could reasonably judge its effect on their interests when they made it.",
+    "13": "Consent means agreeing to the same thing in the same sense.",
+    "14": "Consent must be free from coercion, undue influence, fraud, misrepresentation and certain mistakes that caused the person to agree.",
+    "20": "If both parties are mistaken about an essential fact, the agreement is void. A wrong opinion about value alone does not count.",
+    "22": "A factual mistake by just one party does not by itself make a contract voidable.",
+    "26": "An agreement restricting the marriage of someone other than a minor is void.",
+    "29": "An agreement is void if its meaning is unclear and cannot be made clear.",
+    "31": "A contingent contract depends on whether a separate event happens or fails to happen.",
+    "32": "A contract conditional on an uncertain future event can be enforced only once it happens. If it becomes impossible, the contract is void.",
+    "33": "A contract conditional on an uncertain future event failing to happen becomes enforceable when that event becomes impossible.",
+    "37": "Parties must perform or offer to perform their promises unless the law excuses them. Representatives generally take over after death unless the contract indicates otherwise.",
+    "39": "If one party refuses or makes themselves unable to perform their entire promise, the other may end the contract unless they have accepted its continuation.",
+    "41": "Once you accept performance from a third person, you cannot also demand it from the original promisor.",
+    "46": "If no time is fixed and the person must perform without being asked, they must perform within a reasonable time.",
+    "56": "An agreement to do something inherently impossible is void. This excerpt only covers impossibility from the start.",
+    "62": "If both parties agree to replace, cancel or change a contract, they need not perform the original contract.",
+    "63": "The person owed performance can waive all or part of it, allow more time or accept another form of satisfaction.",
+    "70": "Someone who benefits from a lawful act or delivery intended to be paid for must compensate the provider or return what was delivered.",
+    "71": "Someone who takes custody of lost goods has the responsibilities of a person entrusted with another’s goods.",
+    "72": "Money paid or goods delivered by mistake or under coercion must be returned.",
+    "73": "Compensation for breach of contract generally covers losses that arise naturally or that both parties knew were likely when contracting. Remote or indirect losses are excluded."
+  },
+  "wages": {
+    "3": "The same employer cannot discriminate in pay on gender grounds for the same or similar work at an establishment or its units.",
+    "5": "An employer must pay at least the minimum wage notified by the appropriate government. This excerpt does not specify the rate.",
+    "14": "For workers whose minimum rate is fixed as described here, overtime beyond the normal working day must be paid at least twice the normal wage rate for each extra hour or part of an hour.",
+    "16": "The employer may set a daily, weekly, fortnightly or monthly wage period. A wage period cannot exceed one month.",
+    "17": "For monthly pay, the usual deadline is the end of the seventh day of the following month. Other pay cycles and leaving a job have different rules. Government directions or other laws may change the deadline.",
+    "18": "Only deductions authorised under this Code are allowed from wages. This excerpt does not list all permitted deductions.",
+    "45": "The government may appoint an authority to hear wage claims. The employee, their registered trade union or the Inspector-cum-Facilitator may file a claim there. Check the applicable authority and filing rules for your location."
+  },
+  "puttaswamy": {
+    "2(iii)": "The Supreme Court recognised privacy as part of the protection of life and personal liberty under Article 21 and the freedoms in Part III of the Constitution."
+  },
+  "ita": {
+    "4": "Where the Act applies, electronic records can meet a writing or print requirement if made available electronically and accessible for later use.",
+    "5": "Where the Act applies, an electronic signature can meet a signature requirement if affixed as prescribed by the Central Government.",
+    "7A": "Existing legal audit requirements also apply to documents, records and information processed and kept electronically.",
+    "10A": "An electronic contract cannot be treated as unenforceable solely because the offer, acceptance or withdrawal was communicated electronically. Other contract requirements still matter.",
+    "11": "An electronic record is attributed to the originator if sent by them, by someone authorised for that record, or by an automatic system programmed by or for them.",
+    "14": "An electronic record is treated as secure from the time a security procedure is applied until verification.",
+    "15": "A secure electronic signature requires the signer alone to control the creation data when signing and to store and apply that data in the prescribed exclusive manner."
+  },
+  "cpa": {
+    "17": "Complaints about consumer rights violations, unfair trade practices or misleading ads harming consumers as a class may go in writing or electronically to the District Collector, regional Commissioner or Central Authority.",
+    "24": "A person aggrieved by a Central Authority order under Section 20 or 21 may appeal to the National Commission within 30 days of receiving the order.",
+    "40": "The District Commission may review its own order for an error apparent on the record, on its own initiative or on a party’s application within 30 days of the order.",
+    "68": "A District, State or National Commission order is final if no appeal is filed against it under this Act.",
+    "69": "The usual consumer complaint deadline is two years from when the cause of action arose. A commission may admit a late complaint if the complainant shows sufficient cause and the commission records reasons for excusing the delay.",
+    "5": "The Central Council advises on promoting and protecting consumer rights under this Act at its level.",
+    "7": "The State Council advises on promoting and protecting consumer rights under this Act at its level.",
+    "9": "The District Council advises on promoting and protecting consumer rights under this Act at its level."
+  },
+  "lsa": {
+    "12": "This partial list of legal aid categories includes women, children and members of Scheduled Castes or Scheduled Tribes who need to file or defend a case. Check the remaining criteria and the separate case assessment.",
+    "13": "For legal aid, a person must meet at least one Section 12 criterion and the authority must see a prima facie case to bring or defend. An income affidavit may suffice unless the authority has reason to doubt it.",
+    "21": "A Lok Adalat award binds the parties and is treated as a civil court decree or other court order as applicable. This section says no court appeal lies against the award. It also covers court fee refunds for specified settlements."
+  },
+  "aca": {
+    "5": "In matters governed by this Part, judicial authorities may intervene only where this Part allows it.",
+    "6": "The parties, or the tribunal with their consent, may arrange suitable administrative help for arbitration.",
+    "7": "An arbitration agreement sends some or all existing or future disputes from a defined legal relationship to arbitration. It must be in writing and can be a contract clause or a separate agreement. This excerpt omits the detailed writing rules.",
+    "10": "The parties can choose an odd number of arbitrators. If they do not decide, the default is a sole arbitrator.",
+    "18": "In arbitration, both sides must receive equal treatment and a full opportunity to present their case.",
+    "19": "Subject to this Part, the parties may agree on arbitration procedure. Without agreement the tribunal may choose an appropriate procedure, including how to assess evidence.",
+    "20": "The parties can agree on the place of arbitration. Otherwise the tribunal decides based on the circumstances, including convenience. Unless agreed otherwise, it can meet elsewhere for specified purposes.",
+    "21": "Unless the parties agree otherwise, arbitration starts when the respondent receives the request to refer that dispute to arbitration.",
+    "22": "The parties may agree on one or more languages for arbitration. If they cannot agree, the tribunal chooses. This excerpt covers the initial choice only.",
+    "35": "Subject to this Part, an arbitral award is final and binds the parties and those claiming under them."
+  },
+  "sga": {
+    "4": "In a sale, ownership of goods transfers to the buyer for a price. An agreement to sell provides for transfer later or on a condition. It becomes a sale when the time arrives or the condition is met.",
+    "5": "A sale contract needs an offer to buy or sell goods at a price and acceptance. Subject to other laws, it may be oral, written, both or implied by conduct. Payment and delivery can be scheduled separately.",
+    "9": "The price may follow the contract, an agreed method or prior dealings. Otherwise the buyer must pay a reasonable price based on the circumstances.",
+    "15": "Goods sold by description must match it. If sold by sample and description, matching the sample alone is insufficient.",
+    "31": "Under the terms of the sale contract, the seller must deliver the goods and the buyer must accept and pay for them.",
+    "32": "Unless agreed otherwise, the seller and buyer must be ready to exchange possession of the goods and payment at the same time.",
+    "33": "Delivery can happen through an act agreed as delivery or one that puts the goods in the possession of the buyer or someone authorised to hold them for the buyer."
+  },
+  "sra": {
+    "4": "Specific relief enforces individual civil rights. It cannot be granted merely to enforce a penal law.",
+    "5": "A person entitled to possess specific immovable property may recover it using the procedure in the Code of Civil Procedure, 1908.",
+    "31": "Someone facing a void or voidable written instrument may seek cancellation if they reasonably fear serious harm from leaving it in place. The court has discretion. Registered instruments require a further notice to the registering officer under this section.",
+    "36": "The court may grant preventive relief through a temporary or perpetual injunction at its discretion.",
+    "37": "A temporary injunction lasts until a specified time or further court order and can be granted at any stage of a suit. A perpetual injunction requires a decree after hearing the case on its merits.",
+    "39": "A court may issue a mandatory injunction to prevent a breach of obligation when compelling particular acts is necessary and the court can enforce them."
+  },
+  "ipa": {
+    "4": "A partnership is an agreement to share the profits of a business run by all partners or by any of them acting for all. Together the partners form a firm.",
+    "7": "A partnership is at will if the partners’ contract sets neither its duration nor how it ends.",
+    "8": "People may form a partnership for particular ventures or undertakings.",
+    "9": "Partners must run the firm for their greatest common benefit, act fairly and faithfully towards each other and give true accounts and full information about the firm to any partner, their heir or legal representative.",
+    "10": "A partner must compensate the firm for any loss caused by that partner’s fraud in running its business."
+  },
+  "tpa": {
+    "54": "A sale transfers ownership for a price paid, promised or partly paid and partly promised. This excerpt covers the definition only.",
+    "105": "A lease transfers the right to enjoy immovable property for a fixed or implied period or forever. The recipient accepts the terms in exchange for a price paid or promised, or value such as money, crops or services due periodically or on specified occasions.",
+    "122": "A gift is a voluntary transfer of existing movable or immovable property without consideration. The recipient or someone on their behalf must accept while the donor is alive and capable of giving. The gift is void if the recipient dies before acceptance.",
+    "123": "Under this provision a gift of immovable property requires a registered instrument signed by or for the donor and attested by at least two witnesses. Movable property may be gifted by a registered instrument signed in that way or by delivery.",
+    "125": "If one of several recipients does not accept a gift, the gift is void as to the share that recipient would have received."
+  }
+}

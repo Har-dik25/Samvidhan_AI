@@ -1,0 +1,11 @@
+**
+!client/
+!client/**
+!deploy/
+!deploy/nginx.conf
+client/node_modules/
+client/dist/
+client/.env*
+**/*.zip
+
+client/public/document-tools/

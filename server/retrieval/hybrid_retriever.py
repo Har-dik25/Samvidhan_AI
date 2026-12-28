@@ -1,195 +1,112 @@
-"""
-Hybrid Retriever — Combines dense (ChromaDB) and sparse (BM25) retrieval
-using LangChain's EnsembleRetriever (RRF), then re-ranks with a cross-encoder.
-"""
+"""Rank only eligible reviewed passages using BM25 and optional dense retrieval."""
+import json
 import logging
+import math
 import re
-from dataclasses import dataclass, field
-from sentence_transformers import CrossEncoder
+from collections import Counter
+from pathlib import Path
 
-from embeddings.embedder import Embedder
-from vectorstore.chroma_store import ChromaStore
-from vectorstore.bm25_store import BM25Store
-from retrieval.query_preprocessor import extract_query_section_ref
-import config
-
+STOP = set("a an are as at be by can could did do does for from give how i in into is it law legal me my of on or please show summarize tell that the their this to under was what when which who will with would".split())
 logger = logging.getLogger(__name__)
+FORMAT = "reviewed-hybrid-v1"
 
 
-@dataclass
-class RetrievalResult:
-    """A single retrieval result."""
-    chunk_id: str
-    text: str
-    score: float
-    source: str  # "ensemble" or "reranked"
-    metadata: dict = field(default_factory=dict)
-    rerank_score: float = 0.0
+def terms(text):
+    return [word for word in re.findall(r"[^\W_]+", text.casefold()) if word not in STOP]
+
+
+def sparse_rank(query, passages, limit=12):
+    tokens = set(terms(query))
+    if not tokens or not passages:
+        return []
+    docs = [Counter(terms(p.section + " " + p.text + " " + (p.summary or ""))) for p in passages]
+    lengths = [sum(doc.values()) for doc in docs]
+    avg = max(1, sum(lengths) / len(docs))
+    idfs = {}
+    for term in tokens:
+        count = sum(term in doc for doc in docs)
+        idfs[term] = math.log1p((len(docs) - count + .5) / (count + .5))
+    scored = []
+    for p, doc, length in zip(passages, docs, lengths):
+        norm = 1.5 * (.25 + .75 * length / avg)
+        score = sum(idfs[t] * doc[t] * 2.5 / (doc[t] + norm) for t in tokens if t in doc)
+        # Prefer the defining clause over incidental mentions in neighbouring offences.
+        if p.edition and score > 0 and "punished" not in tokens:
+            defined = re.search(r"\bis said to (?:commit )?(\w+)", p.text.casefold())
+            if defined and defined[1] in tokens:
+                score *= 3
+        if score > 0:
+            scored.append((score, p))
+    return [p for _, p in sorted(scored, key=lambda item: (-item[0], item[1].chunk_id))[:limit]]
 
 
 class HybridRetriever:
-    """
-    Full retrieval pipeline:
-    1. LangChain Dense Retriever (Chroma)
-    2. LangChain Sparse Retriever (BM25)
-    3. Custom Reciprocal Rank Fusion (RRF) with Section Boosting
-    4. Cross-encoder re-ranking
-    """
+    def __init__(self, store, reranker=None):
+        self.store = store
+        self.reranker = reranker
 
-    def __init__(
-        self,
-        embedder: Embedder,
-        chroma_store: ChromaStore,
-        bm25_store: BM25Store,
-        reranker_model: str = None,
-        load_reranker: bool = True,
-    ):
-        self.embedder = embedder
-        self.chroma_store = chroma_store
-        self.bm25_store = bm25_store
-        self.reranker = None
-
-        # Load cross-encoder for re-ranking (optional)
-        if load_reranker:
-            model_name = reranker_model or config.CROSS_ENCODER_MODEL
-            logger.info(f"Loading cross-encoder reranker: {model_name}")
-            try:
-                self.reranker = CrossEncoder(model_name)
-                logger.info("Reranker loaded successfully")
-            except Exception as e:
-                logger.warning(f"Could not load cross-encoder ({e}), falling back to RRF fusion.")
-                self.reranker = None
-
-    def retrieve(
-        self,
-        query: str,
-        top_k: int = None,
-        filters: dict = None,
-        use_reranker: bool = True,
-    ) -> list[RetrievalResult]:
-        """
-        Full hybrid retrieval pipeline using LangChain base retrievers + Custom RRF.
-        """
-        top_k = top_k or config.TOP_K_RERANK
-
-        # Build individual LangChain retrievers
-        chroma_retriever = self.chroma_store.vectorstore.as_retriever(
-            search_kwargs={"k": config.TOP_K_DENSE, "filter": filters}
-        )
-        
-        # Dense retrieval
-        logger.info("Running LangChain Dense Retriever")
-        try:
-            dense_docs = chroma_retriever.invoke(query)
-        except Exception as e:
-            logger.error(f"Dense retrieval error: {e}")
-            dense_docs = []
-        
-        # Sparse retrieval
-        sparse_docs = []
-        if self.bm25_store.retriever:
-            self.bm25_store.retriever.k = config.TOP_K_SPARSE
-            logger.info("Running LangChain Sparse Retriever (BM25)")
-            try:
-                sparse_docs = self.bm25_store.retriever.invoke(query)
-            except Exception as e:
-                logger.error(f"Sparse retrieval error: {e}")
-                sparse_docs = []
-        else:
-            logger.warning("BM25 Retriever not built, skipping sparse retrieval")
-
-        # Extract target section for section-boosted fusion
-        target_section = extract_query_section_ref(query)
-
-        # Fusion
-        fused = self._reciprocal_rank_fusion(dense_docs, sparse_docs, target_section=target_section)
-
-        # Re-rank (optional but recommended)
-        if use_reranker and self.reranker and fused:
-            reranked = self._rerank(query, fused, top_k)
-            logger.info(f"Re-ranked to top {len(reranked)} results")
-            return reranked
-        else:
-            return fused[:top_k]
-
-    def _reciprocal_rank_fusion(
-        self,
-        dense_docs: list,
-        sparse_docs: list,
-        k: int = None,
-        target_section: str = None,
-    ) -> list[RetrievalResult]:
-        """
-        Reciprocal Rank Fusion — merge dense and sparse LangChain documents
-        with section-priority boosting and complete metadata preservation.
-        """
-        k = k or config.RRF_K
-        scores: dict[str, float] = {}
-        result_map: dict[str, RetrievalResult] = {}
-
-        def process_docs(docs, source_name):
-            for rank, doc in enumerate(docs):
-                meta = getattr(doc, "metadata", {}) or {}
-                cid = meta.get("chunk_id", doc.id if hasattr(doc, 'id') else f"unknown_{rank}_{source_name}")
-                
-                # Base RRF score
-                base_score = 1.0 / (k + rank + 1)
-                
-                # Section match bonus: if query specifically targets Section/Article X
-                if target_section:
-                    sec_ref = meta.get("section_ref", "") or ""
-                    full_content = doc.page_content if hasattr(doc, "page_content") else str(doc)
-                    sec_pat = re.compile(rf'\b{re.escape(target_section)}\b', re.IGNORECASE)
-                    if sec_pat.search(sec_ref) or sec_pat.search(full_content[:250]):
-                        base_score *= 2.5  # Header match
-                    elif sec_pat.search(full_content):
-                        base_score *= 1.8  # Body match anywhere in chunk
-                
-                scores[cid] = scores.get(cid, 0) + base_score
-                
-                if cid not in result_map:
-                    result_map[cid] = RetrievalResult(
-                        chunk_id=cid,
-                        text=doc.page_content if hasattr(doc, "page_content") else str(doc),
-                        score=0.0,
-                        source="hybrid",
-                        metadata=meta
-                    )
-                else:
-                    # Merge metadata if second retriever has richer info
-                    for key, val in meta.items():
-                        if val and not result_map[cid].metadata.get(key):
-                            result_map[cid].metadata[key] = val
-
-        process_docs(dense_docs, "dense")
-        process_docs(sparse_docs, "sparse")
-
-        # Sort by RRF score
-        sorted_ids = sorted(scores.keys(), key=lambda cid: scores[cid], reverse=True)
-
-        fused = []
-        for chunk_id in sorted_ids:
-            result = result_map[chunk_id]
-            result.score = scores[chunk_id]
-            fused.append(result)
-
-        return fused
-
-    def _rerank(
-        self, query: str, results: list[RetrievalResult], top_k: int
-    ) -> list[RetrievalResult]:
-        """Re-rank results using a cross-encoder model."""
-        if not results:
+    def rank(self, query, passages, limit=5):
+        sparse = sparse_rank(query, passages)
+        allowed = {p.chunk_id: p for p in passages}
+        if not allowed:
             return []
-
-        pairs = [(query, r.text) for r in results]
         try:
-            scores = self.reranker.predict(pairs)
-            for result, score in zip(results, scores):
-                result.rerank_score = float(score)
+            results = self.store.search(query=query, top_k=min(12, len(allowed)),
+                                        where={"chunk_id": {"$in": list(allowed)}})
+            dense = [allowed[r["metadata"]["chunk_id"]] for r in results
+                     if r["metadata"].get("chunk_id") in allowed]
+        except Exception:
+            logger.warning("Dense search unavailable; using reviewed sparse results")
+            dense = []
+        scores = Counter()
+        for ranking in (sparse, dense):
+            for rank, p in enumerate(ranking, 1):
+                scores[p.chunk_id] += 1 / (60 + rank)
+        fused = [allowed[cid] for cid, _ in scores.most_common()]
+        if self.reranker is not None and fused:
+            try:
+                logits = self.reranker.predict([(query, p.text) for p in fused])
+                fused = [p for _, p in sorted(zip(logits, fused), key=lambda pair: -pair[0])]
+            except Exception:
+                logger.warning("Reranking unavailable; using fused results")
+        return fused[:limit]
 
-            results.sort(key=lambda r: r.rerank_score, reverse=True)
-        except Exception as e:
-            logger.error(f"Re-ranking failed ({e}), keeping RRF order.")
 
-        return results[:top_k]
+def current_generation(releases, corpus, model_name):
+    pointer = releases / "current.json"
+    if not pointer.is_file():
+        return None
+    manifest = json.loads(pointer.read_text(encoding="utf-8-sig"))
+    generation = manifest["generation"]
+    if (manifest["corpus_version"] != corpus.version or manifest["format"] != FORMAT
+            or manifest["embedding_model"] != model_name
+            or not re.fullmatch(r"[a-f0-9]{32}", generation)):
+        return None
+    directory = releases / generation
+    return directory if directory.is_dir() else None
+
+
+def index_matches(store, corpus):
+    ids = store.vectorstore.get(include=[])["ids"]
+    return len(ids) == len(corpus.passages) and set(ids) == set(corpus.passages)
+
+
+def load_reviewed_hybrid(corpus):
+    import config
+    directory = current_generation(Path(config.INDEX_PATH) / "reviewed", corpus, config.EMBEDDING_MODEL)
+    if directory is None or not corpus.passages:
+        return None
+    from embeddings.embedder import Embedder
+    from vectorstore.chroma_store import ChromaStore
+    model = Embedder(config.EMBEDDING_MODEL)
+    store = ChromaStore(str(directory), "reviewed_statutes", model.embeddings)
+    if not index_matches(store, corpus):
+        return None
+    reranker = None
+    if config.USE_RERANKER:
+        try:
+            from sentence_transformers import CrossEncoder
+            reranker = CrossEncoder(config.CROSS_ENCODER_MODEL)
+        except Exception:
+            logger.warning("Cross-encoder unavailable; using reciprocal rank fusion")
+    return HybridRetriever(store, reranker)

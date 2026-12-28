@@ -1,0 +1,1430 @@
+{
+  "ipa": {
+    "title": "Indian Partnership Act, 1932",
+    "edition": "Government copy, consolidation date unverified",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/20250210305301303.pdf",
+    "sha256": "425927030940fcc505fbd66c8b10b2cfae5349dc9493378718378539d923764c",
+    "excerpts": [
+      {
+        "number": "4",
+        "page": 7,
+        "last": 7,
+        "offset": 64,
+        "text": "4. “Partnership” is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all. Persons who have entered into partnership with one another are called individually, “partners” and collectively “ a firm”, and the name under which their business is carried on is called the “firm-name.”",
+        "summary": "A partnership is an agreement to share the profits of a business run by all partners or by any of them acting for all. Together the partners form a firm.",
+        "hi": "साझेदारी में लोग कारोबार का लाभ बाँटने पर सहमत होते हैं। कारोबार सब मिलकर या सबकी ओर से कोई साझेदार चलाता है। वे मिलकर फर्म बनाते हैं।",
+        "hinglish": "Partners business ka munafa baantne par raazi hote hain. Sab milkar ya sabki taraf se koi partner business chalata hai. Sab milkar firm banate hain."
+      },
+      {
+        "number": "7",
+        "page": 7,
+        "last": 7,
+        "offset": 1836,
+        "text": "7. Where no provision is made by contract between the partners for the duration of their partnership, or for the determination of their partnership, the partnership is “partnership-at-will”.",
+        "summary": "A partnership is at will if the partners’ contract sets neither its duration nor how it ends.",
+        "hi": "यदि अनुबंध में न अवधि तय है न समाप्ति का तरीका, तो साझेदारी इच्छाधीन है।",
+        "hinglish": "Agar contract mein na duration tay hai na khatam karne ka tareeka, to partnership at will hai."
+      },
+      {
+        "number": "8",
+        "page": 7,
+        "last": 7,
+        "offset": 2027,
+        "text": "8. A person may become a partner with another person in particular adventures or undertakings.",
+        "summary": "People may form a partnership for particular ventures or undertakings.",
+        "hi": "लोग खास काम या परियोजना के लिए साझेदारी कर सकते हैं।",
+        "hinglish": "Log kisi khaas project ya kaam ke liye partnership kar sakte hain."
+      },
+      {
+        "number": "9",
+        "page": 8,
+        "last": 8,
+        "offset": 80,
+        "text": "9. Partners are bound to carry on the business of the firm to greatest common advantage, to be just and faithful to each other, and to render true accounts and full information of all things affecting the firm to any partner, 1[his heir or legal-representative].",
+        "summary": "Partners must run the firm for their greatest common benefit, act fairly and faithfully towards each other and give true accounts and full information about the firm to any partner, their heir or legal representative.",
+        "hi": "साझेदार सबके अधिकतम साझा लाभ के लिए काम करें, आपस में न्याय और निष्ठा रखें और किसी भी साझेदार, उसके वारिस या कानूनी प्रतिनिधि को फर्म का सही हिसाब और पूरी जानकारी दें।",
+        "hinglish": "Partners ko sabke adhiktam saanjhe fayde ke liye kaam karna, aapas mein insaaf aur imaandari rakhna aur kisi bhi partner, uske waaris ya legal representative ko firm ke sahi accounts aur poori jaankari dena zaroori hai."
+      },
+      {
+        "number": "10",
+        "page": 8,
+        "last": 8,
+        "offset": 343,
+        "text": "10. Every partner shall indemnify the firm for any loss caused to it by his fraud in the conduct of the business of the firm.",
+        "summary": "A partner must compensate the firm for any loss caused by that partner’s fraud in running its business.",
+        "hi": "कारोबार चलाते समय किसी साझेदार की धोखाधड़ी से फर्म को हुए नुकसान की भरपाई उसी साझेदार को करनी होगी।",
+        "hinglish": "Business chalate waqt partner ke fraud se firm ka jo nuksaan hua uski bharpai usi partner ko karni hogi."
+      }
+    ]
+  },
+  "tpa": {
+    "title": "Transfer of Property Act, 1882",
+    "edition": "L&DO copy, consolidation date unverified",
+    "url": "https://ldo.mohua.gov.in/administrator/storage/officedocs_eng/The_Transfer_Of_Property_Act_1882.pdf",
+    "sha256": "f3af42a6ae3d76984894ea4a015a07642461d9b0fe31880df3d2dff169275d7e",
+    "excerpts": [
+      {
+        "number": "54",
+        "page": 20,
+        "last": 20,
+        "offset": 1530,
+        "text": "54. “Sale” defined.—“Sale” is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised.",
+        "summary": "A sale transfers ownership for a price paid, promised or partly paid and partly promised. This excerpt covers the definition only.",
+        "hi": "बिक्री में कीमत के बदले स्वामित्व बदलता है। कीमत दी गई, वादा की गई या कुछ दी और बाकी का वादा की गई हो सकती है। यह सिर्फ परिभाषा है।",
+        "hinglish": "Sale mein ownership ke badle price diya, promise kiya ya kuch diya aur baaki promise kiya jaata hai. Yeh sirf definition hai."
+      },
+      {
+        "number": "105",
+        "page": 37,
+        "last": 37,
+        "offset": 2869,
+        "text": "105. Lease defined.—A lease of immoveable property is a transfer of a right to enjoy such property, made for a certain time, express or implied, or in perpetuity, in consideration of a price paid or promised, or of money, a share of crops, service or any other thing of value, to be rendered periodically or on specified occasions to the transferor by the transferee, who accepts the transfer on such terms.",
+        "summary": "A lease transfers the right to enjoy immovable property for a fixed or implied period or forever. The recipient accepts the terms in exchange for a price paid or promised, or value such as money, crops or services due periodically or on specified occasions.",
+        "hi": "पट्टे में अचल संपत्ति के उपयोग का हक स्पष्ट या निहित अवधि के लिए या सदा के लिए मिलता है। लेने वाला कीमत देने या उसका वादा करने या समय-समय पर या तय मौकों पर धन, फसल का हिस्सा, सेवा या अन्य मूल्य देने की शर्तें स्वीकार करता है।",
+        "hinglish": "Lease mein immovable property use karne ka haq express ya implied period ke liye ya hamesha ke liye milta hai. Lene wala price dene ya promise karne ya samay samay par ya tay maukon par paise, fasal ka hissa, service ya doosri value dene ki shartein maanta hai."
+      },
+      {
+        "number": "122",
+        "page": 43,
+        "last": 43,
+        "offset": 24,
+        "text": "122. “Gift” defined.—“Gift” is the transfer of certain existing moveable or immoveable property made voluntarily and without consideration, by one person, called the donor, to another, called the donee, and accepted by or on behalf of the donee. Acceptance when to be made.—Such acceptance must be made during the lifetime of the donor and while he is till capable of giving, If the donee dies before acceptance, the gift is void.",
+        "summary": "A gift is a voluntary transfer of existing movable or immovable property without consideration. The recipient or someone on their behalf must accept while the donor is alive and capable of giving. The gift is void if the recipient dies before acceptance.",
+        "hi": "दान में मौजूदा चल या अचल संपत्ति स्वेच्छा से बिना प्रतिफल दी जाती है। दाता के जीवित और सक्षम रहते पाने वाला या उसकी ओर से कोई इसे स्वीकार करे। पहले पाने वाले की मृत्यु हो तो दान शून्य है।",
+        "hinglish": "Gift mein existing movable ya immovable property apni marzi se bina consideration di jaati hai. Donor ke zinda aur saksham rehte recipient ya uski taraf se koi accept kare. Acceptance se pehle recipient ki maut ho to gift void hai."
+      },
+      {
+        "number": "123",
+        "page": 43,
+        "last": 43,
+        "offset": 455,
+        "text": "123. Transfer how effected.—For the purpose of making a gift of immoveable property, the transfer must be effected by a registered instrument signed by or on behalf of the donor, and attested by at least two witnesses. For the purpose of making a gift of moveable property, the transfer may be effected either by a registered instrument signed as aforesaid or by delivery.",
+        "summary": "Under this provision a gift of immovable property requires a registered instrument signed by or for the donor and attested by at least two witnesses. Movable property may be gifted by a registered instrument signed in that way or by delivery.",
+        "hi": "इस प्रावधान में अचल संपत्ति के दान के लिए पंजीकृत दस्तावेज पर दाता या उसकी ओर से हस्ताक्षर और कम से कम दो गवाहों का सत्यापन जरूरी है। चल संपत्ति ऐसे हस्ताक्षर वाले पंजीकृत दस्तावेज या सुपुर्दगी से दी जा सकती है।",
+        "hinglish": "Is provision mein immovable gift ke liye registered document par donor ya uski taraf se signature aur kam se kam do witnesses ka attestation zaroori hai. Movable gift aise signed registered document ya delivery se ho sakta hai."
+      },
+      {
+        "number": "125",
+        "page": 43,
+        "last": 43,
+        "offset": 949,
+        "text": "125. Gift to several, of whom one does not accept.—A gift of a thing to two or more donees, of whom one does not accept it, is void as to the interest which he would have taken had he accepted.",
+        "summary": "If one of several recipients does not accept a gift, the gift is void as to the share that recipient would have received.",
+        "hi": "कई लोगों में से कोई एक दान स्वीकार न करे तो उसके मिलने वाले हिस्से के लिए दान शून्य है।",
+        "hinglish": "Kai recipients mein se koi ek gift accept na kare to uske milne wale share ke liye gift void hai."
+      }
+    ]
+  },
+  "sga": {
+    "title": "Sale of Goods Act, 1930",
+    "edition": "Andhra Pradesh High Court copy, consolidation date unverified",
+    "url": "https://aphc.gov.in/docs/6_20241202112129.pdf",
+    "sha256": "069ff04276e3511062a4076c74de9971ca0e616b80eabc0849b4f379a04a5e82",
+    "excerpts": [
+      {
+        "number": "4",
+        "page": 5,
+        "last": 5,
+        "offset": 775,
+        "text": "4. Sale and agreement to sell.—(1) A contract of sale of goods is a contract whereby the seller transfers or agrees to transfer the property in goods to the buyer for a price. There may be a contract of sale between one part-owner and another. (2) A contract of sale may be absolute or conditional. (3) Where under a contract of sale the property in the goods is transferred from the seller to the buyer, the contract is called a sale, but where the transfer of the property in the goods is to take place at a future time or subject to some condition thereafter to be fulfilled, the contract is called an agreement to sell. (4) An agreement to, sell becomes a sale when the time elapses or the conditions are fulfilled subject to which the property in the goods is to be transferred.",
+        "summary": "In a sale, ownership of goods transfers to the buyer for a price. An agreement to sell provides for transfer later or on a condition. It becomes a sale when the time arrives or the condition is met.",
+        "hi": "बिक्री में कीमत के बदले माल का स्वामित्व खरीदार को मिलता है। बेचने के करार में हस्तांतरण बाद में या शर्त पर होता है। समय आने या शर्त पूरी होने पर बिक्री होती है।",
+        "hinglish": "Sale mein price ke badle ownership buyer ko milti hai. Agreement to sell mein transfer baad mein ya condition par hota hai. Waqt aane ya shart poori hone par sale hoti hai."
+      },
+      {
+        "number": "5",
+        "page": 5,
+        "last": 5,
+        "offset": 1587,
+        "text": "5. Contract of sale how made.—(1) A contract of sale is made by an offer to buy or sell goods for a price and the acceptance of such offer. The contract may provide for the immediate delivery of the goods or immediate payment of the price or both, or for the delivery or payment by instalments, or that the delivery or payment or both shall be postponed. (2) Subject to the provisions of any law for the time being in force, a contract of sale may be made in writing or by word of mouth, or partly in writing and partly by word of mouth or may be implied from the conduct of the parties.",
+        "summary": "A sale contract needs an offer to buy or sell goods at a price and acceptance. Subject to other laws, it may be oral, written, both or implied by conduct. Payment and delivery can be scheduled separately.",
+        "hi": "बिक्री के लिए कीमत पर खरीदने या बेचने का प्रस्ताव और स्वीकृति चाहिए। अन्य कानूनों के अधीन करार मौखिक, लिखित, दोनों या आचरण से हो सकता है। भुगतान और डिलीवरी का समय अलग हो सकता है।",
+        "hinglish": "Price par buy ya sell karne ka offer aur acceptance chahiye. Dusre laws ke subject mein contract oral, written, dono ya conduct se ho sakta hai. Payment aur delivery alag waqt par ho sakte hain."
+      },
+      {
+        "number": "9",
+        "page": 6,
+        "last": 6,
+        "offset": 12,
+        "text": "9. Ascertainment of price.—(1) The price in a contract of sale may be fixed by the contract or may be left to be fixed in manner thereby agreed or may be determined by the course of dealing between the parties. (2) Where the price is not determined in accordance with the foregoing provisions, the buyer shall pay the seller a reasonable price. What is a reasonable price is a question of fact dependent on the circumstances of each particular case.",
+        "summary": "The price may follow the contract, an agreed method or prior dealings. Otherwise the buyer must pay a reasonable price based on the circumstances.",
+        "hi": "कीमत करार, तय तरीके या पुराने लेनदेन से तय हो सकती है। अन्यथा परिस्थिति के अनुसार उचित कीमत देनी होगी।",
+        "hinglish": "Price contract, agreed method ya past dealings se tay ho sakti hai. Warna circumstances ke hisaab se reasonable price deni hogi."
+      },
+      {
+        "number": "15",
+        "page": 7,
+        "last": 7,
+        "offset": 199,
+        "text": "15. Sale by description.—Where there is a contract for the sale of goods by description, there is an implied condition that the goods shall correspond with the description; and, if the sale is by sample as well as by description, it is not sufficient that the bulk of the goods corresponds with the sample if the goods do not also correspond with the description.",
+        "summary": "Goods sold by description must match it. If sold by sample and description, matching the sample alone is insufficient.",
+        "hi": "विवरण से बेचा माल विवरण से मेल खाना चाहिए। नमूना और विवरण दोनों हों तो केवल नमूने से मेल काफी नहीं है।",
+        "hinglish": "Description se becha maal description se match hona chahiye. Sample aur description dono hon to sirf sample match hona kaafi nahi hai."
+      },
+      {
+        "number": "31",
+        "page": 9,
+        "last": 9,
+        "offset": 3189,
+        "text": "31. Duties, of seller and buyer.— It is the duty to the seller to deliver the goods and of the buyer to accept and pay for them, in accordance with the terms of the contract of sale.",
+        "summary": "Under the terms of the sale contract, the seller must deliver the goods and the buyer must accept and pay for them.",
+        "hi": "बिक्री की शर्तों के अनुसार विक्रेता को माल देना और खरीदार को स्वीकार कर भुगतान करना होता है।",
+        "hinglish": "Contract ke mutabik seller ko goods deliver karne aur buyer ko accept karke pay karna hota hai."
+      },
+      {
+        "number": "32",
+        "page": 9,
+        "last": 9,
+        "offset": 3372,
+        "text": "32. Payment and delivery are concurrent conditions.—Unless otherwise agreed, delivery of the goods and payment of the price are concurrent conditions, that is to say, the seller shall be ready and willing to give possession of the goods to the buyer in exchange for the price, and the buyer shall be ready and willing to pay the price in exchange for possession of the goods.",
+        "summary": "Unless agreed otherwise, the seller and buyer must be ready to exchange possession of the goods and payment at the same time.",
+        "hi": "अलग सहमति न हो तो विक्रेता और खरीदार को माल का कब्जा और भुगतान एक साथ देने के लिए तैयार रहना चाहिए।",
+        "hinglish": "Alag agreement na ho to seller aur buyer ko possession aur payment ek saath exchange karne ke liye ready rehna chahiye."
+      },
+      {
+        "number": "33",
+        "page": 9,
+        "last": 9,
+        "offset": 3748,
+        "text": "33. Delivery.—Delivery of goods sold may be made by doing anything which the parties agree shall be treated as delivery or which has the effect of putting the goods in the possession of the buyer or of any person authorised to hold them on his behalf.",
+        "summary": "Delivery can happen through an act agreed as delivery or one that puts the goods in the possession of the buyer or someone authorised to hold them for the buyer.",
+        "hi": "डिलीवरी माने गए सहमत कार्य से या खरीदार या उसके अधिकृत व्यक्ति को माल का कब्जा देने से डिलीवरी हो सकती है।",
+        "hinglish": "Delivery kisi agreed act se ya buyer ya uske authorised person ko goods ka possession dene se ho sakti hai."
+      }
+    ]
+  },
+  "sra": {
+    "title": "Specific Relief Act, 1963",
+    "edition": "Supreme Court Legal Services Committee copy, consolidation date unverified",
+    "url": "https://sclsc.gov.in/theme/front/pdf/ACTS%20FINAL/THE%20SPECIAL%20RELIEF%20ACT%2C%201963.pdf",
+    "sha256": "b249b74a8839b55388caea18a14376b11c1a9e3a25fd9a6273dad437f7d4eb06",
+    "excerpts": [
+      {
+        "number": "4",
+        "page": 4,
+        "last": 4,
+        "offset": 1696,
+        "text": "4. Specific relief to be granted only for enforcing individual civil rights and not for enforcing penal laws.—Specific relief can be granted only for the purpose of enforcing individual civil rights and not for the mere purpose of enforcing a penal law.",
+        "summary": "Specific relief enforces individual civil rights. It cannot be granted merely to enforce a penal law.",
+        "hi": "विनिर्दिष्ट अनुतोष व्यक्तिगत सिविल अधिकार लागू करने के लिए है। केवल दंड कानून लागू करने के लिए नहीं।",
+        "hinglish": "Specific relief individual civil rights enforce karne ke liye hai. Sirf penal law enforce karne ke liye nahi."
+      },
+      {
+        "number": "5",
+        "page": 4,
+        "last": 4,
+        "offset": 2018,
+        "text": "5. Recovery of specific immovable property.—A person entitled to the possession of specific immovable property may recover it in the manner provided by the Code of Civil Procedure, 1908 (5 of 1908).",
+        "summary": "A person entitled to possess specific immovable property may recover it using the procedure in the Code of Civil Procedure, 1908.",
+        "hi": "किसी खास अचल संपत्ति का कब्जा पाने का हकदार व्यक्ति सिविल प्रक्रिया संहिता, 1908 के अनुसार उसे वापस पा सकता है।",
+        "hinglish": "Specific immovable property ka possession paane ka haq ho to Code of Civil Procedure, 1908 ke mutabik recovery ho sakti hai."
+      },
+      {
+        "number": "31",
+        "page": 13,
+        "last": 13,
+        "offset": 1729,
+        "text": "31. When cancellation may be ordered.—(1) Any person against whom a written instrument is void or voidable, and who has reasonable apprehension that such instrument, if left outstanding may cause him serious injury, may sue to have it adjudged void or voidable; and the court may, in its discretion, so adjudge it and order it to be delivered up and cancelled. (2) If the instrument has been registered under the Indian Registration Act, 1908 (16 of 1908), the court shall also send a copy of its decree to the officer in whose office the instrument has been so registered; and such officer shall note on the copy of the instrument contained in his books the fact of its cancellation.",
+        "summary": "Someone facing a void or voidable written instrument may seek cancellation if they reasonably fear serious harm from leaving it in place. The court has discretion. Registered instruments require a further notice to the registering officer under this section.",
+        "hi": "शून्य या शून्यकरणीय लिखत बने रहने से गंभीर हानि की उचित आशंका हो तो प्रभावित व्यक्ति रद्द करने की मांग कर सकता है। फैसला अदालत के विवेक पर है। पंजीकृत लिखत में अधिकारी को डिक्री की प्रति भेजनी होती है।",
+        "hinglish": "Void ya voidable document bane rehne se serious harm ka reasonable fear ho to affected person cancellation maang sakta hai. Court ka discretion hai. Registered document mein officer ko decree ki copy bhejni hoti hai."
+      },
+      {
+        "number": "36",
+        "page": 14,
+        "last": 14,
+        "offset": 1151,
+        "text": "36. Preventive relief how granted.—Preventive relief is granted at the discretion of the court by injunction, temporary or perpetual.",
+        "summary": "The court may grant preventive relief through a temporary or perpetual injunction at its discretion.",
+        "hi": "अदालत अपने विवेक से अस्थायी या स्थायी निषेधाज्ञा देकर निवारक राहत दे सकती है।",
+        "hinglish": "Court apne discretion se temporary ya perpetual injunction ke zariye preventive relief de sakti hai."
+      },
+      {
+        "number": "37",
+        "page": 14,
+        "last": 14,
+        "offset": 1285,
+        "text": "37. Temporary and perpetual injunctions.—(1) Temporary injunctions are such as are to continue until a specific time, or until the further order of the court, and they maybe granted at any stage of a suit, and are regulated by the Code of Civil Procedure, 1908 (5 of 1908). (2) A perpetual injunction can only be granted by the decree made at the hearing and upon the merits of the suit; the defendant is thereby perpetually enjoined from the assertion of a right, or from the commission of an act, which would be contrary to the rights of the plaintiff.",
+        "summary": "A temporary injunction lasts until a specified time or further court order and can be granted at any stage of a suit. A perpetual injunction requires a decree after hearing the case on its merits.",
+        "hi": "अस्थायी निषेधाज्ञा तय समय या अगले आदेश तक रहती है और मुकदमे के किसी चरण में मिल सकती है। स्थायी निषेधाज्ञा के लिए गुण-दोष पर सुनवाई के बाद डिक्री चाहिए।",
+        "hinglish": "Temporary injunction fixed time ya next order tak rehta hai aur suit ki kisi stage par mil sakta hai. Perpetual injunction ke liye merits ki hearing ke baad decree chahiye."
+      },
+      {
+        "number": "39",
+        "page": 14,
+        "last": 14,
+        "offset": 2833,
+        "text": "39. Mandatory injunctions.—When, to prevent the breach of an obligation, it is necessary to compel the performance of certain acts which the court is capable of enforcing, the court may in its discretion grant an injunction to prevent the breach complained of, and also to compel performance of the requisite acts.",
+        "summary": "A court may issue a mandatory injunction to prevent a breach of obligation when compelling particular acts is necessary and the court can enforce them.",
+        "hi": "दायित्व का उल्लंघन रोकने के लिए किसी कार्य को कराना जरूरी हो और अदालत उसे लागू करा सके तो वह अनिवार्य निषेधाज्ञा दे सकती है।",
+        "hinglish": "Obligation ka breach rokne ke liye koi act karwana zaroori ho aur court usse enforce kar sake to mandatory injunction diya ja sakta hai."
+      }
+    ]
+  },
+  "lsa": {
+    "title": "Legal Services Authorities Act, 1987",
+    "edition": "Government copy, consolidation date unverified",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ac70f62ecaf8111d5a9fca8847934477/uploads/2025/06/202506191675730372.pdf",
+    "sha256": "e3114248f065cf8cdc60c39125145ad35d5e48be359a6c6c746d689922f3fbff",
+    "excerpts": [
+      {
+        "number": "12",
+        "page": 15,
+        "last": 15,
+        "offset": 172,
+        "text": "12. Criteria for giving legal services: Every person who has to file or defend a case shall be entitled to legal services under this Act if that person is- (a) a member of a Scheduled Caste or Scheduled Tribe; (b) a victim of trafficking in human being or beggar as referred to in Article 23 of the Constitution; (c) a woman or a child;",
+        "summary": "This partial list of legal aid categories includes women, children and members of Scheduled Castes or Scheduled Tribes who need to file or defend a case. Check the remaining criteria and the separate case assessment.",
+        "hi": "मुकदमा करने या बचाव के लिए कानूनी सहायता की इस आंशिक सूची में महिलाएँ, बच्चे और अनुसूचित जाति या जनजाति के सदस्य शामिल हैं। बाकी शर्तें और मामले का आकलन भी देखें।",
+        "hinglish": "Case file ya defend karne ke liye legal aid ki is partial list mein women, children aur SC ya ST members shamil hain. Baaki criteria aur case assessment bhi dekhein."
+      },
+      {
+        "number": "13",
+        "page": 16,
+        "last": 16,
+        "offset": 62,
+        "text": "13. Entitlement to legal services: (1) Persons who satisfy all or any of the criteria specified in section 12 shall be entitled to receive legal services provided that the concerned Authority is satisfied that such person has a prima facie case to prosecute or to defend. (2) An affidavit made by a person as to his income may be regarded as sufficient for making him eligible to the entitlement of legal services under this Act unless the concerned Authority has reason to disbelieve such affidavit.",
+        "summary": "For legal aid, a person must meet at least one Section 12 criterion and the authority must see a prima facie case to bring or defend. An income affidavit may suffice unless the authority has reason to doubt it.",
+        "hi": "कानूनी सहायता के लिए धारा 12 की कम से कम एक शर्त और प्राधिकरण को प्रथम दृष्टया मामला दिखना जरूरी है। संदेह का कारण न हो तो आय का शपथपत्र पर्याप्त माना जा सकता है।",
+        "hinglish": "Legal aid ke liye Section 12 ki ek ya adhik shartein aur authority ko prima facie case dikhna zaroori hai. Doubt ki wajah na ho to income affidavit kaafi maana ja sakta hai."
+      },
+      {
+        "number": "21",
+        "page": 21,
+        "last": 21,
+        "offset": 1328,
+        "text": "21. Award of Lok Adalats: (1) Every award of the Lok Adalats shall be deemed to be a decree of a civil court or, as the case may be, an order of any other court and where a compromise or settlement has been arrived at, by a Lok Adalat in a case referred to it under sub-section (1) of section 20, the court-fee paid in such case shall be refunded 7 of 1870: in the manner provided under the Court Fees Act, 1870. (2) Every award made by a Lok Adalat shall be final and binding on all the parties to the dispute, and no appeal shall lie to any court against the award.",
+        "summary": "A Lok Adalat award binds the parties and is treated as a civil court decree or other court order as applicable. This section says no court appeal lies against the award. It also covers court fee refunds for specified settlements.",
+        "hi": "लोक अदालत का निर्णय पक्षों पर बाध्यकारी है और लागू स्थिति में डिक्री या आदेश माना जाता है। इस धारा के अनुसार अदालत में अपील नहीं है। निर्दिष्ट समझौतों में कोर्ट फीस वापसी भी शामिल है।",
+        "hinglish": "Lok Adalat award parties par binding hai aur applicable decree ya order maana jata hai. Is section ke mutabik court appeal nahi hai. Specified settlements mein court fee refund bhi covered hai."
+      }
+    ]
+  },
+  "aca": {
+    "title": "Arbitration and Conciliation Act, 1996",
+    "edition": "Bombay High Court copy, consolidation date unverified",
+    "url": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1996.26.pdf",
+    "sha256": "6b385c7d0df677cd71139fa30bb2cb99cecdda8db10735ea85aaafcdf8c00f05",
+    "excerpts": [
+      {
+        "number": "5",
+        "page": 7,
+        "last": 7,
+        "offset": 1853,
+        "text": "5. Extent of judicial intervention.—Notwithstanding anything contained in any other law for the time being in force, in matters governed by this Part, no judicial authority shall intervene except where so provided in this Part.",
+        "summary": "In matters governed by this Part, judicial authorities may intervene only where this Part allows it.",
+        "hi": "इस भाग के मामलों में न्यायिक हस्तक्षेप तभी हो सकता है जब यह भाग अनुमति दे।",
+        "hinglish": "Is Part ke matters mein judicial intervention sirf tab ho sakta hai jab yeh Part allow kare."
+      },
+      {
+        "number": "6",
+        "page": 7,
+        "last": 7,
+        "offset": 2081,
+        "text": "6. Administrative assistance.—In order to facilitate the conduct of the arbitral proceedings, the parties, or the arbitral tribunal with the consent of the parties, may arrange for administrative assistance by a suitable institution or person.",
+        "summary": "The parties, or the tribunal with their consent, may arrange suitable administrative help for arbitration.",
+        "hi": "पक्ष या उनकी सहमति से अधिकरण मध्यस्थता के लिए उपयुक्त प्रशासनिक सहायता ले सकते हैं।",
+        "hinglish": "Parties ya unki consent se tribunal arbitration ke liye suitable administrative help le sakta hai."
+      },
+      {
+        "number": "7",
+        "page": 7,
+        "last": 7,
+        "offset": 2358,
+        "text": "7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the parties to submit to arbitration all or certain disputes which have arisen or which may arise between them in respect of a defined legal relationship, whether contractual or not. (2) An arbitration agreement may be in the form of an arbitration clause in a contract or in the form of a separate agreement. (3) An arbitration agreement shall be in writing.",
+        "summary": "An arbitration agreement sends some or all existing or future disputes from a defined legal relationship to arbitration. It must be in writing and can be a contract clause or a separate agreement. This excerpt omits the detailed writing rules.",
+        "hi": "निर्धारित कानूनी संबंध के कुछ या सभी वर्तमान या भावी विवाद मध्यस्थता को सौंपने का समझौता लिखित होना चाहिए। यह अनुबंध की शर्त या अलग समझौता हो सकता है। लिखित रूप के विस्तृत नियम यहाँ नहीं हैं।",
+        "hinglish": "Defined legal relationship ke kuch ya sab existing ya future disputes arbitration ko dene ka agreement written hona chahiye. Contract clause ya separate agreement ho sakta hai. Detailed writing rules excerpt mein nahi hain."
+      },
+      {
+        "number": "10",
+        "page": 9,
+        "last": 9,
+        "offset": 288,
+        "text": "10. Number of arbitrators.—(1) The parties are free to determine the number of arbitrators, provided that such number shall not be an even number. (2) Failing the determination referred to in sub-section (1), the arbitral tribunal shall consist of a sole arbitrator.",
+        "summary": "The parties can choose an odd number of arbitrators. If they do not decide, the default is a sole arbitrator.",
+        "hi": "पक्ष मध्यस्थों की विषम संख्या चुन सकते हैं। तय न होने पर एक मध्यस्थ होता है।",
+        "hinglish": "Parties odd number of arbitrators chun sakti hain. Decide na ho to sole arbitrator hota hai."
+      },
+      {
+        "number": "18",
+        "page": 13,
+        "last": 13,
+        "offset": 1454,
+        "text": "18. Equal treatment of parties.—The parties shall be treated with equality and each party shall be given a full opportunity to present his case.",
+        "summary": "In arbitration, both sides must receive equal treatment and a full opportunity to present their case.",
+        "hi": "मध्यस्थता में पक्षों को बराबर व्यवहार और मामला रखने का पूरा अवसर मिलना चाहिए।",
+        "hinglish": "Arbitration mein parties ko equal treatment aur case rakhne ka poora mauka milna chahiye."
+      },
+      {
+        "number": "19",
+        "page": 13,
+        "last": 13,
+        "offset": 1599,
+        "text": "19. Determination of rules of procedure.—(1) The arbitral tribunal shall not be bound by the Code of Civil Procedure, 1908 (5 of 1908) or the Indian Evidence Act, 1872 (1 of 1872). (2) Subject to this Part, the parties are free to agree on the procedure to be followed by the arbitral tribunal in conducting its proceedings. (3) Failing any agreement referred to in sub-section (2), the arbitral tribunal may, subject to this Part, conduct the proceedings in the manner it considers appropriate. (4) The power of the arbitral tribunal under sub-section (3) includes the power to determine the admissibility, relevance, materiality and weight of any evidence.",
+        "summary": "Subject to this Part, the parties may agree on arbitration procedure. Without agreement the tribunal may choose an appropriate procedure, including how to assess evidence.",
+        "hi": "इस भाग के अधीन पक्ष मध्यस्थता की प्रक्रिया तय कर सकते हैं। सहमति न हो तो अधिकरण साक्ष्य के मूल्यांकन सहित उचित प्रक्रिया चुन सकता है।",
+        "hinglish": "Is Part ke under parties arbitration procedure decide kar sakti hain. Agreement na ho to tribunal evidence assessment samet suitable procedure chun sakta hai."
+      },
+      {
+        "number": "20",
+        "page": 13,
+        "last": 13,
+        "offset": 2258,
+        "text": "20. Place of arbitration.—(1) The parties are free to agree on the place of arbitration. (2) Failing any agreement referred to in sub-section (1), the place of arbitration shall be determined by the arbitral tribunal having regard to the circumstances of the case, including the convenience of the parties. (3) Notwithstanding sub-section (1) or sub-section (2), the arbitral tribunal may, unless otherwise agreed by the parties, meet at any place it considers appropriate for consultation among its members, for hearing witnesses, experts or the parties, or for inspection of documents, goods or other property.",
+        "summary": "The parties can agree on the place of arbitration. Otherwise the tribunal decides based on the circumstances, including convenience. Unless agreed otherwise, it can meet elsewhere for specified purposes.",
+        "hi": "पक्ष मध्यस्थता का स्थान तय कर सकते हैं। अन्यथा अधिकरण सुविधा सहित परिस्थितियाँ देखता है। अलग सहमति न हो तो विशेष काम के लिए अन्यत्र बैठक हो सकती है।",
+        "hinglish": "Parties arbitration ki place decide kar sakti hain. Warna tribunal convenience aur circumstances dekhta hai. Alag agreement na ho to specified kaam ke liye elsewhere meeting ho sakti hai."
+      },
+      {
+        "number": "21",
+        "page": 13,
+        "last": 13,
+        "offset": 2871,
+        "text": "21. Commencement of arbitral proceedings.—Unless otherwise agreed by the parties, the arbitral proceedings in respect of a particular dispute commence on the date on which a request for that dispute to be referred to arbitration is received by the respondent.",
+        "summary": "Unless the parties agree otherwise, arbitration starts when the respondent receives the request to refer that dispute to arbitration.",
+        "hi": "अलग सहमति न हो तो प्रतिवादी को उस विवाद को मध्यस्थता में भेजने का अनुरोध मिलने पर कार्यवाही शुरू होती है।",
+        "hinglish": "Alag agreement na ho to respondent ko dispute arbitration mein bhejne ki request milne par proceedings shuru hoti hain."
+      },
+      {
+        "number": "22",
+        "page": 13,
+        "last": 13,
+        "offset": 3131,
+        "text": "22. Language.—(1) The parties are free to agree upon the language or languages to be used in the arbitral proceedings. (2) Failing any agreement referred to in sub-section (1), the arbitral tribunal shall determine the language or languages to be used in the arbitral proceedings.",
+        "summary": "The parties may agree on one or more languages for arbitration. If they cannot agree, the tribunal chooses. This excerpt covers the initial choice only.",
+        "hi": "पक्ष मध्यस्थता की एक या अधिक भाषाएँ तय कर सकते हैं। सहमति न हो तो अधिकरण चुनता है। अंश केवल प्रारंभिक चयन का है।",
+        "hinglish": "Parties arbitration ki ek ya zyada languages decide kar sakti hain. Agreement na ho to tribunal chunta hai. Excerpt sirf initial choice ka hai."
+      },
+      {
+        "number": "35",
+        "page": 21,
+        "last": 21,
+        "offset": 521,
+        "text": "35. Finality of arbitral awards.—Subject to this Part an arbitral award shall be final and binding on the parties and persons claiming under them respectively.",
+        "summary": "Subject to this Part, an arbitral award is final and binds the parties and those claiming under them.",
+        "hi": "इस भाग के अधीन मध्यस्थता का निर्णय अंतिम और पक्षों व उनके अधीन दावा करने वालों पर बाध्यकारी है।",
+        "hinglish": "Is Part ke subject mein arbitral award final hai aur parties aur unke through claim karne walon par binding hai."
+      }
+    ]
+  },
+  "ita": {
+    "title": "Information Technology Act, 2000",
+    "edition": "Puducherry copy, consolidation date unverified",
+    "url": "https://py.gov.in/sites/default/files/information-technology-act-20003.pdf",
+    "sha256": "31a6088ffc5b3dff04cfe5ec1c5470b363a8b3c89aeea1165e14ae2360eda13f",
+    "excerpts": [
+      {
+        "number": "4",
+        "page": 9,
+        "last": 9,
+        "offset": 1177,
+        "text": "4. Legal recognition of electronic records.–Where any law provides that information or any other matter shall be in writing or in the typewritten or printed form, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied if such information or matter is– (a) rendered or made available in an electronic form; and (b) accessible so as to be usable for a subsequent reference.",
+        "summary": "Where the Act applies, electronic records can meet a writing or print requirement if made available electronically and accessible for later use.",
+        "hi": "जहाँ अधिनियम लागू है, लिखित या मुद्रित रूप की शर्त इलेक्ट्रॉनिक रूप में उपलब्ध और बाद में उपयोग योग्य रिकॉर्ड से पूरी हो सकती है।",
+        "hinglish": "Jahan Act lagu hai, writing ya print ki shart electronic form mein available aur baad mein usable record se poori ho sakti hai."
+      },
+      {
+        "number": "5",
+        "page": 9,
+        "last": 9,
+        "offset": 1604,
+        "text": "5. Legal recognition of 1[electronic signatures].–Where any law provides that information or any other matter shall be authenticated by affixing the signature or any document shall be signed or bear the signature of any person, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied, if such information or matter is authenticated by means of 1[electronic signature] affixed in such manner as may be prescribed by the Central Government. Explanation.–For the purposes of this section, “signed”, with its grammatical variations and cognate expressions, shall, with reference to a person, mean affixing of his hand written signature or any mark on any document and the expression “signature” shall be construed accordingly.",
+        "summary": "Where the Act applies, an electronic signature can meet a signature requirement if affixed as prescribed by the Central Government.",
+        "hi": "जहाँ अधिनियम लागू है, केंद्र सरकार की निर्धारित विधि से किया गया इलेक्ट्रॉनिक हस्ताक्षर हस्ताक्षर की शर्त पूरी कर सकता है।",
+        "hinglish": "Jahan Act lagu hai, Central Government ke prescribed tareeke se electronic signature ki shart poori ho sakti hai."
+      },
+      {
+        "number": "7A",
+        "page": 10,
+        "last": 10,
+        "offset": 2945,
+        "text": "7A. Audit of documents, etc., maintained in electronic form.–Where in any law for the time being in force, there is a provision for audit of documents, records or information, that provision shall also be applicable for audit of documents, records or information processed and maintained in the electronic form.",
+        "summary": "Existing legal audit requirements also apply to documents, records and information processed and kept electronically.",
+        "hi": "मौजूदा कानूनी ऑडिट नियम इलेक्ट्रॉनिक रूप में संसाधित और रखे गए दस्तावेजों, रिकॉर्ड और सूचना पर भी लागू हैं।",
+        "hinglish": "Maujooda legal audit rules electronically process aur store kiye documents, records aur information par bhi lagu hain."
+      },
+      {
+        "number": "10A",
+        "page": 11,
+        "last": 11,
+        "offset": 779,
+        "text": "10A. Validity of contracts formed through electronic means.–Where in a contract formation, the communication of proposals, the acceptance of proposals, the revocation of proposals and acceptances, as the case may be, are expressed in electronic form or by means of an electronic records, such contract shall not be deemed to be unenforceable solely on the ground that such electronic form or means was used for that purpose.",
+        "summary": "An electronic contract cannot be treated as unenforceable solely because the offer, acceptance or withdrawal was communicated electronically. Other contract requirements still matter.",
+        "hi": "केवल प्रस्ताव, स्वीकृति या वापसी इलेक्ट्रॉनिक होने से अनुबंध अप्रवर्तनीय नहीं होता। बाकी शर्तें भी जाँचें।",
+        "hinglish": "Sirf offer, acceptance ya withdrawal electronic hone se contract unenforceable nahi hota. Baaki shartein bhi dekhein."
+      },
+      {
+        "number": "11",
+        "page": 11,
+        "last": 11,
+        "offset": 1279,
+        "text": "11. Attribution of electronic records.–An electronic record shall be attributed to the originator– (a) if it was sent by the originator himself; (b) by a person who had the authority to act on behalf of the originator in respect of that electronic record; or (c) by an information system programmed by or on behalf of the originator to operate automatically.",
+        "summary": "An electronic record is attributed to the originator if sent by them, by someone authorised for that record, or by an automatic system programmed by or for them.",
+        "hi": "रिकॉर्ड मूल प्रेषक से जुड़ता है यदि उसने, उस रिकॉर्ड के लिए अधिकृत व्यक्ति ने या उसके द्वारा या उसके लिए प्रोग्राम की गई स्वचालित प्रणाली ने भेजा हो।",
+        "hinglish": "Record originator ka maana jata hai agar unhone, uske liye authorised person ne ya unke dwara ya unke liye programmed automatic system ne bheja ho."
+      },
+      {
+        "number": "14",
+        "page": 12,
+        "last": 12,
+        "offset": 1677,
+        "text": "14. Secure electronic record.–Where any security procedure has been applied to an electronic record at a specific point of time, then such record shall he deemed to be a secure electronic record from such point of time to the time of verification.",
+        "summary": "An electronic record is treated as secure from the time a security procedure is applied until verification.",
+        "hi": "सुरक्षा प्रक्रिया लगाने से सत्यापन तक इलेक्ट्रॉनिक रिकॉर्ड सुरक्षित माना जाता है।",
+        "hinglish": "Security procedure lagane se verification tak electronic record secure maana jata hai."
+      },
+      {
+        "number": "15",
+        "page": 12,
+        "last": 12,
+        "offset": 1928,
+        "text": "15. Secure electronic signature.– An electronic signature shall be deemed to be a secure electronic signature if– (i) the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and (ii) the signature creation data was stored and affixed in such exclusive manner as may be prescribed. Explanation.–In case of digital signature, the “signature creation data” means the private key of the subscriber.",
+        "summary": "A secure electronic signature requires the signer alone to control the creation data when signing and to store and apply that data in the prescribed exclusive manner.",
+        "hi": "सुरक्षित इलेक्ट्रॉनिक हस्ताक्षर के समय निर्माण डेटा केवल हस्ताक्षरकर्ता के नियंत्रण में हो और निर्धारित विशिष्ट विधि से रखा और लगाया जाए।",
+        "hinglish": "Secure electronic signature ke waqt creation data sirf signer ke control mein ho aur prescribed exclusive tareeke se store aur apply ho."
+      }
+    ]
+  },
+  "cpa": {
+    "title": "Consumer Protection Act, 2019",
+    "edition": "2019 Gazette",
+    "url": "https://wbconsumers.gov.in/writereaddata/ACT%20%26%20RULES/Act%20%26%20Rules/Consumer%20Protection%20Act%202019.pdf",
+    "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+    "excerpts": [
+      {
+        "number": "5",
+        "page": 10,
+        "last": 10,
+        "offset": 2736,
+        "text": "5. The objects of the Central Council shall be to render advice on promotion and protection of the consumers' rights under this Act.",
+        "summary": "The Central Council advises on promoting and protecting consumer rights under this Act at its level.",
+        "hi": "केंद्रीय परिषद अपने स्तर पर इस अधिनियम के तहत उपभोक्ता अधिकारों को बढ़ावा देने और बचाने पर सलाह देती है।",
+        "hinglish": "Central Council apne level par Act ke consumer rights promote aur protect karne par advice deti hai."
+      },
+      {
+        "number": "7",
+        "page": 11,
+        "last": 11,
+        "offset": 996,
+        "text": "7. The objects of every State Council shall be to render advice on promotion and protection of consumer rights under this Act within the State.",
+        "summary": "The State Council advises on promoting and protecting consumer rights under this Act at its level.",
+        "hi": "राज्य परिषद अपने स्तर पर इस अधिनियम के तहत उपभोक्ता अधिकारों को बढ़ावा देने और बचाने पर सलाह देती है।",
+        "hinglish": "State Council apne level par Act ke consumer rights promote aur protect karne par advice deti hai."
+      },
+      {
+        "number": "9",
+        "page": 11,
+        "last": 11,
+        "offset": 1996,
+        "text": "9. The objects of every District Council shall be to render advice on promotion and protection of consumer rights under this Act within the district.",
+        "summary": "The District Council advises on promoting and protecting consumer rights under this Act at its level.",
+        "hi": "जिला परिषद अपने स्तर पर इस अधिनियम के तहत उपभोक्ता अधिकारों को बढ़ावा देने और बचाने पर सलाह देती है।",
+        "hinglish": "District Council apne level par Act ke consumer rights promote aur protect karne par advice deti hai."
+      },
+      {
+        "number": "17",
+        "page": 13,
+        "last": 13,
+        "offset": 764,
+        "text": "17. A complaint relating to violation of consumer rights or unfair trade practices or false or misleading advertisements which are prejudicial to the interests of consumers as a class, may be forwarded either in writing or in electronic mode, to any one of the authorities, namely, the District Collector or the Commissioner of regional office or the Central Authority.",
+        "summary": "Complaints about consumer rights violations, unfair trade practices or misleading ads harming consumers as a class may go in writing or electronically to the District Collector, regional Commissioner or Central Authority.",
+        "hi": "उपभोक्ताओं के वर्ग को हानि पहुँचाने वाले अधिकार उल्लंघन, अनुचित व्यापार या भ्रामक विज्ञापन की शिकायत लिखित या इलेक्ट्रॉनिक रूप में जिला कलेक्टर, क्षेत्रीय आयुक्त या केंद्रीय प्राधिकरण को भेज सकते हैं।",
+        "hinglish": "Consumers ke group ko nuksan pahunchane wale rights violation, unfair trade ya misleading ads ki complaint likhit ya electronic form mein District Collector, regional Commissioner ya Central Authority ko bhej sakte hain."
+      },
+      {
+        "number": "24",
+        "page": 16,
+        "last": 16,
+        "offset": 267,
+        "text": "24. A person aggrieved by any order passed by the Central Authority under sections 20 and 21 may file an appeal to the National Commission within a period of thirty days from the date of receipt of such order.",
+        "summary": "A person aggrieved by a Central Authority order under Section 20 or 21 may appeal to the National Commission within 30 days of receiving the order.",
+        "hi": "धारा 20 या 21 के तहत केंद्रीय प्राधिकरण के आदेश से प्रभावित व्यक्ति आदेश मिलने के 30 दिन में राष्ट्रीय आयोग में अपील कर सकता है।",
+        "hinglish": "Section 20 ya 21 ke Central Authority order se aggrieved person receipt ke 30 din mein National Commission mein appeal kar sakta hai."
+      },
+      {
+        "number": "40",
+        "page": 22,
+        "last": 22,
+        "offset": 1229,
+        "text": "40. The District Commission shall have the power to review any of the order passed by it if there is an error apparent on the face of the record, either of its own motion or on an application made by any of the parties within thirty days of such order.",
+        "summary": "The District Commission may review its own order for an error apparent on the record, on its own initiative or on a party’s application within 30 days of the order.",
+        "hi": "रिकॉर्ड में स्पष्ट त्रुटि पर जिला आयोग खुद या आदेश के 30 दिन में पक्ष के आवेदन पर अपने आदेश की समीक्षा कर सकता है।",
+        "hinglish": "Record mein saaf error ho to District Commission khud ya order ke 30 din mein party ki application par review kar sakta hai."
+      },
+      {
+        "number": "68",
+        "page": 28,
+        "last": 28,
+        "offset": 1483,
+        "text": "68. Every order of a District Commission or the State Commission or the National Commission, as the case may be, shall, if no appeal has been preferred against such order under the provisions of this Act, be final.",
+        "summary": "A District, State or National Commission order is final if no appeal is filed against it under this Act.",
+        "hi": "इस अधिनियम के तहत अपील न होने पर जिला, राज्य या राष्ट्रीय आयोग का आदेश अंतिम है।",
+        "hinglish": "Act ke tahat appeal na ho to District, State ya National Commission ka order final hai."
+      },
+      {
+        "number": "69",
+        "page": 28,
+        "last": 28,
+        "offset": 1698,
+        "text": "69. (1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen. (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
+        "summary": "The usual consumer complaint deadline is two years from when the cause of action arose. A commission may admit a late complaint if the complainant shows sufficient cause and the commission records reasons for excusing the delay.",
+        "hi": "उपभोक्ता शिकायत सामान्यतः वाद का कारण उत्पन्न होने के दो वर्ष में करें। पर्याप्त कारण दिखाने और आयोग द्वारा देरी माफ करने के कारण दर्ज करने पर देर से शिकायत स्वीकार हो सकती है।",
+        "hinglish": "Consumer complaint aam taur par cause of action se do saal mein karein. Sufficient cause dikhane aur commission ke delay maaf karne ke reasons record karne par late complaint accept ho sakti hai."
+      }
+    ]
+  },
+  "wages": {
+    "title": "Code on Wages, 2019",
+    "edition": "2019-08-08",
+    "url": "https://www.labour.gov.in/static/uploads/2025/06/c328da14bbb15fc4ad571dc33e7a4ab3.pdf",
+    "sha256": "0d17b967a528da2d6b827655ba9a701dc15d78b4d4f58b9bbc21d6789a680c85",
+    "excerpts": [
+      {
+        "number": "3",
+        "page": 5,
+        "last": 5,
+        "offset": 2156,
+        "text": "3. (1) There shall be no discrimination in an establishment or any unit thereof among employees on the ground of gender in matters relating to wages by the same employer, in respect of the same work or work of a similar nature done by any employee. (2) No employer shall,— (i) for the purposes of complying with the provisions of sub-section (1), reduce the rate of wages of any employee; and (ii) make any discrimination on the ground of sex while recruiting any employee for the same work or work of similar nature and in the conditions of employment, except where the employment of women in such work is prohibited or restricted by or under any law for the time being in force.",
+        "summary": "The same employer cannot discriminate in pay on gender grounds for the same or similar work at an establishment or its units.",
+        "hi": "एक ही प्रतिष्ठान या उसकी इकाइयों में एक नियोक्ता समान या मिलते-जुलते काम के वेतन में लिंग के आधार पर भेदभाव नहीं कर सकता।",
+        "hinglish": "Ek establishment ya uski units mein same employer same ya similar kaam ke pay mein gender ke basis par bhedbhaav nahi kar sakta."
+      },
+      {
+        "number": "5",
+        "page": 6,
+        "last": 6,
+        "offset": 72,
+        "text": "5. No employer shall pay to any employee wages less than the minimum rate of wages notified by the appropriate Government.",
+        "summary": "An employer must pay at least the minimum wage notified by the appropriate government. This excerpt does not specify the rate.",
+        "hi": "नियोक्ता को संबंधित सरकार की अधिसूचित न्यूनतम मजदूरी से कम नहीं देना चाहिए। इस अंश में दर नहीं दी गई है।",
+        "hinglish": "Employer ko concerned government ki notified minimum wage se kam nahi dena chahiye. Rate is excerpt mein nahi hai."
+      },
+      {
+        "number": "14",
+        "page": 8,
+        "last": 8,
+        "offset": 2424,
+        "text": "14. Where an employee whose minimum rate of wages has been fixed under this Code by the hour, by the day or by such a longer wage-period as may be prescribed, works on any day in excess of the number of hours constituting a normal working day, the employer shall pay him for every hour or for part of an hour so worked in excess, at the overtime rate which shall not be less than twice the normal rate of wages.",
+        "summary": "For workers whose minimum rate is fixed as described here, overtime beyond the normal working day must be paid at least twice the normal wage rate for each extra hour or part of an hour.",
+        "hi": "इस धारा के अनुसार न्यूनतम दर तय होने पर सामान्य कार्यदिवस से ज्यादा हर घंटे या उसके भाग का कम से कम दोगुनी दर पर भुगतान होना चाहिए।",
+        "hinglish": "Is section ke mutabik minimum rate fix ho to normal working day ke baad har extra hour ya uske part ka at least double rate milna chahiye."
+      },
+      {
+        "number": "16",
+        "page": 9,
+        "last": 9,
+        "offset": 327,
+        "text": "16. The employer shall fix the wage period for employees either as daily or weekly or fortnightly or monthly subject to the condition that no wage period in respect of any employee shall be more than a month: Provided that different wage periods may be fixed for different establishments.",
+        "summary": "The employer may set a daily, weekly, fortnightly or monthly wage period. A wage period cannot exceed one month.",
+        "hi": "मजदूरी की अवधि दैनिक, साप्ताहिक, पाक्षिक या मासिक हो सकती है। यह एक महीने से अधिक नहीं हो सकती।",
+        "hinglish": "Wage period daily, weekly, fortnightly ya monthly ho sakta hai. Ek mahine se zyada nahi."
+      },
+      {
+        "number": "17",
+        "page": 9,
+        "last": 9,
+        "offset": 616,
+        "text": "17. (1) The employer shall pay or cause to be paid wages to the employees, engaged on— (i) daily basis, at the end of the shift; (ii) weekly basis, on the last working day of the week, that is to say, before the weekly holiday; (iii) fortnightly basis, before the end of the second day after the end of the fortnight; (iv) monthly basis, before the expiry of the seventh day of the succeeding month. (2) Where an employee has been— (i) removed or dismissed from service; or (ii) retrenched or has resigned from service, or became unemployed due to closure of the establishment, the wages payable to him shall be paid within two working days of his removal, dismissal, retrenchment or, as the case may be, his resignation. (3) Notwithstanding anything contained in sub-section (1) or sub-section (2), the appropriate Government may, provide any other time limit for payment of wages where it considers reasonable having regard to the circumstances under which the wages are to be paid. (4) Nothing contained in sub-section (1) or sub-section (2) shall affect any time limit for payment of wages provided in any other law for the time being in force.",
+        "summary": "For monthly pay, the usual deadline is the end of the seventh day of the following month. Other pay cycles and leaving a job have different rules. Government directions or other laws may change the deadline.",
+        "hi": "मासिक वेतन की सामान्य समय सीमा अगले महीने के सातवें दिन का अंत है। दूसरी वेतन अवधि और नौकरी छोड़ने के नियम अलग हैं। सरकारी निर्देश या दूसरे कानून समय सीमा बदल सकते हैं।",
+        "hinglish": "Monthly salary ki usual deadline agle mahine ke saatve din ka end hai. Doosre pay cycles aur job chhodne par rules alag hain. Government directions ya doosre laws deadline badal sakte hain."
+      },
+      {
+        "number": "18",
+        "page": 9,
+        "last": 9,
+        "offset": 1765,
+        "text": "18. (1) Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code.",
+        "summary": "Only deductions authorised under this Code are allowed from wages. This excerpt does not list all permitted deductions.",
+        "hi": "मजदूरी से केवल इस संहिता में अनुमत कटौतियाँ की जा सकती हैं। पूरी सूची इस अंश में नहीं है।",
+        "hinglish": "Wages se sirf Code mein allowed deductions ho sakti hain. Poori list is excerpt mein nahi hai."
+      },
+      {
+        "number": "45",
+        "page": 20,
+        "last": 20,
+        "offset": 679,
+        "text": "45. (1) The appropriate Government may, by notification, appoint one or more authorities, not below the rank of a Gazetted Officer, to hear and determine the claims which arises under the provisions of this Code. (2) The authority appointed under sub-section (1), while deciding the claim under that sub-section, may order, having regard to the circumstances under which the claim arises, the payment of compensation in addition to the claim determined, which may extend to ten times of the claim determined and endeavour shall be made by the authority to decide the claim within a period of three months. (3) If an employer fails to pay the claim determined and compensation ordered to be paid under sub-section (2), the authority shall issue a certificate of recovery to the Collector or District Magistrate of the district where the establishment is located who shall recover the same as arrears of land revenue and remit the same to the authority for payment to the concerned employee. (4) Any application before the authority for claim referred to in sub-section (1) may be filed by,–– (a) the employee concerned; or (b) any Trade Union registered under the Trade Unions Act, 1926 of which the employee is a member; or (c) the Inspector-cum-Facilitator.",
+        "summary": "The government may appoint an authority to hear wage claims. The employee, their registered trade union or the Inspector-cum-Facilitator may file a claim there. Check the applicable authority and filing rules for your location.",
+        "hi": "सरकार वेतन दावों की सुनवाई के लिए अधिकारी नियुक्त कर सकती है। कर्मचारी, उसकी पंजीकृत यूनियन या निरीक्षक-सह-सुविधाप्रदाता दावा दे सकते हैं। अपने क्षेत्र के अधिकारी और नियम जाँचें।",
+        "hinglish": "Government wage claims ke liye authority appoint kar sakti hai. Employee, uski registered trade union ya Inspector-cum-Facilitator claim file kar sakte hain. Apne area ke rules aur authority check karein."
+      }
+    ]
+  },
+  "puttaswamy": {
+    "title": "K.S. Puttaswamy v. Union of India, W.P. (C) 494/2012",
+    "edition": "2017-08-24",
+    "url": "https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf",
+    "sha256": "5367b5b41e21f3d550e185242932b8f5796852de0fabac76699295a644055bf6",
+    "excerpts": [
+      {
+        "number": "2(iii)",
+        "page": 546,
+        "last": 546,
+        "offset": 751,
+        "text": "(iii) The right to privacy is protected as an intrinsic part of the right to life and personal liberty under Article 21 and as a part of the freedoms guaranteed by Part III of the Constitution.",
+        "summary": "The Supreme Court recognised privacy as part of the protection of life and personal liberty under Article 21 and the freedoms in Part III of the Constitution.",
+        "hi": "सर्वोच्च न्यायालय ने निजता को अनुच्छेद 21 में जीवन और व्यक्तिगत स्वतंत्रता तथा संविधान के भाग III की स्वतंत्रताओं का हिस्सा माना।",
+        "hinglish": "Supreme Court ne privacy ko Article 21 ki life aur personal liberty aur Constitution ke Part III ki freedoms ka hissa maana."
+      }
+    ]
+  },
+  "constitution": {
+    "title": "Constitution of India",
+    "edition": "2026-09-10",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+    "sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+    "excerpts": [
+      {
+        "number": "14",
+        "page": 37,
+        "last": 37,
+        "offset": 1490,
+        "text": "14. Equality before law.—The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+        "summary": "The State must treat everyone equally before the law and give everyone equal legal protection in India.",
+        "hi": "राज्य भारत में हर व्यक्ति को कानून के सामने समानता और कानूनों का समान संरक्षण देगा।",
+        "hinglish": "India mein State ko har vyakti ko kanoon ke saamne barabari aur equal protection dena hoga."
+      },
+      {
+        "number": "15",
+        "page": 37,
+        "last": 37,
+        "offset": 1645,
+        "text": "15. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth.—(1) The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them.",
+        "summary": "The State cannot discriminate against citizens solely because of religion, race, caste, sex or birthplace.",
+        "hi": "राज्य केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर नागरिकों से भेदभाव नहीं कर सकता।",
+        "hinglish": "State sirf religion, race, caste, sex ya birthplace ke aadhaar par citizens se bhedbhaav nahi kar sakta."
+      },
+      {
+        "number": "16",
+        "page": 39,
+        "last": 39,
+        "offset": 294,
+        "text": "16. Equality of opportunity in matters of public employment.—(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State.",
+        "summary": "Citizens have an equal opportunity to apply for government jobs and appointments.",
+        "hi": "सरकारी नौकरी और नियुक्तियों में नागरिकों को समान अवसर का अधिकार है।",
+        "hinglish": "Sarkari naukri aur appointments mein citizens ko equal opportunity ka haq hai."
+      },
+      {
+        "number": "17",
+        "page": 40,
+        "last": 40,
+        "offset": 734,
+        "text": "17. Abolition of Untouchability.—“Untouchability” is abolished and its practice in any form is forbidden.",
+        "summary": "Untouchability is abolished. Practising it in any form is forbidden.",
+        "hi": "अस्पृश्यता खत्म की गई है। इसका किसी भी रूप में पालन मना है।",
+        "hinglish": "Chhuaachhoot khatam ki gayi hai. Kisi bhi roop mein ise maanna mana hai."
+      },
+      {
+        "number": "19",
+        "page": 40,
+        "last": 40,
+        "offset": 1557,
+        "text": "19. Protection of certain rights regarding freedom of speech, etc.— (1) All citizens shall have the right— (a) to freedom of speech and expression;",
+        "summary": "Citizens have freedom of speech and expression. This excerpt covers only that freedom and omits the restrictions.",
+        "hi": "नागरिकों को बोलने और अपनी बात रखने की आज़ादी है। पाबंदियाँ इस अंश में नहीं दी गई हैं।",
+        "hinglish": "Citizens ko bolne aur apni baat rakhne ki azaadi hai. Restrictions is excerpt mein nahi hain."
+      },
+      {
+        "number": "20",
+        "page": 42,
+        "last": 42,
+        "offset": 893,
+        "text": "20. Protection in respect of conviction for offences.—(1) No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the Act charged as an offence, nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence. (2) No person shall be prosecuted and punished for the same offence more than once. (3) No person accused of any offence shall be compelled to be a witness against himself.",
+        "summary": "A person cannot be convicted under a later criminal law or face a harsher retrospective penalty. It also protects against being prosecuted and punished twice for the same offence and being forced to testify against oneself as an accused person.",
+        "hi": "बाद के कानून से पुराना काम अपराध नहीं बनता और पिछली तारीख से सज़ा नहीं बढ़ाई जा सकती। एक ही अपराध में दोबारा अभियोजन और सज़ा तथा आरोपी को अपने खिलाफ गवाही देने पर मजबूर करने से भी सुरक्षा है।",
+        "hinglish": "Baad ke criminal law se purane kaam par conviction ya zyada saza nahi di ja sakti. Ek hi offence ke liye dobara prosecution aur punishment se aur accused ko apne khilaaf gawahi dene ke liye majboor karne se protection hai."
+      },
+      {
+        "number": "21",
+        "page": 42,
+        "last": 42,
+        "offset": 1420,
+        "text": "21. Protection of life and personal liberty.—No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+        "summary": "The State can take away a person’s life or personal liberty only through a procedure established by law.",
+        "hi": "किसी व्यक्ति का जीवन या निजी स्वतंत्रता केवल कानून में तय प्रक्रिया के अनुसार ही छीनी जा सकती है।",
+        "hinglish": "Kisi ki zindagi ya personal liberty sirf kanoon mein tay process ke mutabik hi li ja sakti hai."
+      },
+      {
+        "number": "21A",
+        "page": 42,
+        "last": 42,
+        "offset": 1578,
+        "text": "21A. Right to education.—The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine.",
+        "summary": "The State must provide free and compulsory education for children aged 6 to 14, as the law provides.",
+        "hi": "राज्य को 6 से 14 वर्ष के बच्चों को कानून के अनुसार मुफ्त और अनिवार्य शिक्षा देनी है।",
+        "hinglish": "State ko 6 se 14 saal ke bachchon ko kanoon ke mutabik free aur compulsory education deni hai."
+      },
+      {
+        "number": "22",
+        "page": 42,
+        "last": 42,
+        "offset": 1762,
+        "text": "22. Protection against arrest and detention in certain cases.—(1) No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice.",
+        "summary": "An arrested person generally has the right to know the grounds for arrest promptly and to consult and be defended by a lawyer of their choice. Exceptions apply.",
+        "hi": "गिरफ्तारी पर आम तौर पर वजह जल्द जानने और अपनी पसंद के वकील से सलाह और बचाव पाने का अधिकार है। अपवाद लागू हैं।",
+        "hinglish": "Arrest par aam taur par wajah jaldi jaanne aur apni pasand ke lawyer se salah aur defence lene ka haq hai. Exceptions hain."
+      },
+      {
+        "number": "23",
+        "page": 45,
+        "last": 45,
+        "offset": 87,
+        "text": "23. Prohibition of traffic in human beings and forced labour.—(1) Traffic in human beings and begar and other similar forms of forced labour are prohibited and any contravention of this provision shall be an offence punishable in accordance with law.",
+        "summary": "Human trafficking, forced labour and similar practices are prohibited.",
+        "hi": "मानव तस्करी, बेगार और इसी तरह का जबरन श्रम मना है।",
+        "hinglish": "Human trafficking, begaar aur aisi forced labour mana hai."
+      },
+      {
+        "number": "24",
+        "page": 45,
+        "last": 45,
+        "offset": 583,
+        "text": "24. Prohibition of employment of children in factories, etc.—No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.",
+        "summary": "Children under 14 cannot work in factories, mines or other hazardous jobs.",
+        "hi": "14 वर्ष से कम उम्र के बच्चों को कारखाने, खदान या अन्य खतरनाक काम में नहीं लगाया जा सकता।",
+        "hinglish": "14 saal se kam ke bachchon ko factory, mine ya kisi aur hazardous kaam mein nahi laga sakte."
+      },
+      {
+        "number": "25",
+        "page": 45,
+        "last": 45,
+        "offset": 809,
+        "text": "25. Freedom of conscience and free profession, practice and propagation of religion.—(1) Subject to public order, morality and health and to the other provisions of this Part, all persons are equally entitled to freedom of conscience and the right freely to profess, practice and propagate religion.",
+        "summary": "People are free to follow, practise and share their religion, subject to public order, morality, health and other fundamental rights.",
+        "hi": "सार्वजनिक व्यवस्था, नैतिकता, स्वास्थ्य और अन्य मौलिक अधिकारों की सीमाओं में धर्म मानने, पालन करने और प्रचार की स्वतंत्रता है।",
+        "hinglish": "Public order, morality, health aur doosre fundamental rights ki seema mein dharm maanne, practice aur prachaar ki azaadi hai."
+      },
+      {
+        "number": "32",
+        "page": 50,
+        "last": 50,
+        "offset": 93,
+        "text": "32. Remedies for enforcement of rights conferred by this Part.—(1) The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed.",
+        "summary": "You can approach the Supreme Court to enforce the fundamental rights in this part of the Constitution.",
+        "hi": "इस भाग के मौलिक अधिकार लागू कराने के लिए आप सर्वोच्च न्यायालय जा सकते हैं।",
+        "hinglish": "Is part ke fundamental rights enforce karane ke liye Supreme Court ja sakte hain."
+      },
+      {
+        "number": "39A",
+        "page": 53,
+        "last": 53,
+        "offset": 322,
+        "text": "39A. Equal justice and free legal aid.—The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.",
+        "summary": "The State should provide free legal aid so that lack of money or other barriers do not prevent access to justice.",
+        "hi": "राज्य को मुफ्त कानूनी सहायता की व्यवस्था करनी चाहिए ताकि गरीबी या अन्य बाधाओं से कोई न्याय से वंचित न हो।",
+        "hinglish": "State ko free legal aid deni chahiye taaki paise ki kami ya doosri rukawatein insaaf mein baadha na banen."
+      },
+      {
+        "number": "44",
+        "page": 54,
+        "last": 54,
+        "offset": 280,
+        "text": "44. Uniform civil code for the citizens.—The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.",
+        "summary": "The State should work towards a uniform civil code across India. This provision states a goal.",
+        "hi": "राज्य को पूरे भारत में समान नागरिक संहिता के लिए प्रयास करना चाहिए। यह एक लक्ष्य है।",
+        "hinglish": "State ko poore India mein uniform civil code ke liye koshish karni chahiye. Yeh ek goal hai."
+      }
+    ]
+  },
+  "bns": {
+    "title": "Bharatiya Nyaya Sanhita, 2023",
+    "edition": "2023-12-25",
+    "url": "https://bprd.mha.gov.in/uploads/pdf/1706692028_eeccb6a2701f4c13ac9b.pdf",
+    "sha256": "67c92f7869420685e6cdc29b1bdde19fff91312b10241b3ed3e1163c5399600b",
+    "excerpts": [
+      {
+        "number": "22",
+        "page": 12,
+        "last": 12,
+        "offset": 318,
+        "text": "22. Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law.",
+        "summary": "The exception depends on the person’s mental state at the time. They must have been unable to understand the act or know it was wrong or unlawful because of unsoundness of mind.",
+        "hi": "यह अपवाद तभी लागू होता है जब काम करते समय मानसिक अस्वस्थता के कारण व्यक्ति काम का स्वरूप या उसका गलत या गैरकानूनी होना समझने में असमर्थ था।",
+        "hinglish": "Yeh exception tab hai jab us waqt unsoundness of mind ki wajah se vyakti kaam ki nature ya uska galat ya illegal hona samajh nahi sakta tha."
+      },
+      {
+        "number": "69",
+        "page": 26,
+        "last": 26,
+        "offset": 206,
+        "text": "69. Whoever, by deceitful means or by making promise to marry to a woman without any intention of fulfilling the same, has sexual intercourse with her, such sexual intercourse not amounting to the offence of rape, shall be punished with imprisonment of either description for a term which may extend to ten years and shall also be liable to fine.",
+        "summary": "This covers sex with a woman through deceit or a promise of marriage made without intending to keep it, where the act does not amount to rape. The penalty can include up to 10 years in prison and a fine.",
+        "hi": "धोखे या बिना निभाने की नीयत के शादी के वादे से महिला से यौन संबंध बनाने पर, जब वह बलात्कार न हो, 10 साल तक जेल और जुर्माना हो सकता है।",
+        "hinglish": "Dhokhe se ya shaadi ka vaada poora karne ki niyat ke bina vaada karke mahila se sexual relations banane par, jab yeh rape na ho, 10 saal tak jail aur fine ho sakta hai."
+      },
+      {
+        "number": "80",
+        "page": 28,
+        "last": 28,
+        "offset": 1877,
+        "text": "80. (1) Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry, such death shall be called “dowry death”, and such husband or relative shall be deemed to have caused her death.",
+        "summary": "Dowry death involves a woman’s abnormal death within seven years of marriage and dowry-related cruelty or harassment by her husband or his relative soon before her death.",
+        "hi": "शादी के सात साल के भीतर महिला की असामान्य मृत्यु और उससे कुछ पहले पति या उसके रिश्तेदार की ओर से दहेज की मांग से जुड़ी क्रूरता या उत्पीड़न दिखाए जाने पर दहेज मृत्यु का प्रावधान लागू होता है।",
+        "hinglish": "Shaadi ke saat saal ke andar mahila ki abnormal death aur usse kuch pehle husband ya uske relative ki dowry demand se judi cruelty ya harassment dikhne par dowry death ka provision lagta hai."
+      },
+      {
+        "number": "103",
+        "page": 34,
+        "last": 34,
+        "offset": 430,
+        "text": "103. (1) Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine. (2) When a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine.",
+        "summary": "The punishment for murder is life imprisonment or death, with possible liability for a fine.",
+        "hi": "हत्या की सज़ा उम्रकैद या मृत्युदंड है। जुर्माना भी लग सकता है।",
+        "hinglish": "Murder ki saza life imprisonment ya death penalty hai. Fine bhi lag sakta hai."
+      },
+      {
+        "number": "115",
+        "page": 38,
+        "last": 38,
+        "offset": 1652,
+        "text": "115. (1) Whoever does any act with the intention of thereby causing hurt to any person, or with the knowledge that he is likely thereby to cause hurt to any person, and does thereby cause hurt to any person, is said “voluntarily to cause hurt”.",
+        "summary": "Voluntarily causing hurt means actually hurting someone while intending to do so or knowing that hurt was likely.",
+        "hi": "इरादे से या चोट लगने की संभावना जानते हुए कोई काम करके वास्तव में चोट पहुँचाना स्वेच्छा से चोट पहुँचाना है।",
+        "hinglish": "Chot pahunchane ki niyat ya uski sambhaavna jaante hue kaam karke sach mein chot pahunchana voluntarily causing hurt hai."
+      },
+      {
+        "number": "303",
+        "page": 78,
+        "last": 78,
+        "offset": 1150,
+        "text": "303. (1) Whoever, intending to take dishonestly any movable property out of the possession of any person without that person’s consent, moves that property in order to such taking, is said to commit theft.",
+        "summary": "Theft means dishonestly moving someone’s movable property out of their possession without their consent to take it.",
+        "hi": "किसी के कब्जे से उसकी सहमति के बिना बेईमानी से चल संपत्ति लेने के लिए उसे हिलाना चोरी है।",
+        "hinglish": "Kisi ke kabze se bina consent beimaani se movable property lene ke liye use hilaana theft hai."
+      },
+      {
+        "number": "303",
+        "page": 79,
+        "last": 79,
+        "offset": 2963,
+        "text": "(2) Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and in case of second or subsequent conviction of any person under this section, he shall be punished with rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine: Provided that in cases of theft where the value of the stolen property is less than five thousand rupees, and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished with community service.",
+        "summary": "Theft generally carries up to three years in prison, a fine, or both. Repeat convictions carry a higher penalty. For a first conviction involving less than ₹5,000, returning the value or restoring the property brings community service under this provision.",
+        "hi": "आम तौर पर तीन साल तक जेल, जुर्माना या दोनों हो सकते हैं। दोबारा दोषसिद्धि पर सज़ा बढ़ती है। पहली दोषसिद्धि में ₹5,000 से कम की संपत्ति या उसका मूल्य लौटाने पर सामुदायिक सेवा का प्रावधान है।",
+        "hinglish": "Aam taur par teen saal tak jail, fine ya dono ho sakte hain. Repeat conviction par saza badhti hai. Pehli conviction mein ₹5,000 se kam ki property ya uski value lautane par community service ka provision hai."
+      },
+      {
+        "number": "304",
+        "page": 80,
+        "last": 80,
+        "offset": 3,
+        "text": "304. (1) Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property. (2) Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+        "summary": "Snatching is theft by suddenly, quickly or forcibly taking movable property from someone or their possession. It can carry up to three years in prison and a fine.",
+        "hi": "अचानक, तेजी से या बल से किसी से चल संपत्ति छीनकर चोरी करना झपटमारी है। तीन साल तक जेल और जुर्माना हो सकता है।",
+        "hinglish": "Achanak, tezi se ya force se movable property chheen kar chori karna snatching hai. Teen saal tak jail aur fine ho sakta hai."
+      },
+      {
+        "number": "318",
+        "page": 86,
+        "last": 86,
+        "offset": 941,
+        "text": "318. (1) Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat.",
+        "summary": "Cheating involves deception that leads someone to hand over or allow retention of property, or intentionally induces an act or omission that causes or risks harm.",
+        "hi": "धोखे से किसी से संपत्ति दिलवाना या रखने की सहमति लेना, या जानबूझकर ऐसा काम या चूक करवाना जिससे नुकसान हो या होने की आशंका हो, छल हो सकता है।",
+        "hinglish": "Dhokhe se property dilwana ya rakhne ki permission lena, ya jaanboojhkar koi kaam ya chook karwana jisse nuksaan ho ya ho sakta ho, cheating ho sakta hai."
+      },
+      {
+        "number": "351",
+        "page": 97,
+        "last": 97,
+        "offset": 3171,
+        "text": "351. (1) Whoever threatens another by any means, with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat, commits criminal intimidation.",
+        "summary": "Criminal intimidation involves threats of injury intended to cause alarm or pressure someone to do something they need not do or give up something they may legally do.",
+        "hi": "डराने, किसी को ऐसा काम करने पर मजबूर करने जो जरूरी नहीं, या कानूनी अधिकार छोड़ने के लिए नुकसान की धमकी देना आपराधिक धमकी हो सकती है।",
+        "hinglish": "Daraane, kisi ko aisa kaam karwane jo zaroori nahi ya legal right chhudwane ke liye nuksaan ki dhamki criminal intimidation ho sakti hai."
+      },
+      {
+        "number": "356",
+        "page": 99,
+        "last": 99,
+        "offset": 1945,
+        "text": "356. (1) Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes in any manner, any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such person, is said, except in the cases hereinafter excepted, to defame that person.",
+        "summary": "Defamation can involve making or publishing a claim about someone with intent to harm their reputation or knowledge or reason to believe it will do so. Exceptions apply.",
+        "hi": "प्रतिष्ठा को नुकसान पहुँचाने की नीयत, जानकारी या विश्वास का कारण होते हुए किसी के बारे में आरोप लगाना या प्रकाशित करना मानहानि हो सकता है। अपवाद हैं।",
+        "hinglish": "Reputation ko nuksaan pahunchane ki niyat, jaankari ya aisa maanne ki wajah hote hue aarop lagana ya publish karna defamation ho sakta hai. Exceptions hain."
+      }
+    ]
+  },
+  "bnss": {
+    "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "edition": "2023-12-25",
+    "url": "https://bprd.mha.gov.in/uploads/pdf/1706692115_3dc6c3da9f188c3dd856.pdf",
+    "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+    "excerpts": [
+      {
+        "number": "38",
+        "page": 15,
+        "last": 15,
+        "offset": 3,
+        "text": "38. When any person is arrested and interrogated by the police, he shall be entitled to meet an advocate of his choice during interrogation, though not throughout interrogation.",
+        "summary": "An arrested person may meet a lawyer of their choice during police questioning. This right does not extend to having the lawyer present throughout.",
+        "hi": "गिरफ्तार व्यक्ति पूछताछ के दौरान अपने चुने वकील से मिल सकता है। पूरे समय वकील की मौजूदगी का अधिकार नहीं है।",
+        "hinglish": "Arrested person questioning ke dauran apne lawyer se mil sakta hai. Poore waqt lawyer ki presence ka haq nahi hai."
+      },
+      {
+        "number": "47",
+        "page": 17,
+        "last": 17,
+        "offset": 268,
+        "text": "47. (1) Every police officer or other person arresting any person without warrant shall forthwith communicate to him full particulars of the offence for which he is arrested or other grounds for such arrest. (2) Where a police officer arrests without warrant any person other than a person accused of a non-bailable offence, he shall inform the person arrested that he is entitled to be released on bail and that he may arrange for sureties on his behalf.",
+        "summary": "When arresting someone without a warrant, the person making the arrest must promptly explain the grounds. For bailable offences, police must also explain the right to bail.",
+        "hi": "बिना वारंट गिरफ्तारी की वजह तुरंत बतानी होगी। जमानती अपराध में पुलिस को जमानत का अधिकार भी बताना होगा।",
+        "hinglish": "Bina warrant arrest ki wajah turant batani hogi. Bailable offence mein police ko bail ka haq bhi batana hoga."
+      },
+      {
+        "number": "48",
+        "page": 17,
+        "last": 17,
+        "offset": 724,
+        "text": "48. (1) Every police officer or other person making any arrest under this Sanhita shall forthwith give the information regarding such arrest and place where the arrested person is being held to any of his relatives, friends or such other persons as may be disclosed or nominated by the arrested person for the purpose of giving such information and also to the designated police officer in the district.",
+        "summary": "The person making an arrest must promptly tell a relative, friend or other nominated person where the arrested person is held and inform the designated district police officer.",
+        "hi": "गिरफ्तार करने वाले को तुरंत किसी रिश्तेदार, मित्र या नामित व्यक्ति को गिरफ्तारी और हिरासत की जगह बतानी होगी और जिले के नामित पुलिस अधिकारी को सूचित करना होगा।",
+        "hinglish": "Arrest karne wale ko turant relative, friend ya nominated person ko arrest aur custody ki jagah batani hogi aur designated district police officer ko inform karna hoga."
+      },
+      {
+        "number": "58",
+        "page": 19,
+        "last": 19,
+        "offset": 3012,
+        "text": "58. No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under section 187, exceed twenty-four hours exclusive of the time necessary for the journey from the place of arrest to the Magistrate's Court, whether having jurisdiction or not.",
+        "summary": "After arrest without a warrant, police may hold someone only for a reasonable time. Without a magistrate’s special order, the limit is 24 hours, excluding necessary travel to court.",
+        "hi": "बिना वारंट गिरफ्तारी पर केवल उचित समय तक हिरासत में रख सकते हैं। मजिस्ट्रेट के विशेष आदेश के बिना सीमा 24 घंटे है। अदालत की जरूरी यात्रा का समय अलग है।",
+        "hinglish": "Bina warrant arrest par sirf reasonable time tak rok sakte hain. Magistrate ke special order ke bina limit 24 ghante hai, court tak zaroori travel time alag hai."
+      },
+      {
+        "number": "173",
+        "page": 52,
+        "last": 53,
+        "offset": 2767,
+        "text": "173. (1) Every information relating to the commission of a cognizable offence, irrespective of the area where the offence is committed, may be given orally or by electronic communication to an officer in charge of a police station, and if given— (i) orally, it shall be reduced to writing by him or under his direction, and be read over to the informant; and every such information, whether given in writing or reduced to writing as aforesaid, shall be signed by the person giving it; (ii) by electronic communication, it shall be taken on record by him on being signed within three days by the person giving it, and the substance thereof shall be entered in a book to be kept by such officer in such form as the State Government may by rules prescribe in this behalf: Provided that if the information is given by the woman against whom an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023 is alleged to have been committed or attempted, then such information shall be recorded, by a woman police officer or any woman officer: Provided further that— (a) in the event that the person against whom an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023 is alleged to have been committed or attempted, is temporarily or permanently mentally or physically disabled, then such information shall be recorded by a police officer, at the residence of the person seeking to report such offence or at a convenient place of such person's choice, in the presence of an interpreter or a special educator, as the case may be; (b) the recording of such information shall be videographed; (c) the police officer shall get the statement of the person recorded by a Magistrate under clause (a) of sub-section (6) of section 183 as soon as possible. (2) A copy of the information as recorded under sub-section (1) shall be given forthwith, free of cost, to the informant or the victim. (3) Without prejudice to the provisions contained in section 175, on receipt of information relating to the commission of any cognizable offence, which is made punishable for three years or more but less than seven years, the officer in charge of the police station may with the prior permission from an officer not below the rank of Deputy Superintendent of Police, considering the nature and gravity of the offence,— (i) proceed to conduct preliminary enquiry to ascertain whether there exists a prima facie case for proceeding in the matter within a period of fourteen days; or (ii) proceed with investigation when there exists a prima facie case. (4) Any person aggrieved by a refusal on the part of an officer in charge of a police station to record the information referred to in sub-section (1), may send the substance of such information, in writing and by post, to the Superintendent of Police concerned who, if satisfied that such information discloses the commission of a cognizable offence, shall either investigate the case himself or direct an investigation to be made by any police officer subordinate to him, in the manner provided by this Sanhita, and such officer shall have all the powers of an officer in charge of the police station in relation to that offence failing which such aggrieved person may make an application to the Magistrate.",
+        "summary": "To report a cognizable offence, tell the officer in charge of a police station orally or electronically, regardless of where it happened. Sign an electronic report within three days. The informant or victim can get a free copy.",
+        "hi": "संज्ञेय अपराध की सूचना किसी भी थाने के प्रभारी को मौखिक या इलेक्ट्रॉनिक रूप से दे सकते हैं। इलेक्ट्रॉनिक सूचना पर तीन दिनों के भीतर हस्ताक्षर करें। सूचना देने वाले या पीड़ित को मुफ्त प्रति मिलती है।",
+        "hinglish": "Cognizable offence kisi bhi thana in-charge ko orally ya electronically report kar sakte hain. Electronic report par teen din ke andar sign karein. Informant ya victim ko free copy milti hai."
+      },
+      {
+        "number": "482",
+        "page": 146,
+        "last": 146,
+        "offset": 1343,
+        "text": "482. (1) When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction under this section; and that Court may, if it thinks fit, direct that in the event of such arrest, he shall be released on bail.",
+        "summary": "If you reasonably fear arrest over a non-bailable offence, you may apply to the High Court or Court of Session for anticipatory bail. The court decides whether to grant it. Exceptions apply.",
+        "hi": "गैर-जमानती अपराध में गिरफ्तारी की उचित आशंका पर उच्च न्यायालय या सत्र न्यायालय में अग्रिम जमानत मांग सकते हैं। फैसला अदालत का है। अपवाद लागू हैं।",
+        "hinglish": "Non-bailable offence mein arrest ki reasonable aashanka par High Court ya Sessions Court mein anticipatory bail maang sakte hain. Faisla court ka hai. Exceptions hain."
+      }
+    ]
+  },
+  "bsa": {
+    "title": "Bharatiya Sakshya Adhiniyam, 2023",
+    "edition": "2023-12-25",
+    "url": "https://bprd.mha.gov.in/uploads/pdf/1706692128_8f492ecc039016415853.pdf",
+    "sha256": "31ee68ea57b5303bf6697b5d8cb2004b9eb9180d7e9cbcbbdbf5bccab7cda5c1",
+    "excerpts": [
+      {
+        "number": "57",
+        "page": 20,
+        "last": 20,
+        "offset": 1857,
+        "text": "57. Primary evidence means the document itself produced for the inspection of the Court.",
+        "summary": "Primary evidence means the document itself presented for the court to inspect.",
+        "hi": "प्राथमिक साक्ष्य वह दस्तावेज़ है जो खुद अदालत की जाँच के लिए पेश किया जाता है।",
+        "hinglish": "Primary evidence woh document hai jo khud court ko jaanch ke liye diya jaata hai."
+      },
+      {
+        "number": "58",
+        "page": 21,
+        "last": 21,
+        "offset": 1006,
+        "text": "58. Secondary evidence includes— (i) certified copies given under the provisions hereinafter contained; (ii) copies made from the original by mechanical processes which in themselves ensure the accuracy of the copy, and copies compared with such copies; (iii) copies made from or compared with the original; (iv) counterparts of documents as against the parties who did not execute them; (v) oral accounts of the contents of a document given by some person who has himself seen it; (vi) oral admissions; (vii) written admissions; (viii) evidence of a person who has examined a document, the original of which consists of numerous accounts or other documents which cannot conveniently be examined in Court, and who is skilled in the examination of such documents.",
+        "summary": "Secondary evidence can include certified copies, certain other copies, admissions and some accounts of a document’s contents. Separate rules govern when it can be used.",
+        "hi": "द्वितीयक साक्ष्य में प्रमाणित प्रतियाँ, कुछ अन्य प्रतियाँ, स्वीकारोक्तियाँ और सामग्री के कुछ विवरण आ सकते हैं। इनके उपयोग की अलग शर्तें हैं।",
+        "hinglish": "Secondary evidence mein certified aur kuch doosri copies, admissions aur contents ke kuch accounts aa sakte hain. Use ki alag conditions hain."
+      },
+      {
+        "number": "59",
+        "page": 21,
+        "last": 21,
+        "offset": 2592,
+        "text": "59. Documents shall be proved by primary evidence except in the cases hereinafter mentioned.",
+        "summary": "Documents generally need primary evidence unless an exception applies.",
+        "hi": "अपवाद लागू न हो तो दस्तावेज़ को सामान्यतः प्राथमिक साक्ष्य से साबित करना होता है।",
+        "hinglish": "Exception na ho to document ko aam taur par primary evidence se prove karna hota hai."
+      },
+      {
+        "number": "60",
+        "page": 22,
+        "last": 22,
+        "offset": 3,
+        "text": "60. Secondary evidence may be given of the existence, condition, or contents of a document in the following cases, namely: — (a) when the original is shown or appears to be in the possession or power— (i) of the person against whom the document is sought to be proved; or (ii) of any person out of reach of, or not subject to, the process of the Court; or (iii) of any person legally bound to produce it, and when, after the notice mentioned in section 64 such person does not produce it; (b) when the existence, condition or contents of the original have been proved to be admitted in writing by the person against whom it is proved or by his representative in interest; (c) when the original has been destroyed or lost, or when the party offering evidence of its contents cannot, for any other reason not arising from his own default or neglect, produce it in reasonable time; (d) when the original is of such a nature as not to be easily movable; (e) when the original is a public document within the meaning of section 74; (f) when the original is a document of which a certified copy is permitted by this Adhiniyam, or by any other law in force in India to be given in evidence; (g) when the originals consist of numerous accounts or other documents which cannot conveniently be examined in Court, and the fact to be proved is the general result of the whole collection. Explanation.—For the purposes of— (i) clauses (a), (c) and (d), any secondary evidence of the contents of the document is admissible; (ii) clause (b), the written admission is admissible; (iii) clause (e) or (f), a certified copy of the document, but no other kind of secondary evidence, is admissible; (iv) clause (g), evidence may be given as to the general result of the documents by any person who has examined them, and who is skilled in the examination of such document.",
+        "summary": "Secondary evidence may be allowed in specific situations, such as loss of the original. The conditions and permitted type of evidence depend on the reason.",
+        "hi": "मूल दस्तावेज़ खोने जैसी खास परिस्थितियों में द्वितीयक साक्ष्य की अनुमति मिल सकती है। प्रकार और शर्तें कारण पर निर्भर हैं।",
+        "hinglish": "Original kho jaane jaise khaas cases mein secondary evidence allowed ho sakta hai. Type aur conditions wajah par depend karti hain."
+      },
+      {
+        "number": "61",
+        "page": 22,
+        "last": 22,
+        "offset": 1856,
+        "text": "61. Nothing in this Adhiniyam shall apply to deny the admissibility of an electronic or digital record in the evidence on the ground that it is an electronic or digital record and such record shall, subject to section 63, have the same legal effect, validity and enforceability as other document.",
+        "summary": "A record cannot be rejected simply because it is digital. Section 63 still applies.",
+        "hi": "रिकॉर्ड केवल डिजिटल होने से खारिज नहीं होता। धारा 63 की शर्तें लागू हैं।",
+        "hinglish": "Sirf digital hone ki wajah se record reject nahi kar sakte. Section 63 ki conditions lagu hain."
+      },
+      {
+        "number": "62",
+        "page": 22,
+        "last": 22,
+        "offset": 2153,
+        "text": "62. The contents of electronic records may be proved in accordance with the provisions of section 63.",
+        "summary": "Section 63 sets out how the contents of electronic records may be proved.",
+        "hi": "इलेक्ट्रॉनिक रिकॉर्ड की सामग्री साबित करने का तरीका धारा 63 में है।",
+        "hinglish": "Electronic record ke contents ko prove karne ka tareeka Section 63 mein hai."
+      },
+      {
+        "number": "63",
+        "page": 22,
+        "last": 24,
+        "offset": 2255,
+        "text": "63. (1) Notwithstanding anything contained in this Adhiniyam, any information contained in an electronic record which is printed on paper, stored, recorded or copied in optical or magnetic media or semiconductor memory which is produced by a computer or any communication device or otherwise stored, recorded or copied in any electronic form (hereinafter referred to as the computer output) shall be deemed to be also a document, if the conditions mentioned in this section are satisfied in relation to the information and computer in question and shall be admissible in any proceedings, without further proof or production of the original, as evidence or any contents of the original or of any fact stated therein of which direct evidence would be admissible. (2) The conditions referred to in sub-section (1) in respect of a computer output shall be the following, namely:— (a) the computer output containing the information was produced by the computer or communication device during the period over which the computer or communication device was used regularly to create, store or process information for the purposes of any activity regularly carried on over that period by the person having lawful control over the use of the computer or communication device; (b) during the said period, information of the kind contained in the electronic record or of the kind from which the information so contained is derived was regularly fed into the computer or communication device in the ordinary course of the said activities; (c) throughout the material part of the said period, the computer or communication device was operating properly or, if not, then in respect of any period in which it was not operating properly or was out of operation during that part of the period, was not such as to affect the electronic record or the accuracy of its contents; and (d) the information contained in the electronic record reproduces or is derived from such information fed into the computer or communication device in the ordinary course of the said activities. (3) Where over any period, the function of creating, storing or processing information for the purposes of any activity regularly carried on over that period as mentioned in clause (a) of sub-section (2) was regularly performed by means of one or more computers or communication device, whether— (a) in standalone mode; or (b) on a computer system; or (c) on a computer network; or (d) on a computer resource enabling information creation or providing information processing and storage; or (e) through an intermediary, all the computers or communication devices used for that purpose during that period shall be treated for the purposes of this section as constituting a single computer or communication device; and references in this section to a computer or communication device shall be construed accordingly. (4) In any proceeding where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:— (a) identifying the electronic record containing the statement and describing the manner in which it was produced; (b) giving such particulars of any device involved in the production of that electronic record as may be appropriate for the purpose of showing that the electronic record was produced by a computer or a communication device referred to in clauses (a) to (e) of sub-section (3); (c) dealing with any of the matters to which the conditions mentioned in sub-section (2) relate, and purporting to be signed by a person in charge of the computer or communication device or the management of the relevant activities (whichever is appropriate) and an expert shall be evidence of any matter stated in the certificate; and for the purposes of this sub-section it shall be sufficient for a matter to be stated to the best of the knowledge and belief of the person stating it in the certificate specified in the Schedule. (5) For the purposes of this section,— (a) information shall be taken to be supplied to a computer or communication device if it is supplied thereto in any appropriate form and whether it is so supplied directly or (with or without human intervention) by means of any appropriate equipment; (b) a computer output shall be taken to have been produced by a computer or communication device whether it was produced by it directly or (with or without human intervention) by means of any appropriate equipment or by other electronic means as referred to in clauses (a) to (e) of sub-section (3).",
+        "summary": "Electronic records can be used as evidence if the legal conditions are met. These include requirements about how the record was produced and a certificate identifying it and explaining the process.",
+        "hi": "इलेक्ट्रॉनिक रिकॉर्ड सबूत बन सकता है यदि कानूनी शर्तें पूरी हों। इसमें रिकॉर्ड बनाने के तरीके और उसकी पहचान व प्रक्रिया बताने वाले प्रमाणपत्र की शर्तें शामिल हैं।",
+        "hinglish": "Electronic record evidence ho sakta hai agar legal conditions poori hon. Record kaise bana aur uski pehchaan aur process batane wale certificate ki requirements bhi hain."
+      },
+      {
+        "number": "104",
+        "page": 32,
+        "last": 32,
+        "offset": 80,
+        "text": "104. Whoever desires any Court to give judgment as to any legal right or liability dependent on the existence of facts which he asserts must prove that those facts exist, and when a person is bound to prove the existence of any fact, it is said that the burden of proof lies on that person.",
+        "summary": "If you ask a court to decide a right or liability based on facts you assert, you generally have to prove those facts.",
+        "hi": "किसी अधिकार या दायित्व पर अदालत से निर्णय मांगने वाले को सामान्यतः अपने बताए तथ्यों को साबित करना पड़ता है।",
+        "hinglish": "Right ya liability par court ka faisla maangne wale ko aam taur par apne bataye facts prove karne hote hain."
+      }
+    ]
+  },
+  "rti": {
+    "title": "Right to Information Act, 2005",
+    "edition": "2011-02-01",
+    "url": "https://cic.gov.in/sites/default/files/RTI-Act_English.pdf",
+    "sha256": "e0b70162cb414d26455b86ee566db5f918bcd2bbcdc1b24d331e1a5a3933e577",
+    "excerpts": [
+      {
+        "number": "3",
+        "page": 8,
+        "last": 8,
+        "offset": 1451,
+        "text": "Subject to the provisions of this Act, all citizens shall have the right to information.",
+        "summary": "Citizens have a right to information, subject to the limits in the RTI Act.",
+        "hi": "कानून की सीमाओं में नागरिकों को सूचना पाने का अधिकार है।",
+        "hinglish": "Act ki limits ke andar citizens ko information paane ka haq hai."
+      },
+      {
+        "number": "6",
+        "page": 10,
+        "last": 10,
+        "offset": 2042,
+        "text": "A person, who desires to obtain any information under this Act, shall make a request in writing or through electronic means in English or Hindi or in the official language of the area in which the application is being made, accompanying such fee as may be prescribed, to— (a) the Central Public Information Officer or State Public Information Officer, as the case may be, of the concerned public authority; (b) the Central Assistant Public Information Officer or State Assistant Public Information Officer, as the case may be, specifying the particulars of the information sought by him or her: Provided that where such request cannot be made in writing, the Central Public Information Officer or State Public Information Officer, as the case may be, shall render all reasonable assistance to the person making the request orally to reduce the same in writing. (2) An applicant making request for information shall not be required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him.",
+        "summary": "Send a written or electronic request to the relevant public information officer or assistant. Specify the information and pay any prescribed fee. You need no reason for asking. If you cannot write the request, the officer must help.",
+        "hi": "संबंधित जन सूचना अधिकारी या सहायक को लिखित या इलेक्ट्रॉनिक आवेदन दें। मांगी गई सूचना साफ लिखें और तय शुल्क दें। कारण देना जरूरी नहीं। लिख न सकें तो अधिकारी मदद करेगा।",
+        "hinglish": "Public information officer ya assistant ko written ya electronic request bhejein. Maangi hui information clearly likhein aur prescribed fee dein. Wajah dena zaroori nahi. Likh na sakein to officer madad karega."
+      },
+      {
+        "number": "7",
+        "page": 11,
+        "last": 11,
+        "offset": 134,
+        "text": "Subject to the proviso to sub-section (2) of section 5 or the proviso to sub-section (3) of section 6, the Central Public Information Officer or State Public Information Officer, as the case may be, on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request. either provide the information on payment of such fee as may be prescribed or reject the request for any of the reasons specified in sections 8 and 9: Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.",
+        "summary": "The usual RTI deadline is 30 days from receipt to provide information or reject the request. Information concerning someone’s life or liberty must be provided within 48 hours. Special timing rules can apply.",
+        "hi": "आम तौर पर आवेदन मिलने के 30 दिनों में सूचना देनी या अनुरोध अस्वीकार करना होता है। जीवन या स्वतंत्रता से जुड़ी सूचना 48 घंटे के भीतर देनी होती है। विशेष समय नियम लागू हो सकते हैं।",
+        "hinglish": "Aam taur par request milne ke 30 din mein information deni ya request reject karni hoti hai. Life ya liberty se judi information 48 ghante ke andar deni hoti hai. Special timing rules lag sakte hain."
+      },
+      {
+        "number": "9",
+        "page": 13,
+        "last": 13,
+        "offset": 334,
+        "text": "9. Grounds for rejection to access in certain cases.—Without prejudice to the provisions of section 8, a Central Public Information Officer or a State Public Information Officer, as the case may be, may reject a request for information where such a request for providing access would involve an infringement of copyright subsisting in a person other than the State.",
+        "summary": "An officer may refuse access if disclosure would infringe copyright belonging to someone other than the State.",
+        "hi": "राज्य के अलावा किसी अन्य के कॉपीराइट का उल्लंघन होने पर अधिकारी सूचना देने से इनकार कर सकता है।",
+        "hinglish": "State ke alawa kisi aur ka copyright violate hone par officer access mana kar sakta hai."
+      }
+    ]
+  },
+  "ica": {
+    "title": "Indian Contract Act, 1872",
+    "edition": "CAG copy, consolidation date unverified",
+    "url": "https://cag.gov.in/uploads/media/Indian-Contract-Act-1872-20200816140128.pdf",
+    "sha256": "ec598b49cb9be0f2fce50b712a0e32dcb225ca3e312d88aa6e8d93962385dfd2",
+    "excerpts": [
+      {
+        "number": "5",
+        "page": 12,
+        "last": 12,
+        "offset": 3,
+        "text": "5. Revocation of proposals and acceptances.—A proposal may be revoked at any time before the communication of its acceptance is complete as against the proposer, but not afterwards. An acceptance may be revoked at any time before the communication of the acceptance is complete as against the acceptor, but not afterwards.",
+        "summary": "A proposal or acceptance can be withdrawn before its communication becomes complete against the person withdrawing it. The timing differs for each party.",
+        "hi": "प्रस्ताव या स्वीकृति वापस लेने वाले के विरुद्ध उसकी सूचना पूरी होने से पहले उसे वापस लिया जा सकता है। दोनों के लिए समय अलग है।",
+        "hinglish": "Offer ya acceptance ko wapas lene wale ke khilaaf communication complete hone se pehle revoke kar sakte hain. Dono ki timing alag hai."
+      },
+      {
+        "number": "7",
+        "page": 12,
+        "last": 12,
+        "offset": 1244,
+        "text": "7. Acceptance must be absolute.—In order to convert a proposal into a promise, the acceptance must— (1) be absolute and unqualified; (2) be expressed in some usual and reasonable manner, unless the proposal prescribes the manner in which it is to be accepted. If the proposal prescribes a manner in which it is to be accepted, and the acceptance is not made in such manner, the proposer may, within a reasonable time after the acceptance is communicated to him, insist that his proposal shall be accepted in the prescribed manner, and not otherwise; but if he fails to do so, he accepts the acceptance.",
+        "summary": "Acceptance must be unconditional. Follow the requested method or, if none is specified, use a usual and reasonable method.",
+        "hi": "स्वीकृति बिना शर्त होनी चाहिए। बताए गए तरीके से या तरीका न बताया हो तो सामान्य और उचित तरीके से स्वीकार करें।",
+        "hinglish": "Acceptance bina shart ho. Bataya gaya tareeka use karein, warna usual aur reasonable tareeka."
+      },
+      {
+        "number": "8",
+        "page": 12,
+        "last": 12,
+        "offset": 1847,
+        "text": "8. Acceptance by performing conditions, or receiving consideration.—Performance of the conditions of a proposal, or the acceptance of any consideration for a reciprocal promise which may be offered with a proposal, is an acceptance of the proposal.",
+        "summary": "Doing what an offer asks or accepting the consideration offered for a reciprocal promise can count as acceptance.",
+        "hi": "प्रस्ताव की शर्तें पूरी करना या पारस्परिक वादे के लिए दिया प्रतिफल स्वीकार करना भी स्वीकृति हो सकती है।",
+        "hinglish": "Offer ki conditions poori karna ya reciprocal promise ka consideration lena bhi acceptance ho sakta hai."
+      },
+      {
+        "number": "9",
+        "page": 12,
+        "last": 12,
+        "offset": 2096,
+        "text": "9. Promises, express and implied.—In so far as the proposal or acceptance of any promise is made in words, the promise is said to be express. In so far as such proposal or acceptance is made otherwise than in words, the promise is said to be implied.",
+        "summary": "A promise is express when made in words and implied when made through conduct.",
+        "hi": "शब्दों में किया वादा स्पष्ट और व्यवहार से समझ आने वाला वादा निहित होता है।",
+        "hinglish": "Words se promise express hota hai, conduct se implied."
+      },
+      {
+        "number": "10",
+        "page": 12,
+        "last": 12,
+        "offset": 2411,
+        "text": "10. What agreements are contracts.—All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void.",
+        "summary": "A valid contract generally needs free consent, legally capable parties, lawful consideration and a lawful purpose. The agreement must not be expressly void.",
+        "hi": "आम तौर पर वैध अनुबंध के लिए स्वतंत्र सहमति, सक्षम पक्ष, वैध प्रतिफल और वैध उद्देश्य चाहिए। समझौता कानून से स्पष्ट रूप से शून्य घोषित न हो।",
+        "hinglish": "Valid contract ke liye aam taur par free consent, competent parties, lawful consideration aur lawful purpose chahiye. Agreement expressly void na ho."
+      },
+      {
+        "number": "11",
+        "page": 13,
+        "last": 13,
+        "offset": 146,
+        "text": "11. Who are competent to contract.—Every person is competent to contract who is of the age of majority according to the law to which he is subject2, and who is of sound mind and is not disqualified from contracting by any law to which he is subject.",
+        "summary": "You must have reached legal adulthood under the applicable law, be of sound mind and face no legal disqualification to contract.",
+        "hi": "लागू कानून के अनुसार वयस्क होना, स्वस्थ मस्तिष्क रखना और कानूनी रूप से अयोग्य न होना जरूरी है।",
+        "hinglish": "Applicable law ke mutabik adult hona, sound mind rakhna aur legally disqualified na hona zaroori hai."
+      },
+      {
+        "number": "12",
+        "page": 13,
+        "last": 13,
+        "offset": 396,
+        "text": "12. What is a sound mind for the purposes of contracting.—A person is said to be of sound mind for the purpose of making a contract, if, at the time when he makes it, he is capable of understanding it and of forming a rational judgment as to its effect upon his interests. A person who is usually of unsound mind, but occasionally of sound mind, may make a contract when he is of sound mind. A person who is usually of sound mind, but occasionally of unsound mind, may not make a contract when he is of unsound mind.",
+        "summary": "What matters is whether the person understood the contract and could reasonably judge its effect on their interests when they made it.",
+        "hi": "अनुबंध करते समय व्यक्ति उसकी बात समझ सके और अपने हित पर असर का तर्कसंगत आकलन कर सके।",
+        "hinglish": "Contract ke waqt vyakti use samajh sake aur apne interest par uska effect rationally judge kar sake."
+      },
+      {
+        "number": "13",
+        "page": 13,
+        "last": 13,
+        "offset": 1270,
+        "text": "13. “Consent” defined.—Two or more persons are said to consent when they agree upon the same thing in the same sense.",
+        "summary": "Consent means agreeing to the same thing in the same sense.",
+        "hi": "एक ही बात पर एक ही अर्थ में सहमत होना सहमति है।",
+        "hinglish": "Ek hi baat ko ek hi sense mein maanna consent hai."
+      },
+      {
+        "number": "14",
+        "page": 13,
+        "last": 13,
+        "offset": 1388,
+        "text": "14. “Free consent” defined.—Consent is said to be free when it is not caused by— (1) coercion, as defined in section 15, or (2) undue influence, as defined in section 16, or (3) fraud, as defined in section 17, or (4) misrepresentation, as defined in section 18, or (5) mistake, subject to the provisions of sections 20, 21 and 22. Consent is said to be so caused when it would not have been given but for the existence of such coercion, undue influence, fraud, misrepresentation or mistake.",
+        "summary": "Consent must be free from coercion, undue influence, fraud, misrepresentation and certain mistakes that caused the person to agree.",
+        "hi": "सहमति दबाव, अनुचित प्रभाव, धोखाधड़ी, गलत बयानी या कुछ खास गलतियों के कारण न हुई हो।",
+        "hinglish": "Consent coercion, undue influence, fraud, misrepresentation ya kuch khaas mistakes ki wajah se na hua ho."
+      },
+      {
+        "number": "20",
+        "page": 16,
+        "last": 16,
+        "offset": 276,
+        "text": "20. Agreement void where both parties are under mistake as to matter of fact.—Where both the parties to an agreement are under a mistake as to a matter of fact essential to the agreement, the agreement is void. Explanation.—An erroneous opinion as to the value of the thing which forms the subject-matter of the agreement, is not to be deemed a mistake as to a matter of fact.",
+        "summary": "If both parties are mistaken about an essential fact, the agreement is void. A wrong opinion about value alone does not count.",
+        "hi": "दोनों पक्षों की जरूरी तथ्य पर भूल समझौते को शून्य बनाती है। केवल मूल्य पर गलत राय काफी नहीं।",
+        "hinglish": "Dono parties ki essential fact par mistake agreement ko void banati hai. Sirf value ki galat opinion kaafi nahi."
+      },
+      {
+        "number": "22",
+        "page": 16,
+        "last": 16,
+        "offset": 1727,
+        "text": "22. Contract caused by mistake of one party as to matter of fact.—A contract is not voidable merely because it was caused by one of the parties to it being under a mistake as to a matter of fact.",
+        "summary": "A factual mistake by just one party does not by itself make a contract voidable.",
+        "hi": "केवल एक पक्ष की तथ्य संबंधी भूल से अनुबंध अपने आप रद्द करने योग्य नहीं होता।",
+        "hinglish": "Sirf ek party ki factual mistake se contract apne aap voidable nahi hota."
+      },
+      {
+        "number": "26",
+        "page": 18,
+        "last": 18,
+        "offset": 1355,
+        "text": "26. Agreement in restraint of marriage, void.—Every agreement in restraint of the marriage of any person, other than a minor, is void.",
+        "summary": "An agreement restricting the marriage of someone other than a minor is void.",
+        "hi": "नाबालिग के अलावा किसी अन्य के विवाह पर रोक लगाने वाला समझौता शून्य है।",
+        "hinglish": "Minor ke alawa kisi ki marriage restrict karne wala agreement void hai."
+      },
+      {
+        "number": "29",
+        "page": 19,
+        "last": 19,
+        "offset": 1680,
+        "text": "29. Agreements void for uncertainty.—Agreements, the meaning of which is not certain, or capable of being made certain, are void.",
+        "summary": "An agreement is void if its meaning is unclear and cannot be made clear.",
+        "hi": "जिसका अर्थ न स्पष्ट है और न स्पष्ट किया जा सकता है, वह समझौता शून्य है।",
+        "hinglish": "Jis agreement ka meaning clear nahi aur clear kiya bhi nahi ja sakta, woh void hai."
+      },
+      {
+        "number": "31",
+        "page": 20,
+        "last": 20,
+        "offset": 639,
+        "text": "31. “Contingent contract” defined.—A “contingent contract is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen.",
+        "summary": "A contingent contract depends on whether a separate event happens or fails to happen.",
+        "hi": "आकस्मिक अनुबंध किसी अलग घटना के होने या न होने पर निर्भर करता है।",
+        "hinglish": "Contingent contract kisi alag event ke hone ya na hone par depend karta hai."
+      },
+      {
+        "number": "32",
+        "page": 20,
+        "last": 20,
+        "offset": 909,
+        "text": "32. Enforcement of contracts contingent on an event happening.—Contingent contracts to do or not to do anything if an uncertain future event happens cannot be enforced by law unless and until that event has happened. If the event becomes impossible, such contracts become void.",
+        "summary": "A contract conditional on an uncertain future event can be enforced only once it happens. If it becomes impossible, the contract is void.",
+        "hi": "अनिश्चित भविष्य की घटना की शर्त वाला अनुबंध घटना होने पर ही लागू कराया जा सकता है। घटना असंभव हो जाए तो अनुबंध शून्य है।",
+        "hinglish": "Uncertain future event par dependent contract event hone par hi enforce hota hai. Event impossible ho to contract void hai."
+      },
+      {
+        "number": "33",
+        "page": 20,
+        "last": 20,
+        "offset": 1685,
+        "text": "33. Enforcement of contracts contingent on an event not happening.—Contingent contracts to do or not to do anything if an uncertain future event does not happen can be enforced when the happening of that event becomes impossible, and not before.",
+        "summary": "A contract conditional on an uncertain future event failing to happen becomes enforceable when that event becomes impossible.",
+        "hi": "घटना न होने की शर्त वाला अनुबंध तब लागू कराया जा सकता है जब घटना होना असंभव हो जाए।",
+        "hinglish": "Event na hone ki condition wala contract tab enforce hota hai jab event hona impossible ho jaye."
+      },
+      {
+        "number": "37",
+        "page": 21,
+        "last": 21,
+        "offset": 1399,
+        "text": "37. Obligation of parties to contracts.—The parties to a contract must either perform, or offer to perform, their respective promises, unless such performance is dispensed with or excused under the provisions of this Act, or of any other law. Promises bind the representatives of the promisors in case of the death of such promisors before performance, unless a contrary intention appears from the contract.",
+        "summary": "Parties must perform or offer to perform their promises unless the law excuses them. Representatives generally take over after death unless the contract indicates otherwise.",
+        "hi": "कानून से छूट न मिले तो पक्ष अपना वादा पूरा करें या पूरा करने का प्रस्ताव दें। मृत्यु पर आम तौर पर प्रतिनिधि जिम्मेदार हैं जब तक अनुबंध में विपरीत मंशा न हो।",
+        "hinglish": "Law se chhoot na ho to parties apne promises perform ya offer karein. Death ke baad aam taur par representatives zimmedar hain jab tak contract mein alag intention na ho."
+      },
+      {
+        "number": "39",
+        "page": 22,
+        "last": 22,
+        "offset": 460,
+        "text": "39. Effect of refusal of party to perform promise wholly.—When a party to a contract has refused to perform, or disabled himself from performing, his promise in its entirety, the promisee may put an end to the contract, unless he has signified, by words or conduct, his acquiescence in its continuance.",
+        "summary": "If one party refuses or makes themselves unable to perform their entire promise, the other may end the contract unless they have accepted its continuation.",
+        "hi": "एक पक्ष पूरा वादा निभाने से इनकार करे या खुद को असमर्थ बना ले तो दूसरा पक्ष अनुबंध खत्म कर सकता है, जब तक उसने जारी रखना स्वीकार न किया हो।",
+        "hinglish": "Ek party poora promise refuse kare ya khud ko unable bana le to doosri contract end kar sakti hai, jab tak continuation accept na kiya ho."
+      },
+      {
+        "number": "41",
+        "page": 22,
+        "last": 22,
+        "offset": 2432,
+        "text": "41. Effect of accepting performance from third person.—When a promisee accepts performance of the promise from a third person, he cannot afterwards enforce it against the promisor.",
+        "summary": "Once you accept performance from a third person, you cannot also demand it from the original promisor.",
+        "hi": "तीसरे व्यक्ति से वादा पूरा होना स्वीकार कर लें तो मूल वादाकर्ता से वही काम दोबारा नहीं मांग सकते।",
+        "hinglish": "Third person se performance accept karne ke baad original promisor se wahi kaam dobara nahi maang sakte."
+      },
+      {
+        "number": "46",
+        "page": 23,
+        "last": 23,
+        "offset": 2179,
+        "text": "46. Time for performance of promise, when no application is to be made and no time is specified.—Where, by the contract, a promisor is to perform his promise without application by the promisee, and no time for performance is specified, the engagement must be performed within a reasonable time.",
+        "summary": "If no time is fixed and the person must perform without being asked, they must perform within a reasonable time.",
+        "hi": "समय तय न हो और बिना मांग के काम करना हो तो उचित समय में पूरा करना होगा।",
+        "hinglish": "Time fix na ho aur request ke bina kaam karna ho to reasonable time mein poora karein."
+      },
+      {
+        "number": "56",
+        "page": 25,
+        "last": 25,
+        "offset": 4006,
+        "text": "56. Agreement to do impossible act.—An agreement to do an act impossible in itself is void.",
+        "summary": "An agreement to do something inherently impossible is void. This excerpt only covers impossibility from the start.",
+        "hi": "शुरू से ही असंभव काम का समझौता शून्य है। यह अंश बाद की असंभवता पर नहीं है।",
+        "hinglish": "Shuru se impossible kaam ka agreement void hai. Yeh excerpt baad ki impossibility cover nahi karta."
+      },
+      {
+        "number": "62",
+        "page": 27,
+        "last": 27,
+        "offset": 856,
+        "text": "62. Effect of novation, rescission, and alteration of contract.—If the parties to a contract agree to substitute a new contract for it, or to rescind or alter it, the original contract, need not be performed.",
+        "summary": "If both parties agree to replace, cancel or change a contract, they need not perform the original contract.",
+        "hi": "दोनों पक्ष नया अनुबंध करने, पुराना रद्द करने या बदलने पर सहमत हों तो मूल अनुबंध पूरा करना जरूरी नहीं।",
+        "hinglish": "Dono parties contract replace, cancel ya change karne par agree karein to original perform karna zaroori nahi."
+      },
+      {
+        "number": "63",
+        "page": 27,
+        "last": 27,
+        "offset": 1749,
+        "text": "63. Promise may dispense with or remit performance of promisee.—Every promisee may dispense with or remit, wholly or in part, the performance of the promisee made to him, or may extend the time for such performance1, or may accept instead of it any satisfaction which he thinks fit.",
+        "summary": "The person owed performance can waive all or part of it, allow more time or accept another form of satisfaction.",
+        "hi": "वादा पाने वाला पूरा या कुछ काम माफ कर सकता है, समय बढ़ा सकता है या दूसरी पूर्ति स्वीकार कर सकता है।",
+        "hinglish": "Promisee poori ya partial performance maaf kar sakta hai, time badha sakta hai ya alternative satisfaction accept kar sakta hai."
+      },
+      {
+        "number": "70",
+        "page": 29,
+        "last": 29,
+        "offset": 176,
+        "text": "70. Obligation of person enjoying benefit of non-gratuitous act.—Where a person lawfully does anything for another person, or delivers anything to him, not intending to do so gratuitously, and such other person enjoys the benefit thereof, the latter is bound to make compensation to the former in respect of, or to restore, the thing so done or delivered1.",
+        "summary": "Someone who benefits from a lawful act or delivery intended to be paid for must compensate the provider or return what was delivered.",
+        "hi": "बिना मुफ्त की नीयत के किए वैध काम या दी चीज़ का लाभ लेने वाले को भुगतान या चीज़ वापस करनी होती है।",
+        "hinglish": "Payment ki niyat se kiye lawful kaam ya delivery ka benefit lene wale ko compensation dena ya cheez lautani hoti hai."
+      },
+      {
+        "number": "71",
+        "page": 29,
+        "last": 29,
+        "offset": 809,
+        "text": "71. Responsibility of finder of goods.—A person who finds goods belonging to another, and takes them into his custody, is subject to the same responsibility as a bailee2.",
+        "summary": "Someone who takes custody of lost goods has the responsibilities of a person entrusted with another’s goods.",
+        "hi": "खोई वस्तु को कब्जे में लेने वाले की जिम्मेदारी किसी की चीज़ अमानत में लेने वाले जैसी है।",
+        "hinglish": "Lost goods ko custody mein lene wale ki responsibility bailee jaisi hai."
+      },
+      {
+        "number": "72",
+        "page": 29,
+        "last": 29,
+        "offset": 980,
+        "text": "72. Liability of person to whom money is paid, or thing delivered, by mistake or under coercion.—A person to whom money has been paid, or anything delivered, by mistake or under coercion, must repay or return it.",
+        "summary": "Money paid or goods delivered by mistake or under coercion must be returned.",
+        "hi": "गलती या दबाव में दिए पैसे या सामान लौटाने होते हैं।",
+        "hinglish": "Galti ya coercion se diye paise ya goods lautane hote hain."
+      },
+      {
+        "number": "73",
+        "page": 29,
+        "last": 29,
+        "offset": 1707,
+        "text": "73. Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+        "summary": "Compensation for breach of contract generally covers losses that arise naturally or that both parties knew were likely when contracting. Remote or indirect losses are excluded.",
+        "hi": "अनुबंध टूटने पर सामान्य रूप से हुए या अनुबंध करते समय दोनों को संभावित लगे नुकसान की भरपाई मिल सकती है। दूर के या अप्रत्यक्ष नुकसान शामिल नहीं हैं।",
+        "hinglish": "Breach se naturally hua loss ya contract ke waqt dono parties ko likely laga loss compensate ho sakta hai. Remote ya indirect losses include nahi hain."
+      }
+    ]
+  }
+}

@@ -27,3 +27,15 @@ SamvidhanAI Dataset/*
 !SamvidhanAI Dataset/Indian_Penal_Code_and_CrPC_Comparison.txt
 !SamvidhanAI Dataset/Indian_Commercial_Cyber_Special_Laws.txt
 !SamvidhanAI Dataset/Legal_Maxims_Principles_Doctrines.txt
+
+client/public/document-tools/
+.env.*
+!.env.example
+.vercel/
+.pytest_cache/
+*.zip
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.key

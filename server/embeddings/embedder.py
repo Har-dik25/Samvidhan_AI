@@ -23,6 +23,13 @@ class Embedder:
         """Embed a list of texts using LangChain's embed_documents."""
         logger.info(f"Embedding {len(texts)} texts...")
         # Ignore batch_size arg to preserve interface, it's set in init
+        # The dense representation must include exceptions and provisos at the end of each span.
+        encoder = getattr(self.embeddings, "_client", None)
+        if encoder is None:
+            encoder = self.embeddings.client
+        token_lengths = encoder.tokenizer(texts, truncation=False, return_length=True)["length"]
+        if any(length > encoder.max_seq_length for length in token_lengths):
+            raise ValueError("Reviewed span exceeds the embedding model token limit. Split it at a reviewed boundary.")
         return self.embeddings.embed_documents(texts)
 
     def embed_query(self, query: str) -> list[float]:

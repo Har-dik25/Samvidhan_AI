@@ -56,6 +56,7 @@ class ChromaStore:
             for c in chunk_batch:
                 c_meta = c.get("metadata", {}) or {}
                 metadatas.append({
+                    "chunk_id": c["chunk_id"],
                     "doc_id": str(c.get("doc_id", "")),
                     "doc_title": str(c_meta.get("title", "") or c_meta.get("doc_title", "")),
                     "doc_type": str(c_meta.get("doc_type", "Document")),
@@ -164,3 +165,4 @@ class ChromaStore:
             collection_metadata={"hnsw:space": "cosine"}
         )
         logger.warning(f"ChromaDB collection '{name}' has been reset")
+

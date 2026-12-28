@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "path": "Bharatiya_Nagarik_Suraksha_Sanhita_2023.txt",
+      "sha256": "eeb810ec48b0dad8a7db57093f6dde9cf12eacfbce17c33dd907942db43bb217",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local compilation awaiting authoritative source, version, rights and provision review."
+    },
+    {
+      "path": "Bharatiya_Nyaya_Sanhita_2023.txt",
+      "sha256": "3bdbbfd68b5f9eabc34f76a7621e174776f7d317e31481e1f882d6de0f7d93f6",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local compilation awaiting authoritative source, version, rights and provision review."
+    },
+    {
+      "path": "Bharatiya_Sakshya_Adhiniyam_2023.txt",
+      "sha256": "0136ae5d0af159cc1ba05dcb83b44ffb636ea69d51492e8ca019117451754702",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local headings for sections 57, 58 and 63 disagree with the official publication. The full compilation and dependent golden answers need legal review.",
+      "comparison_source_url": "https://www.indiacode.nic.in/bitstream/123456789/20063/1/a2023-47.pdf"
+    },
+    {
+      "path": "Constitution_of_India_Compilation.txt",
+      "sha256": "1048e346582d4fe0f281c1139b6fa9b83fc6eeb1968e7096af2c6e81b5c95f72",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local compilation awaiting authoritative source, version, rights and provision review."
+    },
+    {
+      "path": "Indian_Commercial_Cyber_Special_Laws.txt",
+      "sha256": "cf2d3bb6d29eef46e4d6871c68782459deb9b818dc3fff60a277952546d1e912",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local compilation awaiting authoritative source, version, rights and provision review."
+    },
+    {
+      "path": "Indian_Penal_Code_and_CrPC_Comparison.txt",
+      "sha256": "536516afbece5608340016955fe041ef3ae18dd3c2638fb352d35aca4bf78e47",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local compilation awaiting authoritative source, version, rights and provision review."
+    },
+    {
+      "path": "Legal_Maxims_Principles_Doctrines.txt",
+      "sha256": "4e670d19bf789dc396f5a9b7515017095947a565cce00991d45c2ec368583f02",
+      "document_type": "unverified_compilation",
+      "review_status": "quarantined",
+      "reason": "Local compilation awaiting authoritative source, version, rights and provision review."
+    }
+  ]
+}

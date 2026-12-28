@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --prefix client",
+  "buildCommand": "VITE_PRIVATE_DEMO=true npm --prefix client run build && node deploy/vercel.mjs"
+}

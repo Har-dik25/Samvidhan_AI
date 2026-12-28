@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: samvidhan-ai-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health/ready
+    dockerCommand: python server/demo.py
+    envVars:
+      - key: CORS_ORIGINS
+        sync: false
+      - key: DEMO_PASSWORD
+        generateValue: true
+      - key: AUTH_DB_PATH
+        value: /tmp/samvidhan-demo/users.db
+      - key: SESSION_COOKIE_SECURE
+        value: "true"
+      - key: ALLOW_REGISTRATION
+        value: "false"
+      - key: PILOT_MODE
+        value: "true"
+      - key: ASSISTANT_PROVIDER
+        value: sources
+      - key: PORT
+        value: "8000"

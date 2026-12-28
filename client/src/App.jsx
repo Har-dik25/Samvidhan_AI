@@ -1,110 +1,49 @@
-import React, { useState } from 'react';
-import { Toaster } from 'react-hot-toast';
-import { AppProvider, useApp } from './context/AppContext';
-import LoginSignup from './LoginSignup';
-import TriPaneLayout from './components/Layout/TriPaneLayout';
-import CommandPalette from './components/Overlays/CommandPalette';
-import IpcBnsComparator from './components/Overlays/IpcBnsComparator';
-import PrecedentGraph from './components/Overlays/PrecedentGraph';
-import StatsModal from './components/Overlays/StatsModal';
-import ShortcutsModal from './components/Overlays/ShortcutsModal';
-import StrategySimulator from './components/Overlays/StrategySimulator';
-import CaseIntakeWizard from './components/Overlays/CaseIntakeWizard';
-import PricingModal from './components/Overlays/PricingModal';
-import MatterSidebar from './components/LeftPane/MatterSidebar';
-import ChatInterface from './components/CenterPane/ChatInterface';
-import SourceDossier from './components/RightPane/SourceDossier';
-import ArgumentBuilder from './components/BottomDock/ArgumentBuilder';
+import {useEffect,useState} from 'react';
+import {BrowserRouter,Routes,Route,Navigate,useLocation} from 'react-router-dom';
+import {api,setSessionUser} from './api';
+import {AuthScreen} from './Public';
 
-function AppShell() {
-  const {
-    openDossier,
-    statsOpen,
-    setStatsOpen,
-    shortcutsOpen,
-    setShortcutsOpen,
-    strategySimulatorOpen,
-    setStrategySimulatorOpen,
-    caseIntakeOpen,
-    setCaseIntakeOpen,
-    pricingOpen,
-    setPricingOpen,
-  } = useApp();
+import {ErrorState} from './ui';
+import Shell from './Shell';
+import './workspace.css';
+import './chat.css';
 
-  const [auth, setAuth] = useState(() => {
-    try {
-      const saved = localStorage.getItem('lmr_auth');
-      return saved ? JSON.parse(saved) : null;
-    } catch {
-      return null;
-    }
-  });
-
-  const handleLogin = (authData) => {
-    setAuth(authData);
-    localStorage.setItem('lmr_auth', JSON.stringify(authData));
-  };
-
-  const handleLogout = () => {
-    setAuth(null);
-    localStorage.removeItem('lmr_auth');
-  };
-
-  // If not logged in, display the shader login screen
-  if (!auth) {
-    return <LoginSignup onLogin={handleLogin} />;
+const privateKeys=['lmr_messages','samvidhan_messages','lmr_matters','lmr_pins'];
+const tabKey=crypto.randomUUID();
+function Session() {
+  const [user,setUser]=useState(undefined);
+  const [error,setError]=useState('');
+  const [attempt,retry]=useState(0);
+  const [legacy,setLegacy]=useState(()=>{try{return privateKeys.some(k=>localStorage.getItem(k)!==null);}catch{return false;}});
+  const location=useLocation();
+  useEffect(()=>{
+    const controller=new AbortController();
+    try{localStorage.removeItem('lmr_auth');}catch{/* Storage may be disabled. */}
+    setSessionUser(null);
+    api('/auth/me',{signal:controller.signal}).then(u=>{if(!controller.signal.aborted){setSessionUser(u);setUser(u);}}).catch(e=>{
+      if(controller.signal.aborted)return;
+      if(e.status===401)setUser(null);else setError(e.message);
+    });
+    function expire(){setSessionUser(null);setUser(null);}
+    const channel=typeof BroadcastChannel==='function'?new BroadcastChannel('samvidhan-session'):null;
+    if(channel)channel.onmessage=e=>{if(e.data!==tabKey){setSessionUser(null);setUser(undefined);retry(a=>a+1);}};
+    window.addEventListener('session-expired',expire);
+    return ()=>{controller.abort();channel?.close();window.removeEventListener('session-expired',expire);};
+  },[attempt]);
+  function changeSession(next){
+    setSessionUser(next);setUser(next);
+    if(typeof BroadcastChannel==='function'){const channel=new BroadcastChannel('samvidhan-session');channel.postMessage(tabKey);channel.close();}
   }
-
-  return (
-    <>
-      {/* Toast notifications */}
-      <Toaster
-        position="top-center"
-        toastOptions={{
-          style: {
-            background: '#16181D',
-            color: '#C8C4BA',
-            border: '1px solid rgba(176,141,87,0.2)',
-            borderRadius: '8px',
-            fontSize: '13px',
-            fontWeight: '500',
-            fontFamily: 'Inter, system-ui, sans-serif',
-            boxShadow: '0 8px 32px rgba(0,0,0,0.55)',
-            padding: '10px 16px',
-          },
-          success: { iconTheme: { primary: '#6F8F82', secondary: '#16181D' } },
-          error: { iconTheme: { primary: '#A2503C', secondary: '#16181D' } },
-          loading: { iconTheme: { primary: '#B08D57', secondary: '#16181D' } },
-        }}
-      />
-
-      {/* Interactive Overlays */}
-      <CommandPalette />
-      <IpcBnsComparator />
-      <PrecedentGraph />
-      {statsOpen && <StatsModal onClose={() => setStatsOpen(false)} />}
-      {shortcutsOpen && <ShortcutsModal onClose={() => setShortcutsOpen(false)} />}
-      {strategySimulatorOpen && (
-        <StrategySimulator onClose={() => setStrategySimulatorOpen(false)} />
-      )}
-      {caseIntakeOpen && <CaseIntakeWizard onClose={() => setCaseIntakeOpen(false)} />}
-      {pricingOpen && <PricingModal onClose={() => setPricingOpen(false)} />}
-
-      {/* Main TriPane Layout */}
-      <TriPaneLayout
-        leftPane={<MatterSidebar onLogout={handleLogout} />}
-        centerPane={<ChatInterface onOpenSource={openDossier} onLogout={handleLogout} />}
-        rightPane={<SourceDossier />}
-        bottomDock={<ArgumentBuilder />}
-      />
-    </>
-  );
+  useEffect(()=>{
+    const title=location.pathname==='/register'?'Create an account':!user?'Sign in':location.pathname.startsWith('/app/settings/')?'Settings':'Chat';
+    document.title=title+' · Samvidhan AI';
+  },[user,location.pathname]);
+  if(legacy)return <main className="info"><h1>Previous browser workspace</h1><p>This browser holds research without a recorded account owner. Back up the browser profile first if you need it.</p><button onClick={()=>{privateKeys.forEach(k=>localStorage.removeItem(k));setLegacy(false);}}>Clear old browser research and continue</button></main>;
+  if(user===undefined)return <main className="info">{error?<ErrorState message={error} retry={()=>{setError('');retry(a=>a+1);}}/>:<p role="status">Opening workspace…</p>}</main>;
+  return <Routes>
+    {['login','register'].map(path=><Route key={path} path={path} element={user?<Navigate replace to={typeof location.state?.from==='string' && /^\/app(?:\/|$)/.test(location.state.from)?location.state.from:'/app/assistant'}/>:<AuthScreen key={path} register={path==='register'} onSession={changeSession}/>}/>)}
+    <Route path="/app/*" element={user?<Shell key={user.user_id} user={user} onLogout={()=>changeSession(null)}/>:<Navigate replace to="/login" state={{from:location.pathname}}/>}/>
+    <Route path="*" element={<Navigate replace to={user?"/app/assistant":"/login"}/>}/>
+  </Routes>;
 }
-
-export default function App() {
-  return (
-    <AppProvider>
-      <AppShell />
-    </AppProvider>
-  );
-}
+export default function App(){return <BrowserRouter><Session/></BrowserRouter>;}

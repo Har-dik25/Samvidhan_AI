@@ -1,0 +1,554 @@
+{
+  "constitution": {
+    "14": [
+      "राज्य भारत में हर व्यक्ति को कानून के सामने समानता और कानूनों का समान संरक्षण देगा।",
+      "India mein State ko har vyakti ko kanoon ke saamne barabari aur equal protection dena hoga."
+    ],
+    "15": [
+      "राज्य केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर नागरिकों से भेदभाव नहीं कर सकता।",
+      "State sirf religion, race, caste, sex ya birthplace ke aadhaar par citizens se bhedbhaav nahi kar sakta."
+    ],
+    "16": [
+      "सरकारी नौकरी और नियुक्तियों में नागरिकों को समान अवसर का अधिकार है।",
+      "Sarkari naukri aur appointments mein citizens ko equal opportunity ka haq hai."
+    ],
+    "17": [
+      "अस्पृश्यता खत्म की गई है। इसका किसी भी रूप में पालन मना है।",
+      "Chhuaachhoot khatam ki gayi hai. Kisi bhi roop mein ise maanna mana hai."
+    ],
+    "19": [
+      "नागरिकों को बोलने और अपनी बात रखने की आज़ादी है। पाबंदियाँ इस अंश में नहीं दी गई हैं।",
+      "Citizens ko bolne aur apni baat rakhne ki azaadi hai. Restrictions is excerpt mein nahi hain."
+    ],
+    "20": [
+      "बाद के कानून से पुराना काम अपराध नहीं बनता और पिछली तारीख से सज़ा नहीं बढ़ाई जा सकती। एक ही अपराध में दोबारा अभियोजन और सज़ा तथा आरोपी को अपने खिलाफ गवाही देने पर मजबूर करने से भी सुरक्षा है।",
+      "Baad ke criminal law se purane kaam par conviction ya zyada saza nahi di ja sakti. Ek hi offence ke liye dobara prosecution aur punishment se aur accused ko apne khilaaf gawahi dene ke liye majboor karne se protection hai."
+    ],
+    "21": [
+      "किसी व्यक्ति का जीवन या निजी स्वतंत्रता केवल कानून में तय प्रक्रिया के अनुसार ही छीनी जा सकती है।",
+      "Kisi ki zindagi ya personal liberty sirf kanoon mein tay process ke mutabik hi li ja sakti hai."
+    ],
+    "22": [
+      "गिरफ्तारी पर आम तौर पर वजह जल्द जानने और अपनी पसंद के वकील से सलाह और बचाव पाने का अधिकार है। अपवाद लागू हैं।",
+      "Arrest par aam taur par wajah jaldi jaanne aur apni pasand ke lawyer se salah aur defence lene ka haq hai. Exceptions hain."
+    ],
+    "23": [
+      "मानव तस्करी, बेगार और इसी तरह का जबरन श्रम मना है।",
+      "Human trafficking, begaar aur aisi forced labour mana hai."
+    ],
+    "24": [
+      "14 वर्ष से कम उम्र के बच्चों को कारखाने, खदान या अन्य खतरनाक काम में नहीं लगाया जा सकता।",
+      "14 saal se kam ke bachchon ko factory, mine ya kisi aur hazardous kaam mein nahi laga sakte."
+    ],
+    "25": [
+      "सार्वजनिक व्यवस्था, नैतिकता, स्वास्थ्य और अन्य मौलिक अधिकारों की सीमाओं में धर्म मानने, पालन करने और प्रचार की स्वतंत्रता है।",
+      "Public order, morality, health aur doosre fundamental rights ki seema mein dharm maanne, practice aur prachaar ki azaadi hai."
+    ],
+    "32": [
+      "इस भाग के मौलिक अधिकार लागू कराने के लिए आप सर्वोच्च न्यायालय जा सकते हैं।",
+      "Is part ke fundamental rights enforce karane ke liye Supreme Court ja sakte hain."
+    ],
+    "44": [
+      "राज्य को पूरे भारत में समान नागरिक संहिता के लिए प्रयास करना चाहिए। यह एक लक्ष्य है।",
+      "State ko poore India mein uniform civil code ke liye koshish karni chahiye. Yeh ek goal hai."
+    ],
+    "21A": [
+      "राज्य को 6 से 14 वर्ष के बच्चों को कानून के अनुसार मुफ्त और अनिवार्य शिक्षा देनी है।",
+      "State ko 6 se 14 saal ke bachchon ko kanoon ke mutabik free aur compulsory education deni hai."
+    ],
+    "39A": [
+      "राज्य को मुफ्त कानूनी सहायता की व्यवस्था करनी चाहिए ताकि गरीबी या अन्य बाधाओं से कोई न्याय से वंचित न हो।",
+      "State ko free legal aid deni chahiye taaki paise ki kami ya doosri rukawatein insaaf mein baadha na banen."
+    ]
+  },
+  "bns": {
+    "22": [
+      "यह अपवाद तभी लागू होता है जब काम करते समय मानसिक अस्वस्थता के कारण व्यक्ति काम का स्वरूप या उसका गलत या गैरकानूनी होना समझने में असमर्थ था।",
+      "Yeh exception tab hai jab us waqt unsoundness of mind ki wajah se vyakti kaam ki nature ya uska galat ya illegal hona samajh nahi sakta tha."
+    ],
+    "69": [
+      "धोखे या बिना निभाने की नीयत के शादी के वादे से महिला से यौन संबंध बनाने पर, जब वह बलात्कार न हो, 10 साल तक जेल और जुर्माना हो सकता है।",
+      "Dhokhe se ya shaadi ka vaada poora karne ki niyat ke bina vaada karke mahila se sexual relations banane par, jab yeh rape na ho, 10 saal tak jail aur fine ho sakta hai."
+    ],
+    "80": [
+      "शादी के सात साल के भीतर महिला की असामान्य मृत्यु और उससे कुछ पहले पति या उसके रिश्तेदार की ओर से दहेज की मांग से जुड़ी क्रूरता या उत्पीड़न दिखाए जाने पर दहेज मृत्यु का प्रावधान लागू होता है।",
+      "Shaadi ke saat saal ke andar mahila ki abnormal death aur usse kuch pehle husband ya uske relative ki dowry demand se judi cruelty ya harassment dikhne par dowry death ka provision lagta hai."
+    ],
+    "103": [
+      "हत्या की सज़ा उम्रकैद या मृत्युदंड है। जुर्माना भी लग सकता है।",
+      "Murder ki saza life imprisonment ya death penalty hai. Fine bhi lag sakta hai."
+    ],
+    "115": [
+      "इरादे से या चोट लगने की संभावना जानते हुए कोई काम करके वास्तव में चोट पहुँचाना स्वेच्छा से चोट पहुँचाना है।",
+      "Chot pahunchane ki niyat ya uski sambhaavna jaante hue kaam karke sach mein chot pahunchana voluntarily causing hurt hai."
+    ],
+    "303": [
+      "किसी के कब्जे से उसकी सहमति के बिना बेईमानी से चल संपत्ति लेने के लिए उसे हिलाना चोरी है।",
+      "Kisi ke kabze se bina consent beimaani se movable property lene ke liye use hilaana theft hai."
+    ],
+    "304": [
+      "अचानक, तेजी से या बल से किसी से चल संपत्ति छीनकर चोरी करना झपटमारी है। तीन साल तक जेल और जुर्माना हो सकता है।",
+      "Achanak, tezi se ya force se movable property chheen kar chori karna snatching hai. Teen saal tak jail aur fine ho sakta hai."
+    ],
+    "318": [
+      "धोखे से किसी से संपत्ति दिलवाना या रखने की सहमति लेना, या जानबूझकर ऐसा काम या चूक करवाना जिससे नुकसान हो या होने की आशंका हो, छल हो सकता है।",
+      "Dhokhe se property dilwana ya rakhne ki permission lena, ya jaanboojhkar koi kaam ya chook karwana jisse nuksaan ho ya ho sakta ho, cheating ho sakta hai."
+    ],
+    "351": [
+      "डराने, किसी को ऐसा काम करने पर मजबूर करने जो जरूरी नहीं, या कानूनी अधिकार छोड़ने के लिए नुकसान की धमकी देना आपराधिक धमकी हो सकती है।",
+      "Daraane, kisi ko aisa kaam karwane jo zaroori nahi ya legal right chhudwane ke liye nuksaan ki dhamki criminal intimidation ho sakti hai."
+    ],
+    "356": [
+      "प्रतिष्ठा को नुकसान पहुँचाने की नीयत, जानकारी या विश्वास का कारण होते हुए किसी के बारे में आरोप लगाना या प्रकाशित करना मानहानि हो सकता है। अपवाद हैं।",
+      "Reputation ko nuksaan pahunchane ki niyat, jaankari ya aisa maanne ki wajah hote hue aarop lagana ya publish karna defamation ho sakta hai. Exceptions hain."
+    ],
+    "303b": [
+      "आम तौर पर तीन साल तक जेल, जुर्माना या दोनों हो सकते हैं। दोबारा दोषसिद्धि पर सज़ा बढ़ती है। पहली दोषसिद्धि में ₹5,000 से कम की संपत्ति या उसका मूल्य लौटाने पर सामुदायिक सेवा का प्रावधान है।",
+      "Aam taur par teen saal tak jail, fine ya dono ho sakte hain. Repeat conviction par saza badhti hai. Pehli conviction mein ₹5,000 se kam ki property ya uski value lautane par community service ka provision hai."
+    ]
+  },
+  "bnss": {
+    "38": [
+      "गिरफ्तार व्यक्ति पूछताछ के दौरान अपने चुने वकील से मिल सकता है। पूरे समय वकील की मौजूदगी का अधिकार नहीं है।",
+      "Arrested person questioning ke dauran apne lawyer se mil sakta hai. Poore waqt lawyer ki presence ka haq nahi hai."
+    ],
+    "47": [
+      "बिना वारंट गिरफ्तारी की वजह तुरंत बतानी होगी। जमानती अपराध में पुलिस को जमानत का अधिकार भी बताना होगा।",
+      "Bina warrant arrest ki wajah turant batani hogi. Bailable offence mein police ko bail ka haq bhi batana hoga."
+    ],
+    "48": [
+      "गिरफ्तार करने वाले को तुरंत किसी रिश्तेदार, मित्र या नामित व्यक्ति को गिरफ्तारी और हिरासत की जगह बतानी होगी और जिले के नामित पुलिस अधिकारी को सूचित करना होगा।",
+      "Arrest karne wale ko turant relative, friend ya nominated person ko arrest aur custody ki jagah batani hogi aur designated district police officer ko inform karna hoga."
+    ],
+    "58": [
+      "बिना वारंट गिरफ्तारी पर केवल उचित समय तक हिरासत में रख सकते हैं। मजिस्ट्रेट के विशेष आदेश के बिना सीमा 24 घंटे है। अदालत की जरूरी यात्रा का समय अलग है।",
+      "Bina warrant arrest par sirf reasonable time tak rok sakte hain. Magistrate ke special order ke bina limit 24 ghante hai, court tak zaroori travel time alag hai."
+    ],
+    "173": [
+      "संज्ञेय अपराध की सूचना किसी भी थाने के प्रभारी को मौखिक या इलेक्ट्रॉनिक रूप से दे सकते हैं। इलेक्ट्रॉनिक सूचना पर तीन दिनों के भीतर हस्ताक्षर करें। सूचना देने वाले या पीड़ित को मुफ्त प्रति मिलती है।",
+      "Cognizable offence kisi bhi thana in-charge ko orally ya electronically report kar sakte hain. Electronic report par teen din ke andar sign karein. Informant ya victim ko free copy milti hai."
+    ],
+    "482": [
+      "गैर-जमानती अपराध में गिरफ्तारी की उचित आशंका पर उच्च न्यायालय या सत्र न्यायालय में अग्रिम जमानत मांग सकते हैं। फैसला अदालत का है। अपवाद लागू हैं।",
+      "Non-bailable offence mein arrest ki reasonable aashanka par High Court ya Sessions Court mein anticipatory bail maang sakte hain. Faisla court ka hai. Exceptions hain."
+    ]
+  },
+  "bsa": {
+    "57": [
+      "प्राथमिक साक्ष्य वह दस्तावेज़ है जो खुद अदालत की जाँच के लिए पेश किया जाता है।",
+      "Primary evidence woh document hai jo khud court ko jaanch ke liye diya jaata hai."
+    ],
+    "58": [
+      "द्वितीयक साक्ष्य में प्रमाणित प्रतियाँ, कुछ अन्य प्रतियाँ, स्वीकारोक्तियाँ और सामग्री के कुछ विवरण आ सकते हैं। इनके उपयोग की अलग शर्तें हैं।",
+      "Secondary evidence mein certified aur kuch doosri copies, admissions aur contents ke kuch accounts aa sakte hain. Use ki alag conditions hain."
+    ],
+    "59": [
+      "अपवाद लागू न हो तो दस्तावेज़ को सामान्यतः प्राथमिक साक्ष्य से साबित करना होता है।",
+      "Exception na ho to document ko aam taur par primary evidence se prove karna hota hai."
+    ],
+    "60": [
+      "मूल दस्तावेज़ खोने जैसी खास परिस्थितियों में द्वितीयक साक्ष्य की अनुमति मिल सकती है। प्रकार और शर्तें कारण पर निर्भर हैं।",
+      "Original kho jaane jaise khaas cases mein secondary evidence allowed ho sakta hai. Type aur conditions wajah par depend karti hain."
+    ],
+    "61": [
+      "रिकॉर्ड केवल डिजिटल होने से खारिज नहीं होता। धारा 63 की शर्तें लागू हैं।",
+      "Sirf digital hone ki wajah se record reject nahi kar sakte. Section 63 ki conditions lagu hain."
+    ],
+    "62": [
+      "इलेक्ट्रॉनिक रिकॉर्ड की सामग्री साबित करने का तरीका धारा 63 में है।",
+      "Electronic record ke contents ko prove karne ka tareeka Section 63 mein hai."
+    ],
+    "63": [
+      "इलेक्ट्रॉनिक रिकॉर्ड सबूत बन सकता है यदि कानूनी शर्तें पूरी हों। इसमें रिकॉर्ड बनाने के तरीके और उसकी पहचान व प्रक्रिया बताने वाले प्रमाणपत्र की शर्तें शामिल हैं।",
+      "Electronic record evidence ho sakta hai agar legal conditions poori hon. Record kaise bana aur uski pehchaan aur process batane wale certificate ki requirements bhi hain."
+    ],
+    "104": [
+      "किसी अधिकार या दायित्व पर अदालत से निर्णय मांगने वाले को सामान्यतः अपने बताए तथ्यों को साबित करना पड़ता है।",
+      "Right ya liability par court ka faisla maangne wale ko aam taur par apne bataye facts prove karne hote hain."
+    ]
+  },
+  "rti": {
+    "3": [
+      "कानून की सीमाओं में नागरिकों को सूचना पाने का अधिकार है।",
+      "Act ki limits ke andar citizens ko information paane ka haq hai."
+    ],
+    "6": [
+      "संबंधित जन सूचना अधिकारी या सहायक को लिखित या इलेक्ट्रॉनिक आवेदन दें। मांगी गई सूचना साफ लिखें और तय शुल्क दें। कारण देना जरूरी नहीं। लिख न सकें तो अधिकारी मदद करेगा।",
+      "Public information officer ya assistant ko written ya electronic request bhejein. Maangi hui information clearly likhein aur prescribed fee dein. Wajah dena zaroori nahi. Likh na sakein to officer madad karega."
+    ],
+    "7": [
+      "आम तौर पर आवेदन मिलने के 30 दिनों में सूचना देनी या अनुरोध अस्वीकार करना होता है। जीवन या स्वतंत्रता से जुड़ी सूचना 48 घंटे के भीतर देनी होती है। विशेष समय नियम लागू हो सकते हैं।",
+      "Aam taur par request milne ke 30 din mein information deni ya request reject karni hoti hai. Life ya liberty se judi information 48 ghante ke andar deni hoti hai. Special timing rules lag sakte hain."
+    ],
+    "9": [
+      "राज्य के अलावा किसी अन्य के कॉपीराइट का उल्लंघन होने पर अधिकारी सूचना देने से इनकार कर सकता है।",
+      "State ke alawa kisi aur ka copyright violate hone par officer access mana kar sakta hai."
+    ]
+  },
+  "ica": {
+    "5": [
+      "प्रस्ताव या स्वीकृति वापस लेने वाले के विरुद्ध उसकी सूचना पूरी होने से पहले उसे वापस लिया जा सकता है। दोनों के लिए समय अलग है।",
+      "Offer ya acceptance ko wapas lene wale ke khilaaf communication complete hone se pehle revoke kar sakte hain. Dono ki timing alag hai."
+    ],
+    "7": [
+      "स्वीकृति बिना शर्त होनी चाहिए। बताए गए तरीके से या तरीका न बताया हो तो सामान्य और उचित तरीके से स्वीकार करें।",
+      "Acceptance bina shart ho. Bataya gaya tareeka use karein, warna usual aur reasonable tareeka."
+    ],
+    "8": [
+      "प्रस्ताव की शर्तें पूरी करना या पारस्परिक वादे के लिए दिया प्रतिफल स्वीकार करना भी स्वीकृति हो सकती है।",
+      "Offer ki conditions poori karna ya reciprocal promise ka consideration lena bhi acceptance ho sakta hai."
+    ],
+    "9": [
+      "शब्दों में किया वादा स्पष्ट और व्यवहार से समझ आने वाला वादा निहित होता है।",
+      "Words se promise express hota hai, conduct se implied."
+    ],
+    "10": [
+      "आम तौर पर वैध अनुबंध के लिए स्वतंत्र सहमति, सक्षम पक्ष, वैध प्रतिफल और वैध उद्देश्य चाहिए। समझौता कानून से स्पष्ट रूप से शून्य घोषित न हो।",
+      "Valid contract ke liye aam taur par free consent, competent parties, lawful consideration aur lawful purpose chahiye. Agreement expressly void na ho."
+    ],
+    "11": [
+      "लागू कानून के अनुसार वयस्क होना, स्वस्थ मस्तिष्क रखना और कानूनी रूप से अयोग्य न होना जरूरी है।",
+      "Applicable law ke mutabik adult hona, sound mind rakhna aur legally disqualified na hona zaroori hai."
+    ],
+    "12": [
+      "अनुबंध करते समय व्यक्ति उसकी बात समझ सके और अपने हित पर असर का तर्कसंगत आकलन कर सके।",
+      "Contract ke waqt vyakti use samajh sake aur apne interest par uska effect rationally judge kar sake."
+    ],
+    "13": [
+      "एक ही बात पर एक ही अर्थ में सहमत होना सहमति है।",
+      "Ek hi baat ko ek hi sense mein maanna consent hai."
+    ],
+    "14": [
+      "सहमति दबाव, अनुचित प्रभाव, धोखाधड़ी, गलत बयानी या कुछ खास गलतियों के कारण न हुई हो।",
+      "Consent coercion, undue influence, fraud, misrepresentation ya kuch khaas mistakes ki wajah se na hua ho."
+    ],
+    "20": [
+      "दोनों पक्षों की जरूरी तथ्य पर भूल समझौते को शून्य बनाती है। केवल मूल्य पर गलत राय काफी नहीं।",
+      "Dono parties ki essential fact par mistake agreement ko void banati hai. Sirf value ki galat opinion kaafi nahi."
+    ],
+    "22": [
+      "केवल एक पक्ष की तथ्य संबंधी भूल से अनुबंध अपने आप रद्द करने योग्य नहीं होता।",
+      "Sirf ek party ki factual mistake se contract apne aap voidable nahi hota."
+    ],
+    "26": [
+      "नाबालिग के अलावा किसी अन्य के विवाह पर रोक लगाने वाला समझौता शून्य है।",
+      "Minor ke alawa kisi ki marriage restrict karne wala agreement void hai."
+    ],
+    "29": [
+      "जिसका अर्थ न स्पष्ट है और न स्पष्ट किया जा सकता है, वह समझौता शून्य है।",
+      "Jis agreement ka meaning clear nahi aur clear kiya bhi nahi ja sakta, woh void hai."
+    ],
+    "31": [
+      "आकस्मिक अनुबंध किसी अलग घटना के होने या न होने पर निर्भर करता है।",
+      "Contingent contract kisi alag event ke hone ya na hone par depend karta hai."
+    ],
+    "32": [
+      "अनिश्चित भविष्य की घटना की शर्त वाला अनुबंध घटना होने पर ही लागू कराया जा सकता है। घटना असंभव हो जाए तो अनुबंध शून्य है।",
+      "Uncertain future event par dependent contract event hone par hi enforce hota hai. Event impossible ho to contract void hai."
+    ],
+    "33": [
+      "घटना न होने की शर्त वाला अनुबंध तब लागू कराया जा सकता है जब घटना होना असंभव हो जाए।",
+      "Event na hone ki condition wala contract tab enforce hota hai jab event hona impossible ho jaye."
+    ],
+    "37": [
+      "कानून से छूट न मिले तो पक्ष अपना वादा पूरा करें या पूरा करने का प्रस्ताव दें। मृत्यु पर आम तौर पर प्रतिनिधि जिम्मेदार हैं जब तक अनुबंध में विपरीत मंशा न हो।",
+      "Law se chhoot na ho to parties apne promises perform ya offer karein. Death ke baad aam taur par representatives zimmedar hain jab tak contract mein alag intention na ho."
+    ],
+    "39": [
+      "एक पक्ष पूरा वादा निभाने से इनकार करे या खुद को असमर्थ बना ले तो दूसरा पक्ष अनुबंध खत्म कर सकता है, जब तक उसने जारी रखना स्वीकार न किया हो।",
+      "Ek party poora promise refuse kare ya khud ko unable bana le to doosri contract end kar sakti hai, jab tak continuation accept na kiya ho."
+    ],
+    "41": [
+      "तीसरे व्यक्ति से वादा पूरा होना स्वीकार कर लें तो मूल वादाकर्ता से वही काम दोबारा नहीं मांग सकते।",
+      "Third person se performance accept karne ke baad original promisor se wahi kaam dobara nahi maang sakte."
+    ],
+    "46": [
+      "समय तय न हो और बिना मांग के काम करना हो तो उचित समय में पूरा करना होगा।",
+      "Time fix na ho aur request ke bina kaam karna ho to reasonable time mein poora karein."
+    ],
+    "56": [
+      "शुरू से ही असंभव काम का समझौता शून्य है। यह अंश बाद की असंभवता पर नहीं है।",
+      "Shuru se impossible kaam ka agreement void hai. Yeh excerpt baad ki impossibility cover nahi karta."
+    ],
+    "62": [
+      "दोनों पक्ष नया अनुबंध करने, पुराना रद्द करने या बदलने पर सहमत हों तो मूल अनुबंध पूरा करना जरूरी नहीं।",
+      "Dono parties contract replace, cancel ya change karne par agree karein to original perform karna zaroori nahi."
+    ],
+    "63": [
+      "वादा पाने वाला पूरा या कुछ काम माफ कर सकता है, समय बढ़ा सकता है या दूसरी पूर्ति स्वीकार कर सकता है।",
+      "Promisee poori ya partial performance maaf kar sakta hai, time badha sakta hai ya alternative satisfaction accept kar sakta hai."
+    ],
+    "70": [
+      "बिना मुफ्त की नीयत के किए वैध काम या दी चीज़ का लाभ लेने वाले को भुगतान या चीज़ वापस करनी होती है।",
+      "Payment ki niyat se kiye lawful kaam ya delivery ka benefit lene wale ko compensation dena ya cheez lautani hoti hai."
+    ],
+    "71": [
+      "खोई वस्तु को कब्जे में लेने वाले की जिम्मेदारी किसी की चीज़ अमानत में लेने वाले जैसी है।",
+      "Lost goods ko custody mein lene wale ki responsibility bailee jaisi hai."
+    ],
+    "72": [
+      "गलती या दबाव में दिए पैसे या सामान लौटाने होते हैं।",
+      "Galti ya coercion se diye paise ya goods lautane hote hain."
+    ],
+    "73": [
+      "अनुबंध टूटने पर सामान्य रूप से हुए या अनुबंध करते समय दोनों को संभावित लगे नुकसान की भरपाई मिल सकती है। दूर के या अप्रत्यक्ष नुकसान शामिल नहीं हैं।",
+      "Breach se naturally hua loss ya contract ke waqt dono parties ko likely laga loss compensate ho sakta hai. Remote ya indirect losses include nahi hain."
+    ]
+  },
+  "wages": {
+    "3": [
+      "एक ही प्रतिष्ठान या उसकी इकाइयों में एक नियोक्ता समान या मिलते-जुलते काम के वेतन में लिंग के आधार पर भेदभाव नहीं कर सकता।",
+      "Ek establishment ya uski units mein same employer same ya similar kaam ke pay mein gender ke basis par bhedbhaav nahi kar sakta."
+    ],
+    "5": [
+      "नियोक्ता को संबंधित सरकार की अधिसूचित न्यूनतम मजदूरी से कम नहीं देना चाहिए। इस अंश में दर नहीं दी गई है।",
+      "Employer ko concerned government ki notified minimum wage se kam nahi dena chahiye. Rate is excerpt mein nahi hai."
+    ],
+    "14": [
+      "इस धारा के अनुसार न्यूनतम दर तय होने पर सामान्य कार्यदिवस से ज्यादा हर घंटे या उसके भाग का कम से कम दोगुनी दर पर भुगतान होना चाहिए।",
+      "Is section ke mutabik minimum rate fix ho to normal working day ke baad har extra hour ya uske part ka at least double rate milna chahiye."
+    ],
+    "16": [
+      "मजदूरी की अवधि दैनिक, साप्ताहिक, पाक्षिक या मासिक हो सकती है। यह एक महीने से अधिक नहीं हो सकती।",
+      "Wage period daily, weekly, fortnightly ya monthly ho sakta hai. Ek mahine se zyada nahi."
+    ],
+    "17": [
+      "मासिक वेतन की सामान्य समय सीमा अगले महीने के सातवें दिन का अंत है। दूसरी वेतन अवधि और नौकरी छोड़ने के नियम अलग हैं। सरकारी निर्देश या दूसरे कानून समय सीमा बदल सकते हैं।",
+      "Monthly salary ki usual deadline agle mahine ke saatve din ka end hai. Doosre pay cycles aur job chhodne par rules alag hain. Government directions ya doosre laws deadline badal sakte hain."
+    ],
+    "18": [
+      "मजदूरी से केवल इस संहिता में अनुमत कटौतियाँ की जा सकती हैं। पूरी सूची इस अंश में नहीं है।",
+      "Wages se sirf Code mein allowed deductions ho sakti hain. Poori list is excerpt mein nahi hai."
+    ],
+    "45": [
+      "सरकार वेतन दावों की सुनवाई के लिए अधिकारी नियुक्त कर सकती है। कर्मचारी, उसकी पंजीकृत यूनियन या निरीक्षक-सह-सुविधाप्रदाता दावा दे सकते हैं। अपने क्षेत्र के अधिकारी और नियम जाँचें।",
+      "Government wage claims ke liye authority appoint kar sakti hai. Employee, uski registered trade union ya Inspector-cum-Facilitator claim file kar sakte hain. Apne area ke rules aur authority check karein."
+    ]
+  },
+  "puttaswamy": {
+    "2(iii)": [
+      "सर्वोच्च न्यायालय ने निजता को अनुच्छेद 21 में जीवन और व्यक्तिगत स्वतंत्रता तथा संविधान के भाग III की स्वतंत्रताओं का हिस्सा माना।",
+      "Supreme Court ne privacy ko Article 21 ki life aur personal liberty aur Constitution ke Part III ki freedoms ka hissa maana."
+    ]
+  },
+  "ita": {
+    "4": [
+      "जहाँ अधिनियम लागू है, लिखित या मुद्रित रूप की शर्त इलेक्ट्रॉनिक रूप में उपलब्ध और बाद में उपयोग योग्य रिकॉर्ड से पूरी हो सकती है।",
+      "Jahan Act lagu hai, writing ya print ki shart electronic form mein available aur baad mein usable record se poori ho sakti hai."
+    ],
+    "5": [
+      "जहाँ अधिनियम लागू है, केंद्र सरकार की निर्धारित विधि से किया गया इलेक्ट्रॉनिक हस्ताक्षर हस्ताक्षर की शर्त पूरी कर सकता है।",
+      "Jahan Act lagu hai, Central Government ke prescribed tareeke se electronic signature ki shart poori ho sakti hai."
+    ],
+    "7A": [
+      "मौजूदा कानूनी ऑडिट नियम इलेक्ट्रॉनिक रूप में संसाधित और रखे गए दस्तावेजों, रिकॉर्ड और सूचना पर भी लागू हैं।",
+      "Maujooda legal audit rules electronically process aur store kiye documents, records aur information par bhi lagu hain."
+    ],
+    "10A": [
+      "केवल प्रस्ताव, स्वीकृति या वापसी इलेक्ट्रॉनिक होने से अनुबंध अप्रवर्तनीय नहीं होता। बाकी शर्तें भी जाँचें।",
+      "Sirf offer, acceptance ya withdrawal electronic hone se contract unenforceable nahi hota. Baaki shartein bhi dekhein."
+    ],
+    "11": [
+      "रिकॉर्ड मूल प्रेषक से जुड़ता है यदि उसने, उस रिकॉर्ड के लिए अधिकृत व्यक्ति ने या उसके द्वारा या उसके लिए प्रोग्राम की गई स्वचालित प्रणाली ने भेजा हो।",
+      "Record originator ka maana jata hai agar unhone, uske liye authorised person ne ya unke dwara ya unke liye programmed automatic system ne bheja ho."
+    ],
+    "14": [
+      "सुरक्षा प्रक्रिया लगाने से सत्यापन तक इलेक्ट्रॉनिक रिकॉर्ड सुरक्षित माना जाता है।",
+      "Security procedure lagane se verification tak electronic record secure maana jata hai."
+    ],
+    "15": [
+      "सुरक्षित इलेक्ट्रॉनिक हस्ताक्षर के समय निर्माण डेटा केवल हस्ताक्षरकर्ता के नियंत्रण में हो और निर्धारित विशिष्ट विधि से रखा और लगाया जाए।",
+      "Secure electronic signature ke waqt creation data sirf signer ke control mein ho aur prescribed exclusive tareeke se store aur apply ho."
+    ]
+  },
+  "cpa": {
+    "17": [
+      "उपभोक्ताओं के वर्ग को हानि पहुँचाने वाले अधिकार उल्लंघन, अनुचित व्यापार या भ्रामक विज्ञापन की शिकायत लिखित या इलेक्ट्रॉनिक रूप में जिला कलेक्टर, क्षेत्रीय आयुक्त या केंद्रीय प्राधिकरण को भेज सकते हैं।",
+      "Consumers ke group ko nuksan pahunchane wale rights violation, unfair trade ya misleading ads ki complaint likhit ya electronic form mein District Collector, regional Commissioner ya Central Authority ko bhej sakte hain."
+    ],
+    "24": [
+      "धारा 20 या 21 के तहत केंद्रीय प्राधिकरण के आदेश से प्रभावित व्यक्ति आदेश मिलने के 30 दिन में राष्ट्रीय आयोग में अपील कर सकता है।",
+      "Section 20 ya 21 ke Central Authority order se aggrieved person receipt ke 30 din mein National Commission mein appeal kar sakta hai."
+    ],
+    "40": [
+      "रिकॉर्ड में स्पष्ट त्रुटि पर जिला आयोग खुद या आदेश के 30 दिन में पक्ष के आवेदन पर अपने आदेश की समीक्षा कर सकता है।",
+      "Record mein saaf error ho to District Commission khud ya order ke 30 din mein party ki application par review kar sakta hai."
+    ],
+    "68": [
+      "इस अधिनियम के तहत अपील न होने पर जिला, राज्य या राष्ट्रीय आयोग का आदेश अंतिम है।",
+      "Act ke tahat appeal na ho to District, State ya National Commission ka order final hai."
+    ],
+    "69": [
+      "उपभोक्ता शिकायत सामान्यतः वाद का कारण उत्पन्न होने के दो वर्ष में करें। पर्याप्त कारण दिखाने और आयोग द्वारा देरी माफ करने के कारण दर्ज करने पर देर से शिकायत स्वीकार हो सकती है।",
+      "Consumer complaint aam taur par cause of action se do saal mein karein. Sufficient cause dikhane aur commission ke delay maaf karne ke reasons record karne par late complaint accept ho sakti hai."
+    ],
+    "5": [
+      "केंद्रीय परिषद अपने स्तर पर इस अधिनियम के तहत उपभोक्ता अधिकारों को बढ़ावा देने और बचाने पर सलाह देती है।",
+      "Central Council apne level par Act ke consumer rights promote aur protect karne par advice deti hai."
+    ],
+    "7": [
+      "राज्य परिषद अपने स्तर पर इस अधिनियम के तहत उपभोक्ता अधिकारों को बढ़ावा देने और बचाने पर सलाह देती है।",
+      "State Council apne level par Act ke consumer rights promote aur protect karne par advice deti hai."
+    ],
+    "9": [
+      "जिला परिषद अपने स्तर पर इस अधिनियम के तहत उपभोक्ता अधिकारों को बढ़ावा देने और बचाने पर सलाह देती है।",
+      "District Council apne level par Act ke consumer rights promote aur protect karne par advice deti hai."
+    ]
+  },
+  "lsa": {
+    "12": [
+      "मुकदमा करने या बचाव के लिए कानूनी सहायता की इस आंशिक सूची में महिलाएँ, बच्चे और अनुसूचित जाति या जनजाति के सदस्य शामिल हैं। बाकी शर्तें और मामले का आकलन भी देखें।",
+      "Case file ya defend karne ke liye legal aid ki is partial list mein women, children aur SC ya ST members shamil hain. Baaki criteria aur case assessment bhi dekhein."
+    ],
+    "13": [
+      "कानूनी सहायता के लिए धारा 12 की कम से कम एक शर्त और प्राधिकरण को प्रथम दृष्टया मामला दिखना जरूरी है। संदेह का कारण न हो तो आय का शपथपत्र पर्याप्त माना जा सकता है।",
+      "Legal aid ke liye Section 12 ki ek ya adhik shartein aur authority ko prima facie case dikhna zaroori hai. Doubt ki wajah na ho to income affidavit kaafi maana ja sakta hai."
+    ],
+    "21": [
+      "लोक अदालत का निर्णय पक्षों पर बाध्यकारी है और लागू स्थिति में डिक्री या आदेश माना जाता है। इस धारा के अनुसार अदालत में अपील नहीं है। निर्दिष्ट समझौतों में कोर्ट फीस वापसी भी शामिल है।",
+      "Lok Adalat award parties par binding hai aur applicable decree ya order maana jata hai. Is section ke mutabik court appeal nahi hai. Specified settlements mein court fee refund bhi covered hai."
+    ]
+  },
+  "aca": {
+    "5": [
+      "इस भाग के मामलों में न्यायिक हस्तक्षेप तभी हो सकता है जब यह भाग अनुमति दे।",
+      "Is Part ke matters mein judicial intervention sirf tab ho sakta hai jab yeh Part allow kare."
+    ],
+    "6": [
+      "पक्ष या उनकी सहमति से अधिकरण मध्यस्थता के लिए उपयुक्त प्रशासनिक सहायता ले सकते हैं।",
+      "Parties ya unki consent se tribunal arbitration ke liye suitable administrative help le sakta hai."
+    ],
+    "7": [
+      "निर्धारित कानूनी संबंध के कुछ या सभी वर्तमान या भावी विवाद मध्यस्थता को सौंपने का समझौता लिखित होना चाहिए। यह अनुबंध की शर्त या अलग समझौता हो सकता है। लिखित रूप के विस्तृत नियम यहाँ नहीं हैं।",
+      "Defined legal relationship ke kuch ya sab existing ya future disputes arbitration ko dene ka agreement written hona chahiye. Contract clause ya separate agreement ho sakta hai. Detailed writing rules excerpt mein nahi hain."
+    ],
+    "10": [
+      "पक्ष मध्यस्थों की विषम संख्या चुन सकते हैं। तय न होने पर एक मध्यस्थ होता है।",
+      "Parties odd number of arbitrators chun sakti hain. Decide na ho to sole arbitrator hota hai."
+    ],
+    "18": [
+      "मध्यस्थता में पक्षों को बराबर व्यवहार और मामला रखने का पूरा अवसर मिलना चाहिए।",
+      "Arbitration mein parties ko equal treatment aur case rakhne ka poora mauka milna chahiye."
+    ],
+    "19": [
+      "इस भाग के अधीन पक्ष मध्यस्थता की प्रक्रिया तय कर सकते हैं। सहमति न हो तो अधिकरण साक्ष्य के मूल्यांकन सहित उचित प्रक्रिया चुन सकता है।",
+      "Is Part ke under parties arbitration procedure decide kar sakti hain. Agreement na ho to tribunal evidence assessment samet suitable procedure chun sakta hai."
+    ],
+    "20": [
+      "पक्ष मध्यस्थता का स्थान तय कर सकते हैं। अन्यथा अधिकरण सुविधा सहित परिस्थितियाँ देखता है। अलग सहमति न हो तो विशेष काम के लिए अन्यत्र बैठक हो सकती है।",
+      "Parties arbitration ki place decide kar sakti hain. Warna tribunal convenience aur circumstances dekhta hai. Alag agreement na ho to specified kaam ke liye elsewhere meeting ho sakti hai."
+    ],
+    "21": [
+      "अलग सहमति न हो तो प्रतिवादी को उस विवाद को मध्यस्थता में भेजने का अनुरोध मिलने पर कार्यवाही शुरू होती है।",
+      "Alag agreement na ho to respondent ko dispute arbitration mein bhejne ki request milne par proceedings shuru hoti hain."
+    ],
+    "22": [
+      "पक्ष मध्यस्थता की एक या अधिक भाषाएँ तय कर सकते हैं। सहमति न हो तो अधिकरण चुनता है। अंश केवल प्रारंभिक चयन का है।",
+      "Parties arbitration ki ek ya zyada languages decide kar sakti hain. Agreement na ho to tribunal chunta hai. Excerpt sirf initial choice ka hai."
+    ],
+    "35": [
+      "इस भाग के अधीन मध्यस्थता का निर्णय अंतिम और पक्षों व उनके अधीन दावा करने वालों पर बाध्यकारी है।",
+      "Is Part ke subject mein arbitral award final hai aur parties aur unke through claim karne walon par binding hai."
+    ]
+  },
+  "sga": {
+    "4": [
+      "बिक्री में कीमत के बदले माल का स्वामित्व खरीदार को मिलता है। बेचने के करार में हस्तांतरण बाद में या शर्त पर होता है। समय आने या शर्त पूरी होने पर बिक्री होती है।",
+      "Sale mein price ke badle ownership buyer ko milti hai. Agreement to sell mein transfer baad mein ya condition par hota hai. Waqt aane ya shart poori hone par sale hoti hai."
+    ],
+    "5": [
+      "बिक्री के लिए कीमत पर खरीदने या बेचने का प्रस्ताव और स्वीकृति चाहिए। अन्य कानूनों के अधीन करार मौखिक, लिखित, दोनों या आचरण से हो सकता है। भुगतान और डिलीवरी का समय अलग हो सकता है।",
+      "Price par buy ya sell karne ka offer aur acceptance chahiye. Dusre laws ke subject mein contract oral, written, dono ya conduct se ho sakta hai. Payment aur delivery alag waqt par ho sakte hain."
+    ],
+    "9": [
+      "कीमत करार, तय तरीके या पुराने लेनदेन से तय हो सकती है। अन्यथा परिस्थिति के अनुसार उचित कीमत देनी होगी।",
+      "Price contract, agreed method ya past dealings se tay ho sakti hai. Warna circumstances ke hisaab se reasonable price deni hogi."
+    ],
+    "15": [
+      "विवरण से बेचा माल विवरण से मेल खाना चाहिए। नमूना और विवरण दोनों हों तो केवल नमूने से मेल काफी नहीं है।",
+      "Description se becha maal description se match hona chahiye. Sample aur description dono hon to sirf sample match hona kaafi nahi hai."
+    ],
+    "31": [
+      "बिक्री की शर्तों के अनुसार विक्रेता को माल देना और खरीदार को स्वीकार कर भुगतान करना होता है।",
+      "Contract ke mutabik seller ko goods deliver karne aur buyer ko accept karke pay karna hota hai."
+    ],
+    "32": [
+      "अलग सहमति न हो तो विक्रेता और खरीदार को माल का कब्जा और भुगतान एक साथ देने के लिए तैयार रहना चाहिए।",
+      "Alag agreement na ho to seller aur buyer ko possession aur payment ek saath exchange karne ke liye ready rehna chahiye."
+    ],
+    "33": [
+      "डिलीवरी माने गए सहमत कार्य से या खरीदार या उसके अधिकृत व्यक्ति को माल का कब्जा देने से डिलीवरी हो सकती है।",
+      "Delivery kisi agreed act se ya buyer ya uske authorised person ko goods ka possession dene se ho sakti hai."
+    ]
+  },
+  "sra": {
+    "4": [
+      "विनिर्दिष्ट अनुतोष व्यक्तिगत सिविल अधिकार लागू करने के लिए है। केवल दंड कानून लागू करने के लिए नहीं।",
+      "Specific relief individual civil rights enforce karne ke liye hai. Sirf penal law enforce karne ke liye nahi."
+    ],
+    "5": [
+      "किसी खास अचल संपत्ति का कब्जा पाने का हकदार व्यक्ति सिविल प्रक्रिया संहिता, 1908 के अनुसार उसे वापस पा सकता है।",
+      "Specific immovable property ka possession paane ka haq ho to Code of Civil Procedure, 1908 ke mutabik recovery ho sakti hai."
+    ],
+    "31": [
+      "शून्य या शून्यकरणीय लिखत बने रहने से गंभीर हानि की उचित आशंका हो तो प्रभावित व्यक्ति रद्द करने की मांग कर सकता है। फैसला अदालत के विवेक पर है। पंजीकृत लिखत में अधिकारी को डिक्री की प्रति भेजनी होती है।",
+      "Void ya voidable document bane rehne se serious harm ka reasonable fear ho to affected person cancellation maang sakta hai. Court ka discretion hai. Registered document mein officer ko decree ki copy bhejni hoti hai."
+    ],
+    "36": [
+      "अदालत अपने विवेक से अस्थायी या स्थायी निषेधाज्ञा देकर निवारक राहत दे सकती है।",
+      "Court apne discretion se temporary ya perpetual injunction ke zariye preventive relief de sakti hai."
+    ],
+    "37": [
+      "अस्थायी निषेधाज्ञा तय समय या अगले आदेश तक रहती है और मुकदमे के किसी चरण में मिल सकती है। स्थायी निषेधाज्ञा के लिए गुण-दोष पर सुनवाई के बाद डिक्री चाहिए।",
+      "Temporary injunction fixed time ya next order tak rehta hai aur suit ki kisi stage par mil sakta hai. Perpetual injunction ke liye merits ki hearing ke baad decree chahiye."
+    ],
+    "39": [
+      "दायित्व का उल्लंघन रोकने के लिए किसी कार्य को कराना जरूरी हो और अदालत उसे लागू करा सके तो वह अनिवार्य निषेधाज्ञा दे सकती है।",
+      "Obligation ka breach rokne ke liye koi act karwana zaroori ho aur court usse enforce kar sake to mandatory injunction diya ja sakta hai."
+    ]
+  },
+  "ipa": {
+    "4": [
+      "साझेदारी में लोग कारोबार का लाभ बाँटने पर सहमत होते हैं। कारोबार सब मिलकर या सबकी ओर से कोई साझेदार चलाता है। वे मिलकर फर्म बनाते हैं।",
+      "Partners business ka munafa baantne par raazi hote hain. Sab milkar ya sabki taraf se koi partner business chalata hai. Sab milkar firm banate hain."
+    ],
+    "7": [
+      "यदि अनुबंध में न अवधि तय है न समाप्ति का तरीका, तो साझेदारी इच्छाधीन है।",
+      "Agar contract mein na duration tay hai na khatam karne ka tareeka, to partnership at will hai."
+    ],
+    "8": [
+      "लोग खास काम या परियोजना के लिए साझेदारी कर सकते हैं।",
+      "Log kisi khaas project ya kaam ke liye partnership kar sakte hain."
+    ],
+    "9": [
+      "साझेदार सबके अधिकतम साझा लाभ के लिए काम करें, आपस में न्याय और निष्ठा रखें और किसी भी साझेदार, उसके वारिस या कानूनी प्रतिनिधि को फर्म का सही हिसाब और पूरी जानकारी दें।",
+      "Partners ko sabke adhiktam saanjhe fayde ke liye kaam karna, aapas mein insaaf aur imaandari rakhna aur kisi bhi partner, uske waaris ya legal representative ko firm ke sahi accounts aur poori jaankari dena zaroori hai."
+    ],
+    "10": [
+      "कारोबार चलाते समय किसी साझेदार की धोखाधड़ी से फर्म को हुए नुकसान की भरपाई उसी साझेदार को करनी होगी।",
+      "Business chalate waqt partner ke fraud se firm ka jo nuksaan hua uski bharpai usi partner ko karni hogi."
+    ]
+  },
+  "tpa": {
+    "54": [
+      "बिक्री में कीमत के बदले स्वामित्व बदलता है। कीमत दी गई, वादा की गई या कुछ दी और बाकी का वादा की गई हो सकती है। यह सिर्फ परिभाषा है।",
+      "Sale mein ownership ke badle price diya, promise kiya ya kuch diya aur baaki promise kiya jaata hai. Yeh sirf definition hai."
+    ],
+    "105": [
+      "पट्टे में अचल संपत्ति के उपयोग का हक स्पष्ट या निहित अवधि के लिए या सदा के लिए मिलता है। लेने वाला कीमत देने या उसका वादा करने या समय-समय पर या तय मौकों पर धन, फसल का हिस्सा, सेवा या अन्य मूल्य देने की शर्तें स्वीकार करता है।",
+      "Lease mein immovable property use karne ka haq express ya implied period ke liye ya hamesha ke liye milta hai. Lene wala price dene ya promise karne ya samay samay par ya tay maukon par paise, fasal ka hissa, service ya doosri value dene ki shartein maanta hai."
+    ],
+    "122": [
+      "दान में मौजूदा चल या अचल संपत्ति स्वेच्छा से बिना प्रतिफल दी जाती है। दाता के जीवित और सक्षम रहते पाने वाला या उसकी ओर से कोई इसे स्वीकार करे। पहले पाने वाले की मृत्यु हो तो दान शून्य है।",
+      "Gift mein existing movable ya immovable property apni marzi se bina consideration di jaati hai. Donor ke zinda aur saksham rehte recipient ya uski taraf se koi accept kare. Acceptance se pehle recipient ki maut ho to gift void hai."
+    ],
+    "123": [
+      "इस प्रावधान में अचल संपत्ति के दान के लिए पंजीकृत दस्तावेज पर दाता या उसकी ओर से हस्ताक्षर और कम से कम दो गवाहों का सत्यापन जरूरी है। चल संपत्ति ऐसे हस्ताक्षर वाले पंजीकृत दस्तावेज या सुपुर्दगी से दी जा सकती है।",
+      "Is provision mein immovable gift ke liye registered document par donor ya uski taraf se signature aur kam se kam do witnesses ka attestation zaroori hai. Movable gift aise signed registered document ya delivery se ho sakta hai."
+    ],
+    "125": [
+      "कई लोगों में से कोई एक दान स्वीकार न करे तो उसके मिलने वाले हिस्से के लिए दान शून्य है।",
+      "Kai recipients mein se koi ek gift accept na kare to uske milne wale share ke liye gift void hai."
+    ]
+  }
+}

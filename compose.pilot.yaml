@@ -1,0 +1,12 @@
+services:
+  api:
+    environment:
+      ALLOW_REGISTRATION: "false"
+      SESSION_COOKIE_SECURE: "true"
+      CORS_ORIGINS: ${PILOT_ORIGIN:?Set PILOT_ORIGIN to the exact HTTPS origin for this pilot}
+      PILOT_MODE: "true"
+    security_opt:
+      - no-new-privileges:true
+  ui:
+    security_opt:
+      - no-new-privileges:true
