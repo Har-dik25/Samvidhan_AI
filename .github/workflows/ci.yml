@@ -36,8 +36,10 @@ jobs:
       - run: pip install -r requirements-api.txt
         working-directory: .
       - run: npm install --prefix "$RUNNER_TEMP/browser" playwright@1.56.1
-      - run: '"$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium'
-      - run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/browser/node_modules/playwright" node tests/e2e/workspace.cjs
+      - run: |
+          export CHROME_PATH="$(command -v google-chrome)"
+          test -x "$CHROME_PATH"
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/browser/node_modules/playwright" node tests/e2e/workspace.cjs
         working-directory: .
       - run: docker build -f deploy/Dockerfile.ui -t samvidhan-ui .
         working-directory: .
@@ -53,7 +55,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: aquasecurity/trivy-action@0.33.1
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: fs
           scanners: vuln,secret
