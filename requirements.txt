@@ -1,20 +1,19 @@
 # ── PDF & Text Processing ──
-pypdf==4.3.1
+pypdf==7.4.2
 pdfplumber==0.11.4
 PyMuPDF==1.25.3
 
 # ── Embeddings ──
-sentence-transformers==3.4.1
+sentence-transformers==6.3.0
 
 # ── Vector Store ──
-chromadb==0.6.3
+chromadb==1.5.9
 
 # ── Sparse Retrieval ──
 rank-bm25==0.2.2
 
 # ── LLM Provider (Ollama — installed separately) ──
-ollama==0.4.7
-requests==2.32.3
+requests==2.34.2
 
 # ── API Framework ──
 fastapi==0.115.8
@@ -40,9 +39,7 @@ scikit-learn==1.6.1
 rouge-score==0.1.2
 
 # ── LangChain Ecosystem ──
-langchain==0.3.18
-langchain-core==0.3.36
-langchain-community==0.3.17
-langchain-chroma==0.2.2
-langchain-huggingface==0.1.2
-langchain-ollama==0.2.3
+langchain-core==1.9.7
+langchain-community==0.4.2
+langchain-chroma==1.2.0
+langchain-huggingface==1.3.0

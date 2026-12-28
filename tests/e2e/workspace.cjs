@@ -154,7 +154,11 @@ async function main() {
     assert.deepEqual(generatedRequests,['POST']);
     assert.equal(await page.getByLabel('Research question').inputValue(),'Discard this pending test question');
     assert.equal(await page.evaluate(async()=> (await (await fetch('/api/chats')).json()).chats.length),0);
+    // A new, unsaved conversation reuses the URL. Wait for React Router to
+    // replace the old composer before checking the next draft.
+    const previousComposer=await page.getByLabel('Research question').elementHandle();
     await page.getByRole('link',{name:'New chat',exact:true}).click();
+    await previousComposer.waitForElementState('hidden',{timeout:10000});
     assert.equal(await page.getByLabel('Research question').inputValue(),'');
     await page.getByLabel('Research question').fill('Show section 1 of Fixture Register');
     await page.getByRole('button',{name:'Send question',exact:true}).click();
